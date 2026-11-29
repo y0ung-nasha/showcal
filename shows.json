@@ -1,785 +1,5 @@
 [
   {
-    "id": "show_12kxbwm",
-    "date": "2026-11-28",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Big Dog Mercer 1st Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/big-dog-mercer-1st-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/01/Marty-Big-Dog-Mercer.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1ke18nm",
-    "date": "2026-11-28",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Big Dog Mercer 2nd Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/big-dog-mercer-2nd-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/01/Marty-Big-Dog-Mercer.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1ffcr1p",
-    "date": "2026-11-28",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "AlecTet The Late Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/alectet-the-late-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/06/Micah-Collier.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1pe7ei7",
-    "date": "2026-11-28",
-    "time": null,
-    "slot": null,
-    "venue": "Beauty Bar",
-    "venueId": "beauty-bar",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "90’s NIGHT! HAPPY HOUR +",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": "21+",
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Beauty Bar",
-      "address": "1444 W Chicago Ave",
-      "city": "Chicago",
-      "url": "https://www.beautybarchicago.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1g3znqn",
-    "date": "2026-11-28",
-    "time": null,
-    "slot": null,
-    "venue": "Buddy Guy's Legends",
-    "venueId": "buddy-guy-s-legends",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "MARY LANE",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.etix.com/ticket/p/90705291/mary-lane-chicago-buddy-guys-legends?partner_id=100",
-    "poster": null,
-    "venueInfo": {
-      "name": "Buddy Guy's Legends",
-      "address": "700 S Wabash Ave",
-      "city": "Chicago",
-      "url": "https://buddyguy.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_6d4w6g",
-    "date": "2026-11-28",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Burlington Bar",
-    "venueId": "burlington-bar",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": " Substance 101 playing New Order and Depeche Mode w/ DJ Khaos",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 13.6,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "The Burlington",
-      "address": "3425 West Fullerton Avenue, Chicago, Illinois 60647, United States",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1aqjxwe",
-    "date": "2026-11-28",
-    "time": "18:00",
-    "slot": "evening",
-    "venue": "Cobra Lounge",
-    "venueId": "cobra-lounge",
-    "hood": "West Town",
-    "headliners": [
-      {
-        "name": "Kurt Travis / Mella / Resilia",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 40,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Cobra Lounge",
-      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1q6mbn3",
-    "date": "2026-11-28",
-    "time": "21:00",
-    "slot": "evening",
-    "venue": "Dorian's",
-    "venueId": "dorian-s",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Caress Sahura",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 10,
-    "age": null,
-    "ticketUrl": "https://throughtherecordshop.com/events/caress-sahura/",
-    "poster": null,
-    "venueInfo": {
-      "name": "Dorian's",
-      "address": "1939 W North Ave.",
-      "city": "Chicago",
-      "url": "https://throughtherecordshop.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1nmi3d3",
-    "date": "2026-11-28",
-    "time": "19:00",
-    "slot": "evening",
-    "venue": "Elastic Arts",
-    "venueId": "elastic-arts",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Electromagnetic: An Experimental Electronic Showcase — Elastic Arts Foundation",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6afb51b77f5efd4c509d17fb/1794855462768/Electronics+Show+FLyer+%281%29.png?format=1500w",
-    "venueInfo": {
-      "name": "Elastic Arts",
-      "address": null,
-      "city": null,
-      "url": "https://elasticarts.org/events"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_bst1yq",
-    "date": "2026-11-28",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Garcia's",
-    "venueId": "garcia-s",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Sneezy",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [
-      {
-        "name": "Zuffalo",
-        "genre": "music",
-        "role": "opener"
-      }
-    ],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.ticketmaster.com/sneezy-chicago-illinois-11-28-2026/event/04006507D50D6A0F",
-    "poster": null,
-    "venueInfo": {
-      "name": "Garcia's",
-      "address": "1001 W Washington Blvd",
-      "city": "Chicago",
-      "url": "https://garciaschicago.live"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_yanash",
-    "date": "2026-11-28",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Jazz Showcase",
-    "venueId": "jazz-showcase",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Justin Robinson Quintet - Tribute to Roy Hargrove",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://jazzshowcase.turntabletickets.com/shows/8961/?date=2026-11-28",
-    "poster": null,
-    "venueInfo": {
-      "name": "Jazz Showcase",
-      "address": null,
-      "city": "Chicago",
-      "url": "https://www.jazzshowcase.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_ic89qu",
-    "date": "2026-11-28",
-    "time": "20:30",
-    "slot": "evening",
-    "venue": "Lee's Unleaded Blues",
-    "venueId": "lee-s-unleaded-blues",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "LIVE BLUES - TAZZ THE MUSICIAN & THE UNLEADED KINGS FEATURING LIL HARVEY & WEEKLY SPECIAL GUEST ",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.leesunleadedblues.com/event-details/live-blues-tazz-the-musician-the-unleaded-kings-featuring-lil-harvey-weekly-special-guest-2026-11-28-20-30",
-    "poster": "https://static.wixstatic.com/media/17e034_a0eca70a55164c5b96a93efc7a471453~mv2.png/v1/fill/w_1024,h_1536,al_c/17e034_a0eca70a55164c5b96a93efc7a471453~mv2.png",
-    "venueInfo": {
-      "name": "Lee's Unleaded Blues",
-      "address": "7401 S South Chicago Ave, Chicago, IL 60619, USA",
-      "city": null,
-      "url": "https://www.leesunleadedblues.com/event-details/live-blues-tazz-the-musician-the-unleaded-kings-featuring-lil-harvey-weekly-special-guest-2026-11-28-20-30"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_y5g3r",
-    "date": "2026-11-28",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Reggies Rock Club",
-    "venueId": "reggies-rock-club",
-    "hood": "South Loop",
-    "headliners": [
-      {
-        "name": "TheARTI$T",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": "18+",
-    "ticketUrl": "https://www.ticketweb.com/event/thankful-for-rb-ladies-night-reggies-rock-club-tickets/15038493",
-    "poster": null,
-    "venueInfo": {
-      "name": "Reggies Rock Club",
-      "address": "2105 S State St.",
-      "city": "Chicago",
-      "url": "https://www.reggieslive.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1h1pug2",
-    "date": "2026-11-28",
-    "time": "21:30",
-    "slot": "evening",
-    "venue": "Rosa's Lounge",
-    "venueId": "rosa-s-lounge",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "John Primer & The Real Deal Blues Band",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.rosaslounge.com/shows/390886",
-    "poster": "https://files.seatengine.com/talent/headshots/photos/91939/full/data",
-    "venueInfo": {
-      "name": "Rosa's Lounge",
-      "address": "3420 W Armitage Ave.",
-      "city": "Chicago",
-      "url": "https://www.rosaslounge.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1kjbrt4",
-    "date": "2026-11-28",
-    "time": null,
-    "slot": null,
-    "venue": "Sleeping Village",
-    "venueId": "sleeping-village",
-    "hood": "Avondale",
-    "headliners": [
-      {
-        "name": "Tommy Bravos w/ Uma Bloo (EP Release), Liska",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": "https://sleeping-village.com/wp-content/uploads/2026/10/imagsdfe-43.jpg",
-    "venueInfo": {
-      "name": "Sleeping Village",
-      "address": "3734 W Belmont Ave, ",
-      "city": null,
-      "url": "https://sleeping-village.com/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1ber6vw",
-    "date": "2026-11-28",
-    "time": null,
-    "slot": null,
-    "venue": "Sound-Bar",
-    "venueId": "sound-bar",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "WHALES",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [
-      {
-        "name": "DANGEROUS WATERS TOUR",
-        "genre": "music",
-        "role": "opener"
-      }
-    ],
-    "genres": [],
-    "price": null,
-    "age": "21+",
-    "ticketUrl": "https://sound-bar.com/events/whales-dangerous-waters-tour/",
-    "poster": null,
-    "venueInfo": {
-      "name": "Sound-Bar",
-      "address": "226 W Ontario",
-      "city": "Chicago",
-      "url": "https://sound-bar.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_u7ot1m",
-    "date": "2026-11-28",
-    "time": "22:00",
-    "slot": "late",
-    "venue": "Spybar",
-    "venueId": "spybar",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Rafa Barrios",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 30,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "SPYBAR",
-      "address": "646 N Franklin St, Chicago, IL 60654, USA",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1m7tiie",
-    "date": "2026-11-28",
-    "time": "18:00",
-    "slot": "evening",
-    "venue": "The BlkRoom",
-    "venueId": "the-blkroom",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Bigger Than Us Presents: Laila Marie’s 21st",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.theblkroom.org/event-calendar/32y7okoq2llq3533osuzqi3k15pstk",
-    "poster": "https://images.squarespace-cdn.com/content/v1/65491ead7b54db38b7154d33/1794695343211-TNHJZV9BAODYENYUX0T1/11.28%2C+LAILA21ST+FLYER+2+-+BIGGER+THAN+US.jpeg",
-    "venueInfo": {
-      "name": "The BlkRoom",
-      "address": "4015 W Carroll Ave Unit 204",
-      "city": "Chicago",
-      "url": "https://www.theblkroom.org"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1yw4vq0",
-    "date": "2026-11-28",
-    "time": "16:00",
-    "slot": "evening",
-    "venue": "Wild Hare",
-    "venueId": "wild-hare",
-    "hood": "West Loop",
-    "headliners": [
-      {
-        "name": "The Artist Statement: Indoor Rooftop Day Party",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.wildharemusic.com/lineup/rooftopparty-november28",
-    "poster": "https://images.squarespace-cdn.com/content/v1/67b38130883eca386059c8f0/1794876153688-VT9GB95WGL4LV850CUHA/124450.jpg",
-    "venueInfo": {
-      "name": "Wild Hare",
-      "address": "952 W Fulton St",
-      "city": "Chicago",
-      "url": "https://www.wildharemusic.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1u3ldmf",
-    "date": "2026-11-28",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Wild Hare",
-    "venueId": "wild-hare",
-    "hood": "West Loop",
-    "headliners": [
-      {
-        "name": "BLISS After Dark Edition! Thanksgiving Weekend",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.wildharemusic.com/lineup/bliss-november28",
-    "poster": "https://images.squarespace-cdn.com/content/v1/67b38130883eca386059c8f0/1793573408993-M00NQ6Q3Y55UFKBI1CUQ/IMG_9465.jpeg",
-    "venueInfo": {
-      "name": "Wild Hare",
-      "address": "952 W Fulton St",
-      "city": "Chicago",
-      "url": "https://www.wildharemusic.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1y08cv8",
-    "date": "2026-11-28",
-    "time": "19:30",
-    "slot": "evening",
-    "venue": "Winter's Jazz Club",
-    "venueId": "winter-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Bosman Twins Quintet",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.wintersjazzclub.com/events/bosman-twins-quintet-43",
-    "poster": "https://static.wixstatic.com/media/8ffa2d_8309b17e78294638bf1f08a5d115554a~mv2.png/v1/fill/w_595,h_398,al_c/8ffa2d_8309b17e78294638bf1f08a5d115554a~mv2.png",
-    "venueInfo": {
-      "name": "Winter's Jazz Club",
-      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
-      "city": null,
-      "url": "https://www.wintersjazzclub.com/events/bosman-twins-quintet-43"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1qotfap",
-    "date": "2026-11-29",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Andy Brown 1st Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/andy-brown-1st-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/11/Andy-Brown-Guitar.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_9gta2l",
-    "date": "2026-11-29",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Andy Brown 2nd Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/andy-brown-2nd-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/11/Andy-Brown-Guitar.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_t91yyp",
-    "date": "2026-11-29",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Andrew Toombs The Late Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/andrew-toombs-the-late-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2021/05/Andrew-Toombs.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
     "id": "show_9d6cl8",
     "date": "2026-11-29",
     "time": null,
@@ -805,70 +25,6 @@
       "address": "700 S Wabash Ave",
       "city": "Chicago",
       "url": "https://buddyguy.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_3kw78i",
-    "date": "2026-11-29",
-    "time": "03:00",
-    "slot": "late",
-    "venue": "Cole's Bar",
-    "venueId": "cole-s-bar",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Dead Dove Presents: AlgoRhythm",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": "21+",
-    "ticketUrl": "https://colesbarchicago.com/shows/dead-dove-presents-algorhythm-november-28-2026-761841",
-    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/761/841/compressed/image0.jpg?1794101393",
-    "venueInfo": {
-      "name": "Cole's Bar",
-      "address": "2338 N Milwaukee Ave",
-      "city": "Chicago",
-      "url": "https://colesbarchicago.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1i2yv49",
-    "date": "2026-11-29",
-    "time": "05:30",
-    "slot": "afternoon",
-    "venue": "Cole's Bar",
-    "venueId": "cole-s-bar",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Queen Méabh",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": "21+",
-    "ticketUrl": "https://colesbarchicago.com/shows/queen-meabh-november-28-2026-805360",
-    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/805/360/compressed/IMG_3893.jpg?1795472472",
-    "venueInfo": {
-      "name": "Cole's Bar",
-      "address": "2338 N Milwaukee Ave",
-      "city": "Chicago",
-      "url": "https://colesbarchicago.com"
     },
     "sourceList": [
       "venue-site"
@@ -1116,71 +272,7 @@
     "resolved": true
   },
   {
-    "id": "show_d6qdqm",
-    "date": "2026-11-30",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "1st Set With Bob Lark’s Alumni Big Band",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/1st-set-with-bob-larks-alumni-big-band/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/01/Bob-Lark.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1mpl7ru",
-    "date": "2026-11-30",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "2nd Set With Bob Lark’s Alumni Big Band",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/2nd-set-with-bob-larks-alumni-big-band/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/01/Bob-Lark.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1p40gu9",
+    "id": "show_8csapb",
     "date": "2026-11-30",
     "time": "18:00",
     "slot": "evening",
@@ -1189,7 +281,7 @@
     "hood": "West Town",
     "headliners": [
       {
-        "name": "Distant / Heavy//Hitter / Torn Open / Katywentmissing / Squelching",
+        "name": "Distant / Heavy//Hitter / Torn Open / Katywentmissing / Squelching / Orbital Gate",
         "genre": "music",
         "role": "headliner"
       }
@@ -1208,6 +300,38 @@
     },
     "sourceList": [
       "dice"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_7flhho",
+    "date": "2026-11-30",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Empty Bottle",
+    "venueId": "empty-bottle",
+    "hood": "Ukrainian Village",
+    "headliners": [
+      {
+        "name": "empty bottle free monday ft maxwell blast & more",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/empty-bottle-free-monday-ft-maxwell-blast-and-more",
+    "poster": "https://chicago.askapunk.net/media/65d187676bafe0513a0ab996c212819c.jpg",
+    "venueInfo": {
+      "name": "Empty Bottle",
+      "address": "1035 N Western Ave",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    },
+    "sourceList": [
+      "askapunk"
     ],
     "resolved": true
   },
@@ -1237,70 +361,6 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_ab3q74",
-    "date": "2026-12-01",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Chi-Town Trumpet Summit 1st Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/chi-town-trumpet-summit-1st-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2025/12/ChiTown-Trumpet-Summit.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_s47my4",
-    "date": "2026-12-01",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Chi-Town Trumpet Summit 2nd Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/chi-town-trumpet-summit-2nd-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2025/12/ChiTown-Trumpet-Summit.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
       "venue-site"
@@ -1473,102 +533,6 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_mdydvl",
-    "date": "2026-12-02",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Charles Heath 1st Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/charles-heath-1st-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/01/Charles-Heath-2.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1472aml",
-    "date": "2026-12-02",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Charles Heath 2nd Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/charles-heath-2nd-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/01/Charles-Heath-2.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1q5h88e",
-    "date": "2026-12-02",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Richie Pardo The Late Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 10,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/richie-pardo-the-late-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/10/Richie-Pardo.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
       "venue-site"
@@ -1800,6 +764,38 @@
     "resolved": true
   },
   {
+    "id": "show_y776w1",
+    "date": "2026-12-02",
+    "time": "19:30",
+    "slot": "evening",
+    "venue": "The CheckOut",
+    "venueId": "the-checkout",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "ACM Presents Score & Screen: Aelita Queen of Mars",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "The CheckOut",
+      "address": "4116 North Clark Street, Chicago, Illinois 60613, United States",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_18kigy1",
     "date": "2026-12-02",
     "time": "18:30",
@@ -1825,102 +821,6 @@
       "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
       "city": null,
       "url": "https://www.wintersjazzclub.com/events/patricia-barber-songs-of-the-season-and-repertoire-favorites-4"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_7gcfz1",
-    "date": "2026-12-03",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Mario Abney 1st Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/mario-abney-1st-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/02/Abney-Effect-Electrified.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_p9gcq1",
-    "date": "2026-12-03",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Mario Abney 2nd Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/mario-abney-2nd-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/02/Abney-Effect-Electrified.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1vjzltb",
-    "date": "2026-12-03",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Richie Pardo The Late Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 10,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/richie-pardo-the-late-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/10/Richie-Pardo.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
       "venue-site"
@@ -2248,6 +1148,38 @@
     "resolved": true
   },
   {
+    "id": "show_16l5ubm",
+    "date": "2026-12-03",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Rhythm of Life",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/rhythm-of-life/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-june/placeholder-image-32x32.svg",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_6lkksa",
     "date": "2026-12-03",
     "time": "18:30",
@@ -2273,102 +1205,6 @@
       "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
       "city": null,
       "url": "https://www.wintersjazzclub.com/events/julia-danielle-quartet-an-evening-exploring-the-ella-fitzgerald-and-joe-pass-collaborations"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1xexuna",
-    "date": "2026-12-04",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Pamoja Project 1st Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/pamoja-project-1st-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/11/Pamoja-Project.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_g6xpf6",
-    "date": "2026-12-04",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Pamoja Project 2nd Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/pamoja-project-2nd-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/11/Pamoja-Project.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_c19sw4",
-    "date": "2026-12-04",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Thaddeus Tukes The Late Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/thaddeus-tukes-the-late-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2019/12/Thaddeus-Tukes.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
       "venue-site"
@@ -2707,38 +1543,6 @@
     "resolved": true
   },
   {
-    "id": "show_10qnn3d",
-    "date": "2026-12-04",
-    "time": null,
-    "slot": null,
-    "venue": "Sleeping Village",
-    "venueId": "sleeping-village",
-    "hood": "Avondale",
-    "headliners": [
-      {
-        "name": "Mykele Deville w/ Daryn Alexus, Malci",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": "https://sleeping-village.com/wp-content/uploads/2026/11/imagsdfe-11.jpg",
-    "venueInfo": {
-      "name": "Sleeping Village",
-      "address": "3734 W Belmont Ave, ",
-      "city": null,
-      "url": "https://sleeping-village.com/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
     "id": "show_wz2v5p",
     "date": "2026-12-04",
     "time": "22:00",
@@ -2796,6 +1600,38 @@
       "address": "226 W Ontario",
       "city": "Chicago",
       "url": "https://sound-bar.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_5lmnij",
+    "date": "2026-12-04",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Cry of Love",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/cry-of-love/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-december/04-12-2026-8pm_Cry-of-Love.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     },
     "sourceList": [
       "venue-site"
@@ -2876,102 +1712,6 @@
       "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
       "city": null,
       "url": "https://www.wintersjazzclub.com/events/paul-marinaro-quintet-sinatra-111-a-birthday-celebration"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1jsm3bb",
-    "date": "2026-12-05",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Pamoja Project 1st Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/pamoja-project-1st-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/11/Pamoja-Project.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_2kly37",
-    "date": "2026-12-05",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Pamoja Project 2nd Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/pamoja-project-2nd-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/11/Pamoja-Project.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_eu2o5",
-    "date": "2026-12-05",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Thaddeus Tukes The Late Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/thaddeus-tukes-the-late-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2019/12/Thaddeus-Tukes.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
       "venue-site"
@@ -3223,7 +1963,7 @@
     "hood": null,
     "headliners": [
       {
-        "name": "LIVE BLUES - TAZZ THE MUSICIAN & THE UNLEADED KINGS FEATURING LIL HARVEY & WEEKLY SPECIAL GUEST",
+        "name": "LIVE BLUES - TAZZ THE MUSICIAN & THE UNLEADED KINGS FEATURING LIL HARVEY & WEEKLY SPECIAL GUEST ",
         "genre": "music",
         "role": "headliner"
       }
@@ -3233,12 +1973,12 @@
     "price": null,
     "age": null,
     "ticketUrl": "https://www.leesunleadedblues.com/event-details/live-blues-tazz-the-musician-the-unleaded-kings-featuring-lil-harvey-weekly-special-guest-2026-12-05-20-30",
-    "poster": "https://static.wixstatic.com/media/17e034_a0eca70a55164c5b96a93efc7a471453~mv2.png",
+    "poster": "https://static.wixstatic.com/media/17e034_a0eca70a55164c5b96a93efc7a471453~mv2.png/v1/fill/w_1024,h_1536,al_c/17e034_a0eca70a55164c5b96a93efc7a471453~mv2.png",
     "venueInfo": {
       "name": "Lee's Unleaded Blues",
-      "address": "7401 S South Chicago Ave",
-      "city": "Chicago",
-      "url": "https://www.leesunleadedblues.com"
+      "address": "7401 S South Chicago Ave, Chicago, IL 60619, USA",
+      "city": null,
+      "url": "https://www.leesunleadedblues.com/event-details/live-blues-tazz-the-musician-the-unleaded-kings-featuring-lil-harvey-weekly-special-guest-2026-12-05-20-30"
     },
     "sourceList": [
       "venue-site"
@@ -3303,38 +2043,6 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_my5j2e",
-    "date": "2026-12-05",
-    "time": null,
-    "slot": null,
-    "venue": "Sleeping Village",
-    "venueId": "sleeping-village",
-    "hood": "Avondale",
-    "headliners": [
-      {
-        "name": "Daisychain w/ Machīn, Asi Asi",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": "https://sleeping-village.com/wp-content/uploads/2026/10/imagsdfe-26.jpg",
-    "venueInfo": {
-      "name": "Sleeping Village",
-      "address": "3734 W Belmont Ave, ",
-      "city": null,
-      "url": "https://sleeping-village.com/"
     },
     "sourceList": [
       "venue-site"
@@ -3442,6 +2150,38 @@
       "address": "4015 W Carroll Ave Unit 204",
       "city": "Chicago",
       "url": "https://www.theblkroom.org"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_18endat",
+    "date": "2026-12-05",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "The Lizard Kings",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/the-lizard-kings/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-december/05-12-2026-8pm_Lizard-Kings-Jim-Morrisons-Birthday.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     },
     "sourceList": [
       "venue-site"
@@ -3789,7 +2529,7 @@
     "hood": "Avondale",
     "headliners": [
       {
-        "name": "Homeflour Market",
+        "name": "Homeflour Market ",
         "genre": "music",
         "role": "headliner"
       }
@@ -3799,15 +2539,14 @@
     "price": "FREE",
     "age": null,
     "ticketUrl": null,
-    "poster": "https://sleeping-village.com/wp-content/uploads/2026/11/imagsdfe-1.jpg",
+    "poster": null,
     "venueInfo": {
       "name": "Sleeping Village",
-      "address": "3734 W Belmont Ave, ",
-      "city": null,
-      "url": "https://sleeping-village.com/"
+      "address": "3734 W Belmont Ave, Chicago, IL 60618, USA",
+      "city": "Chicago",
+      "url": null
     },
     "sourceList": [
-      "venue-site",
       "dice"
     ],
     "resolved": true
@@ -3838,6 +2577,38 @@
       "address": "5062 N Lincoln Ave",
       "city": "Chicago",
       "url": "https://theatlanticbarandgrill.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1n8u71u",
+    "date": "2026-12-06",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Cellar Boys",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/chicago-cellar-boys/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-november/chicago-cellar-boys-updated-11-2025.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     },
     "sourceList": [
       "venue-site"
@@ -3941,6 +2712,38 @@
     "resolved": true
   },
   {
+    "id": "show_1y9eg78",
+    "date": "2026-12-07",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Empty Bottle",
+    "venueId": "empty-bottle",
+    "hood": "Ukrainian Village",
+    "headliners": [
+      {
+        "name": "Empty Bottle Free Monday ft. Answering Machines",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/empty-bottle-free-monday-ft-answering-machines",
+    "poster": "https://chicago.askapunk.net/media/2ed854dbf450e7fe0a9d62eb8759ff63.jpg",
+    "venueInfo": {
+      "name": "Empty Bottle",
+      "address": "1035 N Western Ave",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    },
+    "sourceList": [
+      "askapunk"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1e1fzwa",
     "date": "2026-12-07",
     "time": "20:00",
@@ -3998,38 +2801,6 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_umfll1",
-    "date": "2026-12-07",
-    "time": null,
-    "slot": null,
-    "venue": "Sleeping Village",
-    "venueId": "sleeping-village",
-    "hood": "Avondale",
-    "headliners": [
-      {
-        "name": "Industry Night w/ Honky-Tonk Angels",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": "https://sleeping-village.com/wp-content/uploads/2026/11/imagsdfe-24.jpg",
-    "venueInfo": {
-      "name": "Sleeping Village",
-      "address": "3734 W Belmont Ave, ",
-      "city": null,
-      "url": "https://sleeping-village.com/"
     },
     "sourceList": [
       "venue-site"
@@ -4135,70 +2906,6 @@
     },
     "sourceList": [
       "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_hvr6vn",
-    "date": "2026-12-08",
-    "time": null,
-    "slot": null,
-    "venue": "Sleeping Village",
-    "venueId": "sleeping-village",
-    "hood": "Avondale",
-    "headliners": [
-      {
-        "name": "FREE TUESDAY: Rad Payoff + Ditch Witch [presented by Still Austin Whiskey Co.]",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": "https://sleeping-village.com/wp-content/uploads/2026/10/imagsdfe-37.jpg",
-    "venueInfo": {
-      "name": "Sleeping Village",
-      "address": "3734 W Belmont Ave, ",
-      "city": null,
-      "url": "https://sleeping-village.com/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_k457us",
-    "date": "2026-12-08",
-    "time": "19:00",
-    "slot": "evening",
-    "venue": "The CheckOut",
-    "venueId": "the-checkout",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Merry Measures",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "The CheckOut",
-      "address": "4116 North Clark Street, Chicago, Illinois 60613, United States",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
     ],
     "resolved": true
   },
@@ -4651,6 +3358,38 @@
     "resolved": true
   },
   {
+    "id": "show_kihly6",
+    "date": "2026-12-10",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "The Masters Collection with Tracy Baker",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/the-masters-collection-with-tracy-baker/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-april/04-2026-Tracy-Baker-Masters-Collection-Second-Thursday.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_s45sqg",
     "date": "2026-12-10",
     "time": "18:30",
@@ -4795,7 +3534,7 @@
     ],
     "openers": [],
     "genres": [],
-    "price": 20,
+    "price": 23.09,
     "age": null,
     "ticketUrl": null,
     "poster": null,
@@ -5148,6 +3887,38 @@
     "resolved": true
   },
   {
+    "id": "show_1aqpftb",
+    "date": "2026-12-11",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Jaked",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/jaked/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-december/11-12-2026-8pm_Jaked.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1xuvg5m",
     "date": "2026-12-11",
     "time": "19:30",
@@ -5240,6 +4011,38 @@
     },
     "sourceList": [
       "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_5ubssd",
+    "date": "2026-12-12",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Chop Shop",
+    "venueId": "chop-shop",
+    "hood": "Wicker Park",
+    "headliners": [
+      {
+        "name": "SATURATE with ARSKGG x VERNI MUBA",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 26.22,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Chop Shop",
+      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
     ],
     "resolved": true
   },
@@ -5651,6 +4454,38 @@
     "resolved": true
   },
   {
+    "id": "show_fx7pnj",
+    "date": "2026-12-12",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Radio Barrio",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/radio-barrio/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-december/12-12-2026-8pm_Radio-Barrio.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1sjssel",
     "date": "2026-12-12",
     "time": "19:30",
@@ -5781,38 +4616,6 @@
     },
     "sourceList": [
       "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_15zf2a2",
-    "date": "2026-12-13",
-    "time": "19:00",
-    "slot": "evening",
-    "venue": "Color Club",
-    "venueId": "color-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Malt Adult #35",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": "FREE",
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Color Club",
-      "address": "4146 North Elston Avenue, Chicago, Illinois 60618, United States",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
     ],
     "resolved": true
   },
@@ -6014,6 +4817,38 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_nlhw7k",
+    "date": "2026-12-13",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Cellar Boys",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/chicago-cellar-boys/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-november/chicago-cellar-boys-updated-11-2025.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     },
     "sourceList": [
       "venue-site"
@@ -6934,6 +5769,38 @@
     "resolved": true
   },
   {
+    "id": "show_wipp5k",
+    "date": "2026-12-17",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Ian Valentin and Mimi Martinez",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/ian-valentin-and-mimi-martinez/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-april/04-2026-Juan-Gabriel.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_k0hx0x",
     "date": "2026-12-17",
     "time": "18:30",
@@ -7026,6 +5893,54 @@
     },
     "sourceList": [
       "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1uhf2am",
+    "date": "2026-12-18",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Burlington Bar",
+    "venueId": "burlington-bar",
+    "hood": "Logan Square",
+    "headliners": [
+      {
+        "name": "Pudding",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [
+      {
+        "name": "Futurenest",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "Celebrity DUI",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "Rose Hip",
+        "genre": "music",
+        "role": "opener"
+      }
+    ],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/pudding-futurenest-celebrity-dui-rose-hip",
+    "poster": "https://chicago.askapunk.net/media/56b0d99417f0a7eb8fee84aa05a03a7e.jpg",
+    "venueInfo": {
+      "name": "Burlington Bar",
+      "address": "3425 W Fullerton ave",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    },
+    "sourceList": [
+      "askapunk"
     ],
     "resolved": true
   },
@@ -7265,6 +6180,38 @@
     "resolved": true
   },
   {
+    "id": "show_475a7n",
+    "date": "2026-12-18",
+    "time": "20:30",
+    "slot": "evening",
+    "venue": "Lemon",
+    "venueId": "lemon",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "GUITAR FOR GUARALDI: A CHARLIE BROWN CHRISTMAS",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Lemon",
+      "address": "1600 West Grand Avenue, Chicago, Illinois 60622, United States",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1n9nk66",
     "date": "2026-12-18",
     "time": "20:30",
@@ -7361,6 +6308,38 @@
     "resolved": true
   },
   {
+    "id": "show_br126y",
+    "date": "2026-12-18",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Blues Angels",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/chicago-blues-angels/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-december/18-12-2026-8pm_Mondo-and-The-Chicago-Blues-Angels.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1chh715",
     "date": "2026-12-18",
     "time": "19:30",
@@ -7441,7 +6420,7 @@
     ],
     "openers": [],
     "genres": [],
-    "price": 26.22,
+    "price": 32.77,
     "age": null,
     "ticketUrl": null,
     "poster": null,
@@ -7642,6 +6621,38 @@
       "address": "226 W Ontario",
       "city": "Chicago",
       "url": "https://sound-bar.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_pdkvm0",
+    "date": "2026-12-19",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Mudd Puppies",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/mudd-puppies/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-december/19-12-2026-8pm_Mudd-Puppies.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     },
     "sourceList": [
       "venue-site"
@@ -7866,6 +6877,70 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_127d8tt",
+    "date": "2026-12-20",
+    "time": "15:00",
+    "slot": "afternoon",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Sing with a Disney Princess",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/sing-with-a-disney-princess/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-december/20-12-2026-3pm_Sing-with-a-Disney-Princess.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1mz9nce",
+    "date": "2026-12-20",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Cellar Boys",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/chicago-cellar-boys/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-november/chicago-cellar-boys-updated-11-2025.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     },
     "sourceList": [
       "venue-site"
@@ -8192,6 +7267,38 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_k6k3ds",
+    "date": "2026-12-23",
+    "time": "18:30",
+    "slot": "evening",
+    "venue": "Winter's Jazz Club",
+    "venueId": "winter-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Abigail Riccards Quartet - Motown Gems: The Music of Stevie Wonder, Smokey Robinson, and Aretha Franklin",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.wintersjazzclub.com/events/abigail-riccards-quartet-motown-gems-the-music-of-stevie-wonder-smokey-robinson-and-aretha-franklin-4",
+    "poster": "https://static.wixstatic.com/media/8ffa2d_73f1d8578f724e0b91d9219e31eeeb1e~mv2.jpg/v1/fill/w_2125,h_1983,al_c,q_90/8ffa2d_73f1d8578f724e0b91d9219e31eeeb1e~mv2.jpg",
+    "venueInfo": {
+      "name": "Winter's Jazz Club",
+      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
+      "city": null,
+      "url": "https://www.wintersjazzclub.com/events/abigail-riccards-quartet-motown-gems-the-music-of-stevie-wonder-smokey-robinson-and-aretha-franklin-4"
     },
     "sourceList": [
       "venue-site"
@@ -8595,6 +7702,70 @@
     "resolved": true
   },
   {
+    "id": "show_153z7th",
+    "date": "2026-12-26",
+    "time": "16:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Miles Minor",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/miles-minor/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-june/placeholder-image-32x32.svg",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1kmzubu",
+    "date": "2026-12-26",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "The Scovilles",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/the-scovilles/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-june/placeholder-image-32x32.svg",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_105wkek",
     "date": "2026-12-27",
     "time": null,
@@ -8716,6 +7887,38 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_3b2vhx",
+    "date": "2026-12-27",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Cellar Boys",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/chicago-cellar-boys/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-november/chicago-cellar-boys-updated-11-2025.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     },
     "sourceList": [
       "venue-site"
@@ -9043,34 +8246,72 @@
     "resolved": true
   },
   {
-    "id": "show_1cpidn9",
+    "id": "show_12q7rxl",
     "date": "2026-12-31",
-    "time": "21:00",
+    "time": "20:00",
     "slot": "evening",
-    "venue": "Chop Shop",
-    "venueId": "chop-shop",
-    "hood": "Wicker Park",
+    "venue": "Burlington Bar",
+    "venueId": "burlington-bar",
+    "hood": "Logan Square",
     "headliners": [
       {
-        "name": "Everywhere Between NYE",
+        "name": "New Year's Grief",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": 39.33,
+    "price": null,
     "age": null,
-    "ticketUrl": null,
-    "poster": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/new-years-grief",
+    "poster": "https://chicago.askapunk.net/media/a0e7717348f4392850f810b6a05782ad.jpg",
     "venueInfo": {
-      "name": "Chop Shop",
-      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
+      "name": "Burlington Bar",
+      "address": "3425 W Fullerton ave",
       "city": "Chicago",
-      "url": null
+      "url": "https://chicago.askapunk.net"
     },
     "sourceList": [
-      "dice"
+      "askapunk"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_e4ma5d",
+    "date": "2026-12-31",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Empty Bottle",
+    "venueId": "empty-bottle",
+    "hood": "Ukrainian Village",
+    "headliners": [
+      {
+        "name": "The Spits",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [
+      {
+        "name": "Uranium Club",
+        "genre": "music",
+        "role": "opener"
+      }
+    ],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/the-spitsuranium-club",
+    "poster": "https://chicago.askapunk.net/media/4427e06f43ef716029b4217b7758354f.jpg",
+    "venueInfo": {
+      "name": "Empty Bottle",
+      "address": "1035 N Western Ave",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    },
+    "sourceList": [
+      "askapunk"
     ],
     "resolved": true
   },
@@ -9660,6 +8901,38 @@
     },
     "sourceList": [
       "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1h75imc",
+    "date": "2027-01-09",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Sleeping Village",
+    "venueId": "sleeping-village",
+    "hood": "Avondale",
+    "headliners": [
+      {
+        "name": "CLOWN CULT CHICAGO: WACKADEMIA",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Sleeping Village",
+      "address": "3734 W Belmont Ave, Chicago, IL 60618, USA",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
     ],
     "resolved": true
   },
@@ -11487,6 +10760,38 @@
     "venueInfo": {
       "name": "Sleeping Village",
       "address": "3734 W Belmont Ave, Chicago, IL 60618, USA",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_9ebls9",
+    "date": "2027-04-09",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "Cobra Lounge",
+    "venueId": "cobra-lounge",
+    "hood": "West Town",
+    "headliners": [
+      {
+        "name": "Hotel Mira / Pretty Bitter / Lisa Heller",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 33,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Cobra Lounge",
+      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
       "city": "Chicago",
       "url": null
     },
