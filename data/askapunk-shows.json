@@ -1,85 +1,5 @@
 [
   {
-    "id": "aap_1wqfabq",
-    "source": "askapunk",
-    "sourceList": [
-      "askapunk"
-    ],
-    "date": "2026-11-29",
-    "time": "14:00",
-    "slot": "afternoon",
-    "venue": "Grindhouse Cafe (Highland)",
-    "rawVenue": "Grindhouse Cafe (Highland)",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "NWI Punk Flea Market and Gary Harm Reduction Benefit Show",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://chicago.askapunk.net/event/nwi-punk-flea-market-and-gary-harm-reduction-benefit-show",
-    "poster": "https://chicago.askapunk.net/media/bacf0d21120afd20671c0c985160ccba.jpg",
-    "venueInfo": {
-      "name": "Grindhouse Cafe (Highland)",
-      "address": "3805 Ridge Rd. Highland, IN 46322",
-      "city": "Chicago",
-      "url": "https://chicago.askapunk.net"
-    }
-  },
-  {
-    "id": "aap_1gwmuh2",
-    "source": "askapunk",
-    "sourceList": [
-      "askapunk"
-    ],
-    "date": "2026-11-29",
-    "time": "19:00",
-    "slot": "evening",
-    "venue": "Liars club",
-    "rawVenue": "Liars club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "girl opener",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [
-      {
-        "name": "boy opener",
-        "genre": "music",
-        "role": "opener"
-      },
-      {
-        "name": "liontones",
-        "genre": "music",
-        "role": "opener"
-      },
-      {
-        "name": "matteson live at liar's club",
-        "genre": "music",
-        "role": "opener"
-      }
-    ],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://chicago.askapunk.net/event/girl-openerboy-opener-liontones-matteson-live-at-liars-club",
-    "poster": "https://chicago.askapunk.net/media/4998d8e21d5e4bb8ff2367d7af3deeeb.jpg",
-    "venueInfo": {
-      "name": "Liars club",
-      "address": "1665 W Fullerton Ave, Chicago, IL 60614",
-      "city": "Chicago",
-      "url": "https://chicago.askapunk.net"
-    }
-  },
-  {
     "id": "aap_qzvdl1",
     "source": "askapunk",
     "sourceList": [
@@ -609,6 +529,38 @@
     "venueInfo": {
       "name": "Burlington Bar",
       "address": "3425 W Fullerton ave",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    }
+  },
+  {
+    "id": "aap_16rlo55",
+    "source": "askapunk",
+    "sourceList": [
+      "askapunk"
+    ],
+    "date": "2026-12-22",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "Cafe Mustache",
+    "rawVenue": "Cafe Mustache",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Halloween Quarterly",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/halloween-quarterly-1",
+    "poster": "https://chicago.askapunk.net/media/0548165120d2fa113ee42740fe38ccde.jpg",
+    "venueInfo": {
+      "name": "Cafe Mustache",
+      "address": "2313 N Milwaukee Ave",
       "city": "Chicago",
       "url": "https://chicago.askapunk.net"
     }
