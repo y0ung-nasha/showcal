@@ -1,401 +1,5 @@
 [
   {
-    "id": "show_d6qdqm",
-    "date": "2026-11-30",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "1st Set With Bob Lark’s Alumni Big Band",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/1st-set-with-bob-larks-alumni-big-band/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/01/Bob-Lark.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1mpl7ru",
-    "date": "2026-11-30",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "2nd Set With Bob Lark’s Alumni Big Band",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/2nd-set-with-bob-larks-alumni-big-band/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/01/Bob-Lark.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_8csapb",
-    "date": "2026-11-30",
-    "time": "18:00",
-    "slot": "evening",
-    "venue": "Cobra Lounge",
-    "venueId": "cobra-lounge",
-    "hood": "West Town",
-    "headliners": [
-      {
-        "name": "Distant / Heavy//Hitter / Torn Open / Katywentmissing / Squelching / Orbital Gate",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 33,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Cobra Lounge",
-      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_7flhho",
-    "date": "2026-11-30",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Empty Bottle",
-    "venueId": "empty-bottle",
-    "hood": "Ukrainian Village",
-    "headliners": [
-      {
-        "name": "empty bottle free monday ft maxwell blast & more",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://chicago.askapunk.net/event/empty-bottle-free-monday-ft-maxwell-blast-and-more",
-    "poster": "https://chicago.askapunk.net/media/65d187676bafe0513a0ab996c212819c.jpg",
-    "venueInfo": {
-      "name": "Empty Bottle",
-      "address": "1035 N Western Ave",
-      "city": "Chicago",
-      "url": "https://chicago.askapunk.net"
-    },
-    "sourceList": [
-      "askapunk"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_p2iyig",
-    "date": "2026-11-30",
-    "time": "23:59",
-    "slot": "late",
-    "venue": "Rosa's Lounge",
-    "venueId": "rosa-s-lounge",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Sundays and Mondays - Open for Special Events Only",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.rosaslounge.com/shows/390892",
-    "poster": "https://files.seatengine.com/talent/headshots/photos/52636/full/data",
-    "venueInfo": {
-      "name": "Rosa's Lounge",
-      "address": "3420 W Armitage Ave.",
-      "city": "Chicago",
-      "url": "https://www.rosaslounge.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_ab3q74",
-    "date": "2026-12-01",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Chi-Town Trumpet Summit 1st Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/chi-town-trumpet-summit-1st-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2025/12/ChiTown-Trumpet-Summit.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_s47my4",
-    "date": "2026-12-01",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Chi-Town Trumpet Summit 2nd Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/chi-town-trumpet-summit-2nd-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2025/12/ChiTown-Trumpet-Summit.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_k4a529",
-    "date": "2026-12-01",
-    "time": "18:00",
-    "slot": "evening",
-    "venue": "Dorian's",
-    "venueId": "dorian-s",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Jazz Happy Hour",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [
-      {
-        "name": "Arman Sangalang Trio",
-        "genre": "music",
-        "role": "opener"
-      }
-    ],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://throughtherecordshop.com/events/jazz-happy-hour-w-arman-sangalang-trio-3/",
-    "poster": null,
-    "venueInfo": {
-      "name": "Dorian's",
-      "address": "1939 W North Ave.",
-      "city": "Chicago",
-      "url": "https://throughtherecordshop.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_zf3w69",
-    "date": "2026-12-01",
-    "time": "19:30",
-    "slot": "evening",
-    "venue": "Garcia's",
-    "venueId": "garcia-s",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Genevieve Artadi ft. Louis Cole & Chiquita Magic",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [
-      {
-        "name": "DISTRICT 97",
-        "genre": "music",
-        "role": "opener"
-      }
-    ],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.ticketmaster.com/genevieve-artadi-ft-louis-cole-chiquita-chicago-illinois-12-01-2026/event/04006507ACD3D871",
-    "poster": null,
-    "venueInfo": {
-      "name": "Garcia's",
-      "address": "1001 W Washington Blvd",
-      "city": "Chicago",
-      "url": "https://garciaschicago.live"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_dr7h96",
-    "date": "2026-12-01",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Jazz Showcase",
-    "venueId": "jazz-showcase",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Steve Schneck Quartet",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://jazzshowcase.turntabletickets.com/shows/6132/?date=2026-12-01",
-    "poster": null,
-    "venueInfo": {
-      "name": "Jazz Showcase",
-      "address": null,
-      "city": "Chicago",
-      "url": "https://www.jazzshowcase.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1hsvhff",
-    "date": "2026-12-01",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Lee's Unleaded Blues",
-    "venueId": "lee-s-unleaded-blues",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "TIPSY TUESDAY WITH RAY —Drink specials, light snacks, Free Entry, Free Parking ",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.leesunleadedblues.com/event-details/tipsy-tuesday-with-ray-drink-specials-light-snacks-free-entry-free-parking-2026-12-01-20-00",
-    "poster": "https://static.wixstatic.com/media/17e034_e23b0d01b2c74976b54d30b6084e3d85~mv2.jpg/v1/fill/w_1024,h_1365,al_c,q_85/17e034_e23b0d01b2c74976b54d30b6084e3d85~mv2.jpg",
-    "venueInfo": {
-      "name": "Lee's Unleaded Blues",
-      "address": "7401 S South Chicago Ave, Chicago, IL 60619, USA",
-      "city": null,
-      "url": "https://www.leesunleadedblues.com/event-details/tipsy-tuesday-with-ray-drink-specials-light-snacks-free-entry-free-parking-2026-12-01-20-00"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1jm4yqn",
-    "date": "2026-12-01",
-    "time": "21:30",
-    "slot": "evening",
-    "venue": "Rosa's Lounge",
-    "venueId": "rosa-s-lounge",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Every Damn Tuesday — Dave Herrero feat. Pete Galanis",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.rosaslounge.com/shows/394221",
-    "poster": "https://files.seatengine.com/talent/headshots/photos/65608/full/data",
-    "venueInfo": {
-      "name": "Rosa's Lounge",
-      "address": "3420 W Armitage Ave.",
-      "city": "Chicago",
-      "url": "https://www.rosaslounge.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
     "id": "show_mdydvl",
     "date": "2026-12-02",
     "time": null,
@@ -908,6 +512,38 @@
     "resolved": true
   },
   {
+    "id": "show_1qx8pmj",
+    "date": "2026-12-03",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Whaddayaknow? Free Pub Feud",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#whaddayaknow-free-pub-feud-event-12-03-26",
+    "poster": "https://carolspub.com/media/artists/trivia-event-1.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1jenbic",
     "date": "2026-12-03",
     "time": "18:00",
@@ -924,7 +560,7 @@
     ],
     "openers": [],
     "genres": [],
-    "price": 26,
+    "price": 30.12,
     "age": null,
     "ticketUrl": null,
     "poster": null,
@@ -1381,6 +1017,38 @@
       "address": "700 S Wabash Ave",
       "city": "Chicago",
       "url": "https://buddyguy.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_10jtt9f",
+    "date": "2026-12-04",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Abe Partridge and Clark Paterson",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/abe-partridge-clark-paterson-carols-pub-tickets/15023863",
+    "poster": "https://carolspub.com/media/artists/abe-partridge-clark-paterson.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     },
     "sourceList": [
       "venue-site"
@@ -2055,6 +1723,38 @@
     "resolved": true
   },
   {
+    "id": "show_13ezolc",
+    "date": "2026-12-05",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Rachel Schumacher",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/rachel-schumacher-carols-pub-tickets/14450124",
+    "poster": "https://carolspub.com/media/artists/rachel-schumacher-12-05-26.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_xebyku",
     "date": "2026-12-05",
     "time": "03:00",
@@ -2525,6 +2225,102 @@
     "resolved": true
   },
   {
+    "id": "show_19e0ci5",
+    "date": "2026-12-06",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Andy Brown 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/andy-brown-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/11/Andy-Brown-Guitar.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1r74995",
+    "date": "2026-12-06",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Andy Brown 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/andy-brown-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/11/Andy-Brown-Guitar.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_lg15p",
+    "date": "2026-12-06",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Andrew Toombs The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/andrew-toombs-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2021/05/Andrew-Toombs.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_y5ptkv",
     "date": "2026-12-06",
     "time": null,
@@ -2582,6 +2378,38 @@
       "address": "700 S Wabash Ave",
       "city": "Chicago",
       "url": "https://buddyguy.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1xi5uyt",
+    "date": "2026-12-06",
+    "time": "12:00",
+    "slot": "afternoon",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Chicago Bears vs Jacksonville Jaguars",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#sports-event-12-06-26",
+    "poster": "https://carolspub.com/media/artists/bears-12-06-26.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     },
     "sourceList": [
       "venue-site"
@@ -2985,6 +2813,70 @@
     "resolved": true
   },
   {
+    "id": "show_8b4xg7",
+    "date": "2026-12-07",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Heritage Holiday Jazz Orchestra 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/heritage-holiday-jazz-orchestra-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/10/Heritage-Holidays-Jazz-Orchestra.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_q48u77",
+    "date": "2026-12-07",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Heritage Holiday Jazz Orchestra 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/heritage-holiday-jazz-orchestra-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/10/Heritage-Holidays-Jazz-Orchestra.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_jrbkib",
     "date": "2026-12-07",
     "time": "23:00",
@@ -3177,6 +3069,70 @@
     "resolved": true
   },
   {
+    "id": "show_1yrjsi4",
+    "date": "2026-12-08",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Henry Johnson & Charles Heath 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/henry-johnson-charles-heath-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2023/11/Henry-Johnson.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_hjjna0",
+    "date": "2026-12-08",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Henry Johnson & Charles Heath 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/henry-johnson-charles-heath-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2023/11/Henry-Johnson.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_l7tbfs",
     "date": "2026-12-08",
     "time": "18:00",
@@ -3311,6 +3267,38 @@
     "resolved": true
   },
   {
+    "id": "show_k457us",
+    "date": "2026-12-08",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "The CheckOut",
+    "venueId": "the-checkout",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Merry Measures",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "The CheckOut",
+      "address": "4116 North Clark Street, Chicago, Illinois 60613, United States",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_qbi1qi",
     "date": "2026-12-08",
     "time": "18:30",
@@ -3336,6 +3324,102 @@
       "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
       "city": null,
       "url": "https://www.wintersjazzclub.com/events/chris-white-trio-3-person-choir-a-charlie-brown-christmas-16"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1k38w08",
+    "date": "2026-12-09",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Charles Heath 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/charles-heath-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/01/Charles-Heath-2.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_2v8qs4",
+    "date": "2026-12-09",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Charles Heath 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/charles-heath-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/01/Charles-Heath-2.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_18xxq8j",
+    "date": "2026-12-09",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Markus Rutz The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/markus-rutz-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/10/Markus-Rutz.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
       "venue-site"
@@ -3560,6 +3644,102 @@
       "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
       "city": null,
       "url": "https://www.wintersjazzclub.com/events/carmen-stokes-quartet-under-the-christmas-influence-holiday-songs-of-nat-cole-tony-bennett-nancy-wilson-more"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_16u473v",
+    "date": "2026-12-10",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Mario Abney 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/mario-abney-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/02/Abney-Effect-Electrified.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1on83uv",
+    "date": "2026-12-10",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Mario Abney 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/mario-abney-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/02/Abney-Effect-Electrified.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_3o58ob",
+    "date": "2026-12-10",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Markus Rutz The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/markus-rutz-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/10/Markus-Rutz.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
       "venue-site"
@@ -3856,34 +4036,98 @@
     "resolved": true
   },
   {
-    "id": "show_c1uic0",
+    "id": "show_1ycdssf",
     "date": "2026-12-11",
-    "time": "21:00",
-    "slot": "evening",
-    "venue": "868 N. Franklin Street",
-    "venueId": "868-n-franklin-street",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
     "hood": null,
     "headliners": [
       {
-        "name": "House Calls w/ Arapu",
+        "name": "Brian Lynch 1st Set",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": null,
+    "price": 20,
     "age": null,
-    "ticketUrl": null,
-    "poster": null,
+    "ticketUrl": "https://andysjazzclub.com/events/brian-lynch-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/07/Brian-Lynch.jpg",
     "venueInfo": {
-      "name": "868",
-      "address": "868 North Franklin Street, Chicago, Illinois 60610, United States",
-      "city": "Chicago",
-      "url": null
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
-      "dice"
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_h4dnkb",
+    "date": "2026-12-11",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Brian Lynch 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/brian-lynch-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/07/Brian-Lynch.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_16kcw8r",
+    "date": "2026-12-11",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Sunday Soul The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/sunday-soul-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/01/Alex-Beltran-Rift.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
     ],
     "resolved": true
   },
@@ -4385,6 +4629,102 @@
     "resolved": true
   },
   {
+    "id": "show_lsv340",
+    "date": "2026-12-12",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Brian Lynch 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/brian-lynch-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/07/Brian-Lynch.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_13lyzv0",
+    "date": "2026-12-12",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Brian Lynch 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/brian-lynch-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/07/Brian-Lynch.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1jn6jx8",
+    "date": "2026-12-12",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Sunday Soul The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/sunday-soul-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/01/Alex-Beltran-Rift.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_vsyyge",
     "date": "2026-12-12",
     "time": null,
@@ -4449,34 +4789,34 @@
     "resolved": true
   },
   {
-    "id": "show_5ubssd",
+    "id": "show_17jj34s",
     "date": "2026-12-12",
-    "time": "21:00",
+    "time": "21:30",
     "slot": "evening",
-    "venue": "Chop Shop",
-    "venueId": "chop-shop",
-    "hood": "Wicker Park",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
     "headliners": [
       {
-        "name": "SATURATE with ARSKGG x VERNI MUBA",
+        "name": "The Simple Remedy",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": 26.22,
+    "price": 10,
     "age": null,
-    "ticketUrl": null,
-    "poster": null,
+    "ticketUrl": "https://www.ticketweb.com/event/the-simple-remedy-carols-pub-tickets/14380424",
+    "poster": "https://carolspub.com/media/artists/the-simple-remedy-2.jpg",
     "venueInfo": {
-      "name": "Chop Shop",
-      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
-      "city": "Chicago",
-      "url": null
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     },
     "sourceList": [
-      "dice"
+      "venue-site"
     ],
     "resolved": true
   },
@@ -4984,6 +5324,102 @@
     "resolved": true
   },
   {
+    "id": "show_14056ln",
+    "date": "2026-12-13",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Andy Brown 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/andy-brown-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/11/Andy-Brown-Guitar.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1lt93cn",
+    "date": "2026-12-13",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Andy Brown 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/andy-brown-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/11/Andy-Brown-Guitar.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_mbde7v",
+    "date": "2026-12-13",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Andrew Toombs The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/andrew-toombs-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2021/05/Andrew-Toombs.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1165tp9",
     "date": "2026-12-13",
     "time": null,
@@ -5041,6 +5477,38 @@
       "address": "700 S Wabash Ave",
       "city": "Chicago",
       "url": "https://buddyguy.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_196gpyu",
+    "date": "2026-12-13",
+    "time": "12:00",
+    "slot": "afternoon",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Chicago Bears @ Miami Dolphins",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#sports-event-12-13-26",
+    "poster": "https://carolspub.com/media/artists/bears-12-13-26.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     },
     "sourceList": [
       "venue-site"
@@ -5354,6 +5822,70 @@
     "resolved": true
   },
   {
+    "id": "show_few7l1",
+    "date": "2026-12-14",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Blueshift Big Band 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/blueshift-big-band-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/12/Blue-Shift-Big-Band.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_x804c1",
+    "date": "2026-12-14",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Blueshift Big Band 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/blueshift-big-band-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/12/Blue-Shift-Big-Band.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_nu0xno",
     "date": "2026-12-14",
     "time": "02:00",
@@ -5486,6 +6018,70 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_190ai6d",
+    "date": "2026-12-15",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chi-Town Trumpet Summit 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/chi-town-trumpet-summit-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2025/12/ChiTown-Trumpet-Summit.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1qteexd",
+    "date": "2026-12-15",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chi-Town Trumpet Summit 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/chi-town-trumpet-summit-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2025/12/ChiTown-Trumpet-Summit.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
       "venue-site"
@@ -5748,6 +6344,102 @@
       "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
       "city": null,
       "url": "https://www.wintersjazzclub.com/events/chris-white-trio-3-person-choir-a-charlie-brown-christmas-17"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_hvmwme",
+    "date": "2026-12-16",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Charles Heath 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/charles-heath-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/01/Charles-Heath-2.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_zoqtde",
+    "date": "2026-12-16",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Charles Heath 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/charles-heath-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/01/Charles-Heath-2.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_3raqj8",
+    "date": "2026-12-16",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Gavin Eckler The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/gavin-eckler-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/10/Gavin-Eckler.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
       "venue-site"
@@ -6075,6 +6767,102 @@
     "resolved": true
   },
   {
+    "id": "show_1m71h8i",
+    "date": "2026-12-17",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Mario Abney 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/mario-abney-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/02/Abney-Effect-Electrified.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_4z1c0e",
+    "date": "2026-12-17",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Mario Abney 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/mario-abney-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/02/Abney-Effect-Electrified.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_95t445",
+    "date": "2026-12-17",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Gavin Eckler The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/gavin-eckler-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/10/Gavin-Eckler.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1iz53jn",
     "date": "2026-12-17",
     "time": null,
@@ -6100,6 +6888,38 @@
       "address": "700 S Wabash Ave",
       "city": "Chicago",
       "url": "https://buddyguy.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1kddk8j",
+    "date": "2026-12-17",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Greylan James",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/greylan-james-presents-wedding-season-carols-pub-tickets/14361314",
+    "poster": "https://carolspub.com/media/artists/greylan-james.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     },
     "sourceList": [
       "venue-site"
@@ -6331,6 +7151,102 @@
     "resolved": true
   },
   {
+    "id": "show_alh2oo",
+    "date": "2026-12-18",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Derrick Gardner & The Jazz Prophets 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/derrick-gardner-the-jazz-prophets-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/09/Derrick-Gardner.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_sekzfo",
+    "date": "2026-12-18",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Derrick Gardner & The Jazz Prophets 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/derrick-gardner-the-jazz-prophets-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/09/Derrick-Gardner.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_8fwazu",
+    "date": "2026-12-18",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Isaiah Spencer The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/isaiah-spencer-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2021/09/Isaiah-Spencer-4.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_17x5y7w",
     "date": "2026-12-18",
     "time": null,
@@ -6439,6 +7355,38 @@
     },
     "sourceList": [
       "askapunk"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_4szk5r",
+    "date": "2026-12-18",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Bootleggers",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 8,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/bootleggers-carols-pub-tickets/15049563",
+    "poster": "https://carolspub.com/media/artists/boot-leggers-3.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
     ],
     "resolved": true
   },
@@ -6694,7 +7642,7 @@
     ],
     "openers": [],
     "genres": [],
-    "price": 10,
+    "price": 11,
     "age": null,
     "ticketUrl": null,
     "poster": null,
@@ -6870,6 +7818,102 @@
     "resolved": true
   },
   {
+    "id": "show_1sga32x",
+    "date": "2026-12-19",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Derrick Gardner & The Jazz Prophets 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/derrick-gardner-the-jazz-prophets-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/09/Derrick-Gardner.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_b89xut",
+    "date": "2026-12-19",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Derrick Gardner & The Jazz Prophets 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/derrick-gardner-the-jazz-prophets-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/09/Derrick-Gardner.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1vukmqz",
+    "date": "2026-12-19",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Isaiah Spencer The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/isaiah-spencer-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2021/09/Isaiah-Spencer-4.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_a1vu4m",
     "date": "2026-12-19",
     "time": null,
@@ -6902,41 +7946,73 @@
     "resolved": true
   },
   {
-    "id": "show_15dzhup",
+    "id": "show_182x2xv",
     "date": "2026-12-19",
-    "time": "22:00",
-    "slot": "late",
-    "venue": "Chop Shop",
-    "venueId": "chop-shop",
-    "hood": "Wicker Park",
+    "time": "19:20",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
     "headliners": [
       {
-        "name": "VIPERACTIVE",
+        "name": "Chicago Bears @ Buffalo Bills",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": 32.77,
+    "price": "FREE",
     "age": null,
-    "ticketUrl": null,
-    "poster": null,
+    "ticketUrl": "https://carolspub.com/music.html#sports-event-12-19-26",
+    "poster": "https://carolspub.com/media/artists/bears-12-19-26.jpg",
     "venueInfo": {
-      "name": "Chop Shop",
-      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
-      "city": "Chicago",
-      "url": null
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     },
     "sourceList": [
-      "dice"
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_g71voh",
+    "date": "2026-12-19",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Buddy Damen & The Last Call",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 8,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/buddy-damen-the-last-carols-pub-tickets/14380474",
+    "poster": "https://carolspub.com/media/artists/buddy-damen.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
     ],
     "resolved": true
   },
   {
     "id": "show_1vwe63i",
     "date": "2026-12-19",
-    "time": "20:00",
+    "time": "19:00",
     "slot": "evening",
     "venue": "Elastic Arts",
     "venueId": "elastic-arts",
@@ -6953,7 +8029,7 @@
     "price": null,
     "age": null,
     "ticketUrl": null,
-    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6aee52cd533a09651a979af6/1794947027509/CJS+FInal+Flyer+%281%29.jpg?format=1500w",
+    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6aee52cd533a09651a979af6/1796163306687/CJS+FInal+Flyer+%281%29.jpg?format=1500w",
     "venueInfo": {
       "name": "Elastic Arts",
       "address": null,
@@ -7183,6 +8259,102 @@
       "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
       "city": null,
       "url": "https://www.wintersjazzclub.com/events/chris-madsen-quartet-with-alyssa-allgood-an-evening-of-mostly-christmas-blues-for-the-naughty-nice-4"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_yma0p5",
+    "date": "2026-12-20",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Andy Brown 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/andy-brown-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/11/Andy-Brown-Guitar.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1gfdxg5",
+    "date": "2026-12-20",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Andy Brown 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/andy-brown-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/11/Andy-Brown-Guitar.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_181ara1",
+    "date": "2026-12-20",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Andrew Toombs The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/andrew-toombs-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2021/05/Andrew-Toombs.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
       "venue-site"
@@ -7478,6 +8650,70 @@
     "resolved": true
   },
   {
+    "id": "show_1we1e2c",
+    "date": "2026-12-21",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Tom Garling Jazz Orchestra 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/tom-garling-jazz-orchestra-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/11/Tom-Garling-Jazz-Orchestra.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_f618u8",
+    "date": "2026-12-21",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Tom Garling Jazz Orchestra 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/tom-garling-jazz-orchestra-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/11/Tom-Garling-Jazz-Orchestra.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1iy5to4",
     "date": "2026-12-21",
     "time": "20:00",
@@ -7535,6 +8771,70 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_esxxv2",
+    "date": "2026-12-22",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Tenor Time 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/tenor-time-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2025/12/Tenor-Time.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_wm1um2",
+    "date": "2026-12-22",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Tenor Time 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/tenor-time-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2025/12/Tenor-Time.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
       "venue-site"
@@ -7669,6 +8969,102 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1ep4z7o",
+    "date": "2026-12-23",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Charles Heath 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/charles-heath-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/01/Charles-Heath-2.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1wi8vyo",
+    "date": "2026-12-23",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Charles Heath 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/charles-heath-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/01/Charles-Heath-2.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1cb4lan",
+    "date": "2026-12-23",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Markus Rutz The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/markus-rutz-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/10/Markus-Rutz.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
       "venue-site"
@@ -7868,6 +9264,38 @@
     "resolved": true
   },
   {
+    "id": "show_hp9by3",
+    "date": "2026-12-24",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Jazz Showcase",
+    "venueId": "jazz-showcase",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Dee Alexander Quartet",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://jazzshowcase.turntabletickets.com/shows/7611/?date=2026-12-24",
+    "poster": null,
+    "venueInfo": {
+      "name": "Jazz Showcase",
+      "address": null,
+      "city": "Chicago",
+      "url": "https://www.jazzshowcase.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1nfkuso",
     "date": "2026-12-24",
     "time": "23:59",
@@ -8002,6 +9430,102 @@
     "resolved": true
   },
   {
+    "id": "show_uzc52c",
+    "date": "2026-12-26",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Hans Luchs 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/hans-luchs-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/10/Hans-Luchs.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1csg1tc",
+    "date": "2026-12-26",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Hans Luchs 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/hans-luchs-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/10/Hans-Luchs.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_payg5v",
+    "date": "2026-12-26",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Hans Luchs The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/hans-luchs-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/10/Hans-Luchs.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1st9pdn",
     "date": "2026-12-26",
     "time": null,
@@ -8027,6 +9551,38 @@
       "address": "700 S Wabash Ave",
       "city": "Chicago",
       "url": "https://buddyguy.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_190f2t6",
+    "date": "2026-12-26",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "The Matt Martin Duo",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 8,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/the-matt-martin-duo-carols-pub-tickets/15049673",
+    "poster": "https://carolspub.com/media/artists/the-matt-martin-duo.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     },
     "sourceList": [
       "venue-site"
@@ -8360,6 +9916,102 @@
     "resolved": true
   },
   {
+    "id": "show_4y74j4",
+    "date": "2026-12-27",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Andy Brown 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/andy-brown-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/11/Andy-Brown-Guitar.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_mrb1a4",
+    "date": "2026-12-27",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Andy Brown 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/andy-brown-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/11/Andy-Brown-Guitar.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1vz5psv",
+    "date": "2026-12-27",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Andy Brown The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/andy-brown-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/11/Andy-Brown-Guitar-4.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_105wkek",
     "date": "2026-12-27",
     "time": null,
@@ -8520,31 +10172,63 @@
     "resolved": true
   },
   {
-    "id": "show_wilepn",
-    "date": "2026-12-27",
-    "time": "17:30",
-    "slot": "evening",
-    "venue": "Winter's Jazz Club",
-    "venueId": "winter-s-jazz-club",
+    "id": "show_q6quy4",
+    "date": "2026-12-28",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
     "hood": null,
     "headliners": [
       {
-        "name": "Bobbi Wilsyn & Company - Celebrate my Birthday and the Great American Songbook with Me!",
+        "name": "Shout Section Big Band 1st Set",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": null,
+    "price": 20,
     "age": null,
-    "ticketUrl": "https://www.wintersjazzclub.com/events/bobbi-wilsyn-company-celebrate-my-birthday-and-the-great-american-songbook-with-me",
-    "poster": "https://static.wixstatic.com/media/8ffa2d_da91d3bce6cf45019ac540f57fee4b84~mv2.jpg/v1/fill/w_1461,h_1096,al_c,q_85/8ffa2d_da91d3bce6cf45019ac540f57fee4b84~mv2.jpg",
+    "ticketUrl": "https://andysjazzclub.com/events/shout-section-big-band-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/12/Shout-Section-Big-Band.jpg",
     "venueInfo": {
-      "name": "Winter's Jazz Club",
-      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
+      "name": "Andy's Jazz Club",
+      "address": null,
       "city": null,
-      "url": "https://www.wintersjazzclub.com/events/bobbi-wilsyn-company-celebrate-my-birthday-and-the-great-american-songbook-with-me"
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_17zurp4",
+    "date": "2026-12-28",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Shout Section Big Band 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/shout-section-big-band-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/12/Shout-Section-Big-Band.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
       "venue-site"
@@ -8609,6 +10293,70 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1k5z3o5",
+    "date": "2026-12-29",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Tenor Time 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/tenor-time-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2025/12/Tenor-Time.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_2xyyg1",
+    "date": "2026-12-29",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Tenor Time 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/tenor-time-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2025/12/Tenor-Time.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
       "venue-site"
@@ -8705,6 +10453,102 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_chiztu",
+    "date": "2026-12-30",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Charles Heath 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/charles-heath-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/01/Charles-Heath-2.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_uamwku",
+    "date": "2026-12-30",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Charles Heath 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/charles-heath-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/01/Charles-Heath-2.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_eh5zu5",
+    "date": "2026-12-30",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Markus Rutz The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/markus-rutz-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/10/Markus-Rutz.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
       "venue-site"
@@ -8872,6 +10716,102 @@
     "resolved": true
   },
   {
+    "id": "show_13os6p0",
+    "date": "2026-12-31",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "New Years Eve 1st Seating",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 30,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/new-years-eve-1st-seating/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/10/Mario-Abney-4.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1f63iwg",
+    "date": "2026-12-31",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "New Years Eve 2nd Seating",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 40,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/new-years-eve-2nd-seating/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/10/Mario-Abney-4.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_lmkkdx",
+    "date": "2026-12-31",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "New Years Eve 3rd Seating",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 35,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/new-years-eve-3rd-seating/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/10/Mario-Abney-4.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_12q7rxl",
     "date": "2026-12-31",
     "time": "20:00",
@@ -8900,6 +10840,38 @@
     },
     "sourceList": [
       "askapunk"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_gk32t5",
+    "date": "2026-12-31",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Knockaround The Clock",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/new-years-eve-party-with-carols-pub-tickets/14380234",
+    "poster": "https://carolspub.com/media/artists/knockaround-the-clock.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
     ],
     "resolved": true
   },
@@ -9140,6 +11112,134 @@
     "resolved": true
   },
   {
+    "id": "show_1xh8jds",
+    "date": "2027-01-01",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Marques Carroll 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/marques-carroll-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2021/07/Marques-Carroll-2.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_g98e5o",
+    "date": "2027-01-01",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Marques Carroll 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/marques-carroll-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2021/07/Marques-Carroll-2.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_ovvd50",
+    "date": "2027-01-01",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "AlecTet The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/alectet-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/06/Micah-Collier.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1kmxahr",
+    "date": "2027-01-01",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Connor O'Shea & Company",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 8,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/connor-oshea-company-presents-carols-pub-tickets/15064393",
+    "poster": "https://carolspub.com/media/artists/connor-oshea-and-company.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_xsijw2",
     "date": "2027-01-01",
     "time": "20:00",
@@ -9277,6 +11377,102 @@
       "address": "226 W Ontario",
       "city": "Chicago",
       "url": "https://sound-bar.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1a74t9d",
+    "date": "2027-01-02",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Marques Carroll 1st Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/marques-carroll-1st-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2021/07/Marques-Carroll-2.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1s08q0d",
+    "date": "2027-01-02",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Marques Carroll 2nd Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/marques-carroll-2nd-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2021/07/Marques-Carroll-2.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1kpb36t",
+    "date": "2027-01-02",
+    "time": null,
+    "slot": null,
+    "venue": "Andy's Jazz Club",
+    "venueId": "andy-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "AlecTet The Late Set",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://andysjazzclub.com/events/alectet-the-late-set/",
+    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/06/Micah-Collier.jpg",
+    "venueInfo": {
+      "name": "Andy's Jazz Club",
+      "address": null,
+      "city": null,
+      "url": "https://andysjazzclub.com/music-calendar/"
     },
     "sourceList": [
       "venue-site"
@@ -9434,6 +11630,38 @@
     "resolved": true
   },
   {
+    "id": "show_1tzr3lb",
+    "date": "2027-01-03",
+    "time": "15:25",
+    "slot": "afternoon",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Chicago Bears vs Detroit Lions",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#sports-event-01-03-27",
+    "poster": "https://carolspub.com/media/artists/bears-01-03-27.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_kg8dyy",
     "date": "2027-01-03",
     "time": "16:00",
@@ -9459,6 +11687,38 @@
       "address": null,
       "city": "Chicago",
       "url": "https://www.jazzshowcase.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_by5n31",
+    "date": "2027-01-08",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Brandon Good",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/brandon-good-carols-pub-tickets/14443974",
+    "poster": "https://carolspub.com/media/artists/brandon-good.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     },
     "sourceList": [
       "venue-site"
@@ -9868,6 +12128,70 @@
     "resolved": true
   },
   {
+    "id": "show_vped8f",
+    "date": "2027-01-17",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "Garcia's",
+    "venueId": "garcia-s",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Let’s Go Girls: Oops! All Dolly!",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.ticketmaster.com/lets-go-girls-oops-all-dolly-chicago-illinois-01-17-2027/event/04006579A1FA41D1",
+    "poster": null,
+    "venueInfo": {
+      "name": "Garcia's",
+      "address": "1001 W Washington Blvd",
+      "city": "Chicago",
+      "url": "https://garciaschicago.live"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_o0132j",
+    "date": "2027-01-22",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Amy Kelly and the Beaver Moon Band",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 7,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/amy-kelly-the-beaver-carols-pub-tickets/14450934",
+    "poster": "https://carolspub.com/media/artists/amy-kelly.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1huxhfu",
     "date": "2027-01-22",
     "time": "19:00",
@@ -9928,6 +12252,38 @@
     },
     "sourceList": [
       "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_l47mim",
+    "date": "2027-01-23",
+    "time": "18:00",
+    "slot": "evening",
+    "venue": "Cobra Lounge",
+    "venueId": "cobra-lounge",
+    "hood": "West Town",
+    "headliners": [
+      {
+        "name": "Vs Self / Stella",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 29,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Cobra Lounge",
+      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
     ],
     "resolved": true
   },
@@ -10451,6 +12807,38 @@
     "resolved": true
   },
   {
+    "id": "show_14b7njm",
+    "date": "2027-02-05",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "John Hollier & the Rêverie: Somewhere Down the Road Tour",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/john-hollier-the-reverie-carols-pub-tickets/14418794",
+    "poster": "https://carolspub.com/media/artists/john-hollier.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_dnnoxf",
     "date": "2027-02-05",
     "time": "20:00",
@@ -10643,6 +13031,38 @@
     "resolved": true
   },
   {
+    "id": "show_1vyusgj",
+    "date": "2027-02-12",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Matt Schuster",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/matt-schuster-acoustic-carols-pub-tickets/14361304",
+    "poster": "https://carolspub.com/media/artists/matt-schuster.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_kf39yf",
     "date": "2027-02-12",
     "time": "20:00",
@@ -10739,6 +13159,38 @@
     "resolved": true
   },
   {
+    "id": "show_1dj47mi",
+    "date": "2027-02-18",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Cole Phillips",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 15,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/cole-phillips-the-carols-pub-tickets/15079823?pl=carolspub&REFID=carolswbst",
+    "poster": "https://carolspub.com/media/artists/cole-phillips.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_vox6oy",
     "date": "2027-02-18",
     "time": "20:00",
@@ -10764,6 +13216,38 @@
       "address": "1001 W Washington Blvd",
       "city": "Chicago",
       "url": "https://garciaschicago.live"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_hd3d1s",
+    "date": "2027-02-19",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Cloverdale Records Tour",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 15,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/cloverdale-records-tour-carols-pub-tickets/14422204",
+    "poster": "https://carolspub.com/media/artists/cloverdale-records-tour.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     },
     "sourceList": [
       "venue-site"
@@ -10931,6 +13415,38 @@
     "resolved": true
   },
   {
+    "id": "show_gnjxt9",
+    "date": "2027-02-25",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "McCoy Moore",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 15,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/mccoy-moore-tyin-carols-pub-tickets/14395884",
+    "poster": "https://carolspub.com/media/artists/mccoy-moore.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_i8fork",
     "date": "2027-02-25",
     "time": "20:00",
@@ -10988,6 +13504,38 @@
       "address": "2105 S State St.",
       "city": "Chicago",
       "url": "https://www.reggieslive.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_b28hlo",
+    "date": "2027-02-26",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Corduroy Cadets",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 15,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/corduroy-cadets-live-carols-pub-tickets/14422184",
+    "poster": "https://carolspub.com/media/artists/corduroy-cadets.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     },
     "sourceList": [
       "venue-site"
@@ -11059,6 +13607,38 @@
     "resolved": true
   },
   {
+    "id": "show_1nuasy8",
+    "date": "2027-02-27",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Kaitlin Butts",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 25,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/kaitlin-butts-the-carols-pub-tickets/14443794",
+    "poster": "https://carolspub.com/media/artists/kaitlin-butts.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_ua0tj7",
     "date": "2027-02-27",
     "time": "19:00",
@@ -11123,6 +13703,38 @@
     "resolved": true
   },
   {
+    "id": "show_y44wcx",
+    "date": "2027-02-28",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Kaitlin Butts",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 25,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/kaitlin-butts-the-carols-pub-tickets/15060283?pl=carolspub&REFID=carolswbst",
+    "poster": "https://carolspub.com/media/artists/kaitlin-butts.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_9x192y",
     "date": "2027-03-04",
     "time": "19:00",
@@ -11171,7 +13783,7 @@
     ],
     "openers": [],
     "genres": [],
-    "price": 26.22,
+    "price": 32.77,
     "age": null,
     "ticketUrl": null,
     "poster": null,
@@ -11443,38 +14055,6 @@
     "resolved": true
   },
   {
-    "id": "show_fil8cl",
-    "date": "2027-04-07",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Garcia's",
-    "venueId": "garcia-s",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Kneebody",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.ticketmaster.com/kneebody-chicago-illinois-04-07-2027/event/0400657206B9E20B",
-    "poster": null,
-    "venueInfo": {
-      "name": "Garcia's",
-      "address": "1001 W Washington Blvd",
-      "city": "Chicago",
-      "url": "https://garciaschicago.live"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
     "id": "show_6o7whf",
     "date": "2027-04-08",
     "time": "21:00",
@@ -11571,6 +14151,38 @@
     "resolved": true
   },
   {
+    "id": "show_c3x4w6",
+    "date": "2027-04-16",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Kaylee Rose",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 12.5,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/kaylee-rose-carols-pub-tickets/14385014",
+    "poster": "https://carolspub.com/media/artists/kaylee-rose-2.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1w411b5",
     "date": "2027-04-23",
     "time": "20:00",
@@ -11660,6 +14272,38 @@
       "address": "2105 S State St.",
       "city": "Chicago",
       "url": "https://www.reggieslive.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_103r556",
+    "date": "2027-05-01",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Dalton & The Sheriffs",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/dalton-the-sheriffs-carols-pub-tickets/14412564",
+    "poster": "https://carolspub.com/media/artists/dalton-solo.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     },
     "sourceList": [
       "venue-site"
