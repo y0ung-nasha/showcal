@@ -1,389 +1,5 @@
 [
   {
-    "id": "show_mdydvl",
-    "date": "2026-12-02",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Charles Heath 1st Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/charles-heath-1st-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/01/Charles-Heath-2.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1472aml",
-    "date": "2026-12-02",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Charles Heath 2nd Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/charles-heath-2nd-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/01/Charles-Heath-2.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1q5h88e",
-    "date": "2026-12-02",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Richie Pardo The Late Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 10,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/richie-pardo-the-late-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/10/Richie-Pardo.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_igk697",
-    "date": "2026-12-02",
-    "time": null,
-    "slot": null,
-    "venue": "Buddy Guy's Legends",
-    "venueId": "buddy-guy-s-legends",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "BROTHER JOHN – Host The Jam",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.etix.com/ticket/p/98399991/brother-john-host-the-jam-chicago-buddy-guys-legends?partner_id=100",
-    "poster": null,
-    "venueInfo": {
-      "name": "Buddy Guy's Legends",
-      "address": "700 S Wabash Ave",
-      "city": "Chicago",
-      "url": "https://buddyguy.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1wdqsih",
-    "date": "2026-12-02",
-    "time": null,
-    "slot": null,
-    "venue": "Dorian's",
-    "venueId": "dorian-s",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Nick Mazzarella Trio",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://throughtherecordshop.com/events/nick-mazzarella-trio-2/",
-    "poster": null,
-    "venueInfo": {
-      "name": "Dorian's",
-      "address": "1939 W North Ave.",
-      "city": "Chicago",
-      "url": "https://throughtherecordshop.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1p05gok",
-    "date": "2026-12-02",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Garcia's",
-    "venueId": "garcia-s",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "BTTRFLY",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.ticketmaster.com/bttrfly-quintet-chicago-illinois-12-02-2026/event/0400651AEF0D6909",
-    "poster": null,
-    "venueInfo": {
-      "name": "Garcia's",
-      "address": "1001 W Washington Blvd",
-      "city": "Chicago",
-      "url": "https://garciaschicago.live"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1m2wyi4",
-    "date": "2026-12-02",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Jazz Showcase",
-    "venueId": "jazz-showcase",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Bob Lark",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://jazzshowcase.turntabletickets.com/shows/6121/?date=2026-12-02",
-    "poster": null,
-    "venueInfo": {
-      "name": "Jazz Showcase",
-      "address": null,
-      "city": "Chicago",
-      "url": "https://www.jazzshowcase.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_17u1d8f",
-    "date": "2026-12-02",
-    "time": "18:30",
-    "slot": "evening",
-    "venue": "Joe's on Weed",
-    "venueId": "joe-s-on-weed",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "MEN IN BLAZERS LIVE! IN CHICAGO",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20.22,
-    "age": null,
-    "ticketUrl": "https://www.ticketweb.com/event/men-in-blazers-podcast-joes-on-weed-street-tickets/14393574?pl=joesbar",
-    "poster": "https://images.squarespace-cdn.com/content/v1/690405edd993541e9f21892f/1792800076276-PGF1R55L6POG3TYMP2FD/2026.12.2_MIB_16-9.jpg",
-    "venueInfo": {
-      "name": "Joe's on Weed",
-      "address": "940 W Weed St.",
-      "city": "Chicago",
-      "url": "https://www.joesbar.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1l7rjzr",
-    "date": "2026-12-02",
-    "time": "20:30",
-    "slot": "evening",
-    "venue": "Rosa's Lounge",
-    "venueId": "rosa-s-lounge",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Giulio Brouzet – Chromatic Harmonica meets Chicago blues - Acoustic Series – 8:30 PM",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.rosaslounge.com/shows/394244",
-    "poster": "https://files.seatengine.com/talent/headshots/photos/84087/full/data",
-    "venueInfo": {
-      "name": "Rosa's Lounge",
-      "address": "3420 W Armitage Ave.",
-      "city": "Chicago",
-      "url": "https://www.rosaslounge.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_nqbs0c",
-    "date": "2026-12-02",
-    "time": "21:30",
-    "slot": "evening",
-    "venue": "Rosa's Lounge",
-    "venueId": "rosa-s-lounge",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Stefan Hillesheim Band",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.rosaslounge.com/shows/394213",
-    "poster": "https://files.seatengine.com/talent/headshots/photos/89160/full/data",
-    "venueInfo": {
-      "name": "Rosa's Lounge",
-      "address": "3420 W Armitage Ave.",
-      "city": "Chicago",
-      "url": "https://www.rosaslounge.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_y776w1",
-    "date": "2026-12-02",
-    "time": "19:30",
-    "slot": "evening",
-    "venue": "The CheckOut",
-    "venueId": "the-checkout",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "ACM Presents Score & Screen: Aelita Queen of Mars",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "The CheckOut",
-      "address": "4116 North Clark Street, Chicago, Illinois 60613, United States",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_18kigy1",
-    "date": "2026-12-02",
-    "time": "18:30",
-    "slot": "evening",
-    "venue": "Winter's Jazz Club",
-    "venueId": "winter-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Patricia Barber:  Songs of the Season and Repertoire Favorites",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.wintersjazzclub.com/events/patricia-barber-songs-of-the-season-and-repertoire-favorites-4",
-    "poster": "https://static.wixstatic.com/media/8ffa2d_f93d45d5fbd645a39ebc60ebe2a3b1c7~mv2.jpg/v1/fill/w_1000,h_800,al_c,q_85/8ffa2d_f93d45d5fbd645a39ebc60ebe2a3b1c7~mv2.jpg",
-    "venueInfo": {
-      "name": "Winter's Jazz Club",
-      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
-      "city": null,
-      "url": "https://www.wintersjazzclub.com/events/patricia-barber-songs-of-the-season-and-repertoire-favorites-4"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
     "id": "show_7gcfz1",
     "date": "2026-12-03",
     "time": null,
@@ -560,13 +176,45 @@
     ],
     "openers": [],
     "genres": [],
-    "price": 30.12,
+    "price": 38.15,
     "age": null,
     "ticketUrl": null,
     "poster": null,
     "venueInfo": {
       "name": "Cobra Lounge",
       "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1ig4cf8",
+    "date": "2026-12-03",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "Color Club",
+    "venueId": "color-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Gay Guy Music Video Night: The Real Housewives Edition",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Color Club",
+      "address": "4146 North Elston Avenue, Chicago, Illinois 60618, United States",
       "city": "Chicago",
       "url": null
     },
@@ -1403,7 +1051,7 @@
     ],
     "openers": [],
     "genres": [],
-    "price": null,
+    "price": 30,
     "age": null,
     "ticketUrl": null,
     "poster": null,
@@ -1447,6 +1095,38 @@
     },
     "sourceList": [
       "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_7bvobc",
+    "date": "2026-12-04",
+    "time": "19:30",
+    "slot": "evening",
+    "venue": "The CheckOut",
+    "venueId": "the-checkout",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Centennial V: Origin of Animal – Celebrating the Music of Miles Davis, John Coltrane, and George Martin",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 29.87,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "The CheckOut",
+      "address": "4116 North Clark Street, Chicago, Illinois 60613, United States",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
     ],
     "resolved": true
   },
@@ -2070,7 +1750,7 @@
     ],
     "openers": [],
     "genres": [],
-    "price": null,
+    "price": 25,
     "age": null,
     "ticketUrl": null,
     "poster": null,
@@ -2129,34 +1809,34 @@
     "resolved": true
   },
   {
-    "id": "show_2ika17",
+    "id": "show_12c0eft",
     "date": "2026-12-05",
-    "time": "19:00",
-    "slot": "evening",
-    "venue": "The BlkRoom",
-    "venueId": "the-blkroom",
+    "time": "22:00",
+    "slot": "late",
+    "venue": "Spybar",
+    "venueId": "spybar",
     "hood": null,
     "headliners": [
       {
-        "name": "DA’LIGHTBEAM Presents “The End’",
+        "name": "longstoryshort East Side Envy Tour",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": null,
+    "price": 25,
     "age": null,
-    "ticketUrl": "https://www.theblkroom.org/event-calendar/9ju4x6tlqcbrg4m3vd1bek0tibrs5g",
-    "poster": "https://images.squarespace-cdn.com/content/v1/65491ead7b54db38b7154d33/1795647558047-CDQ7HREEN7MHAUJLFPVK/12.05%2C+THE+END.jpg",
+    "ticketUrl": null,
+    "poster": null,
     "venueInfo": {
-      "name": "The BlkRoom",
-      "address": "4015 W Carroll Ave Unit 204",
+      "name": "SPYBAR",
+      "address": "646 N Franklin St, Chicago, IL 60654, USA",
       "city": "Chicago",
-      "url": "https://www.theblkroom.org"
+      "url": null
     },
     "sourceList": [
-      "venue-site"
+      "dice"
     ],
     "resolved": true
   },
@@ -2413,6 +2093,38 @@
     },
     "sourceList": [
       "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_17s1q14",
+    "date": "2026-12-06",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "Cobra Lounge",
+    "venueId": "cobra-lounge",
+    "hood": "West Town",
+    "headliners": [
+      {
+        "name": "Whores / Salvation / Daundry",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 26,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Cobra Lounge",
+      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
     ],
     "resolved": true
   },
@@ -2742,6 +2454,38 @@
       "address": "5062 N Lincoln Ave",
       "city": "Chicago",
       "url": "https://theatlanticbarandgrill.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_jr4629",
+    "date": "2026-12-06",
+    "time": "18:30",
+    "slot": "evening",
+    "venue": "The BlkRoom",
+    "venueId": "the-blkroom",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Song of Solomon Live",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.theblkroom.org/event-calendar/song-of-solomon-live",
+    "poster": "https://images.squarespace-cdn.com/content/v1/65491ead7b54db38b7154d33/1796268675452-SSUL92J6B25GWRBYKY34/RenderedImage.JPEG",
+    "venueInfo": {
+      "name": "The BlkRoom",
+      "address": "4015 W Carroll Ave Unit 204",
+      "city": "Chicago",
+      "url": "https://www.theblkroom.org"
     },
     "sourceList": [
       "venue-site"
@@ -3180,7 +2924,7 @@
     "hood": null,
     "headliners": [
       {
-        "name": "TIPSY TUESDAY WITH RAY —Drink specials, light snacks, Free Entry, Free Parking",
+        "name": "TIPSY TUESDAY WITH RAY —Drink specials, light snacks, Free Entry, Free Parking ",
         "genre": "music",
         "role": "headliner"
       }
@@ -3190,12 +2934,12 @@
     "price": null,
     "age": null,
     "ticketUrl": "https://www.leesunleadedblues.com/event-details/tipsy-tuesday-with-ray-drink-specials-light-snacks-free-entry-free-parking-2026-12-08-20-00",
-    "poster": "https://static.wixstatic.com/media/17e034_e23b0d01b2c74976b54d30b6084e3d85~mv2.jpg",
+    "poster": "https://static.wixstatic.com/media/17e034_e23b0d01b2c74976b54d30b6084e3d85~mv2.jpg/v1/fill/w_1024,h_1365,al_c,q_85/17e034_e23b0d01b2c74976b54d30b6084e3d85~mv2.jpg",
     "venueInfo": {
       "name": "Lee's Unleaded Blues",
-      "address": "7401 S South Chicago Ave",
-      "city": "Chicago",
-      "url": "https://www.leesunleadedblues.com"
+      "address": "7401 S South Chicago Ave, Chicago, IL 60619, USA",
+      "city": null,
+      "url": "https://www.leesunleadedblues.com/event-details/tipsy-tuesday-with-ray-drink-specials-light-snacks-free-entry-free-parking-2026-12-08-20-00"
     },
     "sourceList": [
       "venue-site"
@@ -3263,38 +3007,6 @@
     },
     "sourceList": [
       "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_k457us",
-    "date": "2026-12-08",
-    "time": "19:00",
-    "slot": "evening",
-    "venue": "The CheckOut",
-    "venueId": "the-checkout",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Merry Measures",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "The CheckOut",
-      "address": "4116 North Clark Street, Chicago, Illinois 60613, United States",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
     ],
     "resolved": true
   },
@@ -4164,6 +3876,38 @@
     "resolved": true
   },
   {
+    "id": "show_jaxxb0",
+    "date": "2026-12-11",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Robbie Gold (Acoustic) and South Of Lonesome (Vinyl DJ)",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#robbie-gold-acoustic-and-south-of-lonesome-vinyl-dj-event-12-11-26",
+    "poster": "https://carolspub.com/media/artists/robbie-gold-and-south-of-lonesome.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_10jzgny",
     "date": "2026-12-11",
     "time": "19:00",
@@ -4459,6 +4203,59 @@
     },
     "sourceList": [
       "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1927q9u",
+    "date": "2026-12-11",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Liar's Club",
+    "venueId": "liar-s-club",
+    "hood": "West Town",
+    "headliners": [
+      {
+        "name": "Canadian Rifle",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [
+      {
+        "name": "The Slow Death",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "Flesh Panthers",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "Daniel James Gang",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "War Effort",
+        "genre": "music",
+        "role": "opener"
+      }
+    ],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/canadian-rifle-the-slow-death-flesh-panthers-daniel-james-gang-war-effort",
+    "poster": "https://chicago.askapunk.net/media/9ec649ef1fa1a189524803d5ed38222d.jpg",
+    "venueInfo": {
+      "name": "Liar's Club",
+      "address": "1665 W Fullerton Ave, Chicago, IL 60614",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    },
+    "sourceList": [
+      "askapunk"
     ],
     "resolved": true
   },
@@ -4817,38 +4614,6 @@
     },
     "sourceList": [
       "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_f3fb6w",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Cobra Lounge",
-    "venueId": "cobra-lounge",
-    "hood": "West Town",
-    "headliners": [
-      {
-        "name": "Rectal Hygienics / Drunks With Guns / Cadaver Dog / Problem Masturbator",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Cobra Lounge",
-      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
     ],
     "resolved": true
   },
@@ -5550,6 +5315,38 @@
     },
     "sourceList": [
       "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_15zf2a2",
+    "date": "2026-12-13",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "Color Club",
+    "venueId": "color-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Malt Adult #35",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Color Club",
+      "address": "4146 North Elston Avenue, Chicago, Illinois 60618, United States",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
     ],
     "resolved": true
   },
@@ -6927,6 +6724,38 @@
     "resolved": true
   },
   {
+    "id": "show_166zrdz",
+    "date": "2026-12-17",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Color Club",
+    "venueId": "color-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "LAVENDER: Queer Dance Social",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Color Club",
+      "address": "4146 North Elston Avenue, Chicago, Illinois 60618, United States",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_9bmgij",
     "date": "2026-12-17",
     "time": "21:00",
@@ -8010,7 +7839,7 @@
     "resolved": true
   },
   {
-    "id": "show_1vwe63i",
+    "id": "show_1rpj3r4",
     "date": "2026-12-19",
     "time": "19:00",
     "slot": "evening",
@@ -8019,7 +7848,7 @@
     "hood": null,
     "headliners": [
       {
-        "name": "CHARLES JOSEPH SMITH’S AVANT GARDE CHRISTMAS — Elastic Arts Foundation",
+        "name": "CHARLES JOSEPH SMITH’S AVANT GARDE CHRISTMAS w/ Al Scorch, Alynda Segarra, Sen Morimoto, Beau Wanzer (DJ) — Elastic Arts Foundation",
         "genre": "music",
         "role": "headliner"
       }
@@ -8029,7 +7858,7 @@
     "price": null,
     "age": null,
     "ticketUrl": null,
-    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6aee52cd533a09651a979af6/1796163306687/CJS+FInal+Flyer+%281%29.jpg?format=1500w",
+    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6aee52cd533a09651a979af6/1796243142633/IMG_20261118_173732.jpg?format=1500w",
     "venueInfo": {
       "name": "Elastic Arts",
       "address": null,
@@ -8099,6 +7928,38 @@
       "address": null,
       "city": "Chicago",
       "url": "https://www.jazzshowcase.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_15vh49j",
+    "date": "2026-12-19",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Lee's Unleaded Blues",
+    "venueId": "lee-s-unleaded-blues",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "LIVE BLUES - TAZZ THE MUSICIAN & THE UNLEADED KINGS FEATURING LIL HARVEY & WEEKLY SPECIAL GUEST",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.leesunleadedblues.com/event-details/live-blues-tazz-the-musician-the-unleaded-kings-featuring-lil-harvey-weekly-special-guest-2026-12-19-21-00",
+    "poster": "https://static.wixstatic.com/media/17e034_a0eca70a55164c5b96a93efc7a471453~mv2.png",
+    "venueInfo": {
+      "name": "Lee's Unleaded Blues",
+      "address": "7401 S South Chicago Ave",
+      "city": "Chicago",
+      "url": "https://www.leesunleadedblues.com"
     },
     "sourceList": [
       "venue-site"
@@ -8944,6 +8805,38 @@
     "resolved": true
   },
   {
+    "id": "show_sf0w9q",
+    "date": "2026-12-22",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Lee's Unleaded Blues",
+    "venueId": "lee-s-unleaded-blues",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "TIPSY TUESDAY WITH RAY —Drink specials, light snacks, Free Entry, Free Parking",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.leesunleadedblues.com/event-details/tipsy-tuesday-with-ray-drink-specials-light-snacks-free-entry-free-parking-2026-12-22-20-00",
+    "poster": "https://static.wixstatic.com/media/17e034_e23b0d01b2c74976b54d30b6084e3d85~mv2.jpg",
+    "venueInfo": {
+      "name": "Lee's Unleaded Blues",
+      "address": "7401 S South Chicago Ave",
+      "city": "Chicago",
+      "url": "https://www.leesunleadedblues.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_qif0f6",
     "date": "2026-12-22",
     "time": "21:30",
@@ -9686,6 +9579,38 @@
     "resolved": true
   },
   {
+    "id": "show_1wk7omt",
+    "date": "2026-12-26",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Lee's Unleaded Blues",
+    "venueId": "lee-s-unleaded-blues",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "LIVE BLUES - TAZZ THE MUSICIAN & THE UNLEADED KINGS FEATURING LIL HARVEY & WEEKLY SPECIAL GUEST",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.leesunleadedblues.com/event-details/live-blues-tazz-the-musician-the-unleaded-kings-featuring-lil-harvey-weekly-special-guest-2026-12-26-21-00",
+    "poster": "https://static.wixstatic.com/media/17e034_a0eca70a55164c5b96a93efc7a471453~mv2.png",
+    "venueInfo": {
+      "name": "Lee's Unleaded Blues",
+      "address": "7401 S South Chicago Ave",
+      "city": "Chicago",
+      "url": "https://www.leesunleadedblues.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_7oyrws",
     "date": "2026-12-26",
     "time": "19:00",
@@ -9746,38 +9671,6 @@
     },
     "sourceList": [
       "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_j5ehlx",
-    "date": "2026-12-26",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Sleeping Village",
-    "venueId": "sleeping-village",
-    "hood": "Avondale",
-    "headliners": [
-      {
-        "name": "PRINCEMAS 10th Anniversary! ",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": "FREE",
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Sleeping Village",
-      "address": "3734 W Belmont Ave, Chicago, IL 60618, USA",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
     ],
     "resolved": true
   },
@@ -10172,6 +10065,38 @@
     "resolved": true
   },
   {
+    "id": "show_wilepn",
+    "date": "2026-12-27",
+    "time": "17:30",
+    "slot": "evening",
+    "venue": "Winter's Jazz Club",
+    "venueId": "winter-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Bobbi Wilsyn & Company - Celebrate my Birthday and the Great American Songbook with Me!",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.wintersjazzclub.com/events/bobbi-wilsyn-company-celebrate-my-birthday-and-the-great-american-songbook-with-me",
+    "poster": "https://static.wixstatic.com/media/8ffa2d_da91d3bce6cf45019ac540f57fee4b84~mv2.jpg/v1/fill/w_1461,h_1096,al_c,q_85/8ffa2d_da91d3bce6cf45019ac540f57fee4b84~mv2.jpg",
+    "venueInfo": {
+      "name": "Winter's Jazz Club",
+      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
+      "city": null,
+      "url": "https://www.wintersjazzclub.com/events/bobbi-wilsyn-company-celebrate-my-birthday-and-the-great-american-songbook-with-me"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_q6quy4",
     "date": "2026-12-28",
     "time": null,
@@ -10421,6 +10346,38 @@
       "address": null,
       "city": "Chicago",
       "url": "https://www.jazzshowcase.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_15o1amd",
+    "date": "2026-12-29",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Lee's Unleaded Blues",
+    "venueId": "lee-s-unleaded-blues",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "TIPSY TUESDAY WITH RAY —Drink specials, light snacks, Free Entry, Free Parking",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.leesunleadedblues.com/event-details/tipsy-tuesday-with-ray-drink-specials-light-snacks-free-entry-free-parking-2026-12-29-20-00",
+    "poster": "https://static.wixstatic.com/media/17e034_e23b0d01b2c74976b54d30b6084e3d85~mv2.jpg",
+    "venueInfo": {
+      "name": "Lee's Unleaded Blues",
+      "address": "7401 S South Chicago Ave",
+      "city": "Chicago",
+      "url": "https://www.leesunleadedblues.com"
     },
     "sourceList": [
       "venue-site"
@@ -10805,6 +10762,38 @@
       "address": null,
       "city": null,
       "url": "https://andysjazzclub.com/music-calendar/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1u2tsly",
+    "date": "2026-12-31",
+    "time": null,
+    "slot": null,
+    "venue": "Beauty Bar",
+    "venueId": "beauty-bar",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "90’s NIGHT NYE!",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Beauty Bar",
+      "address": "1444 W Chicago Ave",
+      "city": "Chicago",
+      "url": "https://www.beautybarchicago.com"
     },
     "sourceList": [
       "venue-site"
@@ -11480,6 +11469,70 @@
     "resolved": true
   },
   {
+    "id": "show_fw6oc2",
+    "date": "2027-01-02",
+    "time": null,
+    "slot": null,
+    "venue": "Beauty Bar",
+    "venueId": "beauty-bar",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "GRRRL POWER DANCE PARTY HAPPY HOUR +",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Beauty Bar",
+      "address": "1444 W Chicago Ave",
+      "city": "Chicago",
+      "url": "https://www.beautybarchicago.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_r6n7k8",
+    "date": "2027-01-02",
+    "time": "17:00",
+    "slot": "evening",
+    "venue": "Cobra Lounge",
+    "venueId": "cobra-lounge",
+    "hood": "West Town",
+    "headliners": [
+      {
+        "name": "Demonstration of Power / Ethic / Scrapin By / Cyclops / Absent Soul / Disparage / Soaked In Torment",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 26,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Cobra Lounge",
+      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_pfcihv",
     "date": "2027-01-02",
     "time": "03:00",
@@ -11630,6 +11683,38 @@
     "resolved": true
   },
   {
+    "id": "show_n4p3vf",
+    "date": "2027-01-03",
+    "time": null,
+    "slot": null,
+    "venue": "Beauty Bar",
+    "venueId": "beauty-bar",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "EMO VS POP PUNK NEVER A COVER + HAPPY HOUR 7-9 feat. $2 OLD STYLE",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Beauty Bar",
+      "address": "1444 W Chicago Ave",
+      "city": "Chicago",
+      "url": "https://www.beautybarchicago.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1tzr3lb",
     "date": "2027-01-03",
     "time": "15:25",
@@ -11687,6 +11772,70 @@
       "address": null,
       "city": "Chicago",
       "url": "https://www.jazzshowcase.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_ka1bbw",
+    "date": "2027-01-07",
+    "time": null,
+    "slot": null,
+    "venue": "Beauty Bar",
+    "venueId": "beauty-bar",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "AUDIO SUPPORT HOUSE & MORE",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Beauty Bar",
+      "address": "1444 W Chicago Ave",
+      "city": "Chicago",
+      "url": "https://www.beautybarchicago.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_o9dsk4",
+    "date": "2027-01-08",
+    "time": null,
+    "slot": null,
+    "venue": "Beauty Bar",
+    "venueId": "beauty-bar",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "FRIDAY NIGHT FEVER DISCO NIGHT!",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Beauty Bar",
+      "address": "1444 W Chicago Ave",
+      "city": "Chicago",
+      "url": "https://www.beautybarchicago.com"
     },
     "sourceList": [
       "venue-site"
@@ -11796,6 +11945,38 @@
     "resolved": true
   },
   {
+    "id": "show_dt1p4j",
+    "date": "2027-01-09",
+    "time": null,
+    "slot": null,
+    "venue": "Beauty Bar",
+    "venueId": "beauty-bar",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Y2K MILLENNIUM DANCE PARTY HAPPY HOUR +",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Beauty Bar",
+      "address": "1444 W Chicago Ave",
+      "city": "Chicago",
+      "url": "https://www.beautybarchicago.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_x9x1my",
     "date": "2027-01-09",
     "time": "03:00",
@@ -11839,16 +12020,16 @@
     "resolved": true
   },
   {
-    "id": "show_1h75imc",
+    "id": "show_1ow0ta2",
     "date": "2027-01-09",
     "time": "20:00",
     "slot": "evening",
-    "venue": "Sleeping Village",
-    "venueId": "sleeping-village",
-    "hood": "Avondale",
+    "venue": "Garcia's",
+    "venueId": "garcia-s",
+    "hood": null,
     "headliners": [
       {
-        "name": "CLOWN CULT CHICAGO: WACKADEMIA",
+        "name": "Terrapin Flyer",
         "genre": "music",
         "role": "headliner"
       }
@@ -11857,16 +12038,48 @@
     "genres": [],
     "price": null,
     "age": null,
+    "ticketUrl": "https://www.ticketmaster.com/terrapin-flyer-chicago-illinois-01-09-2027/event/040065799AB638B2",
+    "poster": null,
+    "venueInfo": {
+      "name": "Garcia's",
+      "address": "1001 W Washington Blvd",
+      "city": "Chicago",
+      "url": "https://garciaschicago.live"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_q553zt",
+    "date": "2027-01-10",
+    "time": null,
+    "slot": null,
+    "venue": "Beauty Bar",
+    "venueId": "beauty-bar",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "EMO VS POP PUNK NEVER A COVER + HAPPY HOUR 7-9 feat. $2 OLD STYLE",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
     "ticketUrl": null,
     "poster": null,
     "venueInfo": {
-      "name": "Sleeping Village",
-      "address": "3734 W Belmont Ave, Chicago, IL 60618, USA",
+      "name": "Beauty Bar",
+      "address": "1444 W Chicago Ave",
       "city": "Chicago",
-      "url": null
+      "url": "https://www.beautybarchicago.com"
     },
     "sourceList": [
-      "dice"
+      "venue-site"
     ],
     "resolved": true
   },
@@ -11982,6 +12195,102 @@
       "address": null,
       "city": null,
       "url": "https://elasticarts.org/events"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_3b4x4y",
+    "date": "2027-01-14",
+    "time": null,
+    "slot": null,
+    "venue": "Beauty Bar",
+    "venueId": "beauty-bar",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "RITUAL - GOTH DANCE PARTY",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Beauty Bar",
+      "address": "1444 W Chicago Ave",
+      "city": "Chicago",
+      "url": "https://www.beautybarchicago.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1vdjt0a",
+    "date": "2027-01-14",
+    "time": "20:30",
+    "slot": "evening",
+    "venue": "Garcia's",
+    "venueId": "garcia-s",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Taylor Bennett",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.ticketmaster.com/taylor-bennett-chicago-illinois-01-14-2027/event/04006577B3465BC1",
+    "poster": null,
+    "venueInfo": {
+      "name": "Garcia's",
+      "address": "1001 W Washington Blvd",
+      "city": "Chicago",
+      "url": "https://garciaschicago.live"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1o980ns",
+    "date": "2027-01-15",
+    "time": null,
+    "slot": null,
+    "venue": "Beauty Bar",
+    "venueId": "beauty-bar",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "106 & PARTY - R&B + HIP-HOP",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Beauty Bar",
+      "address": "1444 W Chicago Ave",
+      "city": "Chicago",
+      "url": "https://www.beautybarchicago.com"
     },
     "sourceList": [
       "venue-site"
@@ -12128,6 +12437,38 @@
     "resolved": true
   },
   {
+    "id": "show_1sq8lvk",
+    "date": "2027-01-17",
+    "time": null,
+    "slot": null,
+    "venue": "Beauty Bar",
+    "venueId": "beauty-bar",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "EMO VS POP PUNK NEVER A COVER + HAPPY HOUR 7-9 feat. $2 OLD STYLE",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Beauty Bar",
+      "address": "1444 W Chicago Ave",
+      "city": "Chicago",
+      "url": "https://www.beautybarchicago.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_vped8f",
     "date": "2027-01-17",
     "time": "19:00",
@@ -12153,6 +12494,38 @@
       "address": "1001 W Washington Blvd",
       "city": "Chicago",
       "url": "https://garciaschicago.live"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_10q1u2h",
+    "date": "2027-01-22",
+    "time": null,
+    "slot": null,
+    "venue": "Beauty Bar",
+    "venueId": "beauty-bar",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "AUDIO SUPPORT HOUSE & MORE",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Beauty Bar",
+      "address": "1444 W Chicago Ave",
+      "city": "Chicago",
+      "url": "https://www.beautybarchicago.com"
     },
     "sourceList": [
       "venue-site"
@@ -12256,34 +12629,34 @@
     "resolved": true
   },
   {
-    "id": "show_l47mim",
+    "id": "show_x2248n",
     "date": "2027-01-23",
-    "time": "18:00",
+    "time": "21:30",
     "slot": "evening",
-    "venue": "Cobra Lounge",
-    "venueId": "cobra-lounge",
-    "hood": "West Town",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
     "headliners": [
       {
-        "name": "Vs Self / Stella",
+        "name": "Patrick Bale & The Pale Ales",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": 29,
+    "price": 7,
     "age": null,
-    "ticketUrl": null,
-    "poster": null,
+    "ticketUrl": "https://www.ticketweb.com/event/patrick-bale-the-pale-carols-pub-tickets/14450964",
+    "poster": "https://carolspub.com/media/artists/patrick-bale.jpg",
     "venueInfo": {
-      "name": "Cobra Lounge",
-      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
-      "city": "Chicago",
-      "url": null
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     },
     "sourceList": [
-      "dice"
+      "venue-site"
     ],
     "resolved": true
   },
@@ -12427,6 +12800,38 @@
     "resolved": true
   },
   {
+    "id": "show_1vqolzy",
+    "date": "2027-01-24",
+    "time": null,
+    "slot": null,
+    "venue": "Beauty Bar",
+    "venueId": "beauty-bar",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "EMO VS POP PUNK NEVER A COVER + HAPPY HOUR 7-9 feat. $2 OLD STYLE",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Beauty Bar",
+      "address": "1444 W Chicago Ave",
+      "city": "Chicago",
+      "url": "https://www.beautybarchicago.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_ukake4",
     "date": "2027-01-26",
     "time": "01:00",
@@ -12555,38 +12960,6 @@
     "resolved": true
   },
   {
-    "id": "show_1uq1hl2",
-    "date": "2027-01-29",
-    "time": "21:00",
-    "slot": "evening",
-    "venue": "Sleeping Village",
-    "venueId": "sleeping-village",
-    "hood": "Avondale",
-    "headliners": [
-      {
-        "name": "Wes Parker w/ Samuel Aaron (Tomorrow Never Knows Fest)",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 24.72,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Sleeping Village",
-      "address": "3734 W Belmont Ave, Chicago, IL 60618, USA",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
-    ],
-    "resolved": true
-  },
-  {
     "id": "show_1ksqnja",
     "date": "2027-01-29",
     "time": null,
@@ -12618,6 +12991,38 @@
       "address": "226 W Ontario",
       "city": "Chicago",
       "url": "https://sound-bar.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_h04zn7",
+    "date": "2027-01-30",
+    "time": null,
+    "slot": null,
+    "venue": "Beauty Bar",
+    "venueId": "beauty-bar",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "GRRRL POWER DANCE PARTY HAPPY HOUR +",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Beauty Bar",
+      "address": "1444 W Chicago Ave",
+      "city": "Chicago",
+      "url": "https://www.beautybarchicago.com"
     },
     "sourceList": [
       "venue-site"
@@ -12757,6 +13162,44 @@
       "address": "226 W Ontario",
       "city": "Chicago",
       "url": "https://sound-bar.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1yf6cq1",
+    "date": "2027-02-04",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Garcia's",
+    "venueId": "garcia-s",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Mark Lettieri Group",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [
+      {
+        "name": "Bonzo Squad",
+        "genre": "music",
+        "role": "opener"
+      }
+    ],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.ticketmaster.com/mark-lettieri-group-w-bonzo-squad-chicago-illinois-02-04-2027/event/04006577C1556BE0",
+    "poster": null,
+    "venueInfo": {
+      "name": "Garcia's",
+      "address": "1001 W Washington Blvd",
+      "city": "Chicago",
+      "url": "https://garciaschicago.live"
     },
     "sourceList": [
       "venue-site"
@@ -13088,6 +13531,38 @@
       "address": "1001 W Washington Blvd",
       "city": "Chicago",
       "url": "https://garciaschicago.live"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_gqrxn0",
+    "date": "2027-02-12",
+    "time": null,
+    "slot": null,
+    "venue": "Sound-Bar",
+    "venueId": "sound-bar",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "SARAH DE WARREN at Sound-Bar",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
+    "ticketUrl": "https://sound-bar.com/events/sarah-de-warren-at-sound-bar/",
+    "poster": null,
+    "venueInfo": {
+      "name": "Sound-Bar",
+      "address": "226 W Ontario",
+      "city": "Chicago",
+      "url": "https://sound-bar.com"
     },
     "sourceList": [
       "venue-site"
@@ -13767,38 +14242,6 @@
     "resolved": true
   },
   {
-    "id": "show_17gv4uy",
-    "date": "2027-03-05",
-    "time": "21:00",
-    "slot": "evening",
-    "venue": "Chop Shop",
-    "venueId": "chop-shop",
-    "hood": "Wicker Park",
-    "headliners": [
-      {
-        "name": "Angrybaby",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 32.77,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Chop Shop",
-      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
-    ],
-    "resolved": true
-  },
-  {
     "id": "show_fi0013",
     "date": "2027-03-05",
     "time": "20:00",
@@ -13952,6 +14395,38 @@
       "address": "2105 S State St.",
       "city": "Chicago",
       "url": "https://www.reggieslive.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1uoi52m",
+    "date": "2027-03-18",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Mitchell Ferguson",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#mitchell-ferguson-event-03-18-27",
+    "poster": "https://carolspub.com/media/artists/mitchell-ferguson-2.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     },
     "sourceList": [
       "venue-site"
