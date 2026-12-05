@@ -1,85 +1,5 @@
 [
   {
-    "id": "aap_1tfqtxj",
-    "source": "askapunk",
-    "sourceList": [
-      "askapunk"
-    ],
-    "date": "2026-12-04",
-    "time": "19:00",
-    "slot": "evening",
-    "venue": "Underground Lounge",
-    "rawVenue": "Underground Lounge",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Unsolicited Feedback",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [
-      {
-        "name": "Mob Drama",
-        "genre": "music",
-        "role": "opener"
-      },
-      {
-        "name": "Tapegun",
-        "genre": "music",
-        "role": "opener"
-      },
-      {
-        "name": "The Extra Parts",
-        "genre": "music",
-        "role": "opener"
-      }
-    ],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://chicago.askapunk.net/event/unsolicited-feedback-mob-drama-tapegun-the-extra-parts",
-    "poster": "https://chicago.askapunk.net/media/5f34d2983ec1ab6ecf3eb5bfb3a971b4.jpg",
-    "venueInfo": {
-      "name": "Underground Lounge",
-      "address": "952 W Newport",
-      "city": "Chicago",
-      "url": "https://chicago.askapunk.net"
-    }
-  },
-  {
-    "id": "aap_hihsho",
-    "source": "askapunk",
-    "sourceList": [
-      "askapunk"
-    ],
-    "date": "2026-12-04",
-    "time": "21:00",
-    "slot": "evening",
-    "venue": "New Rose",
-    "rawVenue": "New Rose",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Rust Belt Boss Reggae Night",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://chicago.askapunk.net/event/rust-belt-boss-reggae-night",
-    "poster": "https://chicago.askapunk.net/media/f1e11d47173d7e51c36914ea3b5272c1.jpg",
-    "venueInfo": {
-      "name": "New Rose",
-      "address": "2058 W Cermak Rd",
-      "city": "Chicago",
-      "url": "https://chicago.askapunk.net"
-    }
-  },
-  {
     "id": "aap_196hm9y",
     "source": "askapunk",
     "sourceList": [
@@ -107,6 +27,38 @@
     "venueInfo": {
       "name": "House On Logan",
       "address": "Ask a punk",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    }
+  },
+  {
+    "id": "aap_h4xmfb",
+    "source": "askapunk",
+    "sourceList": [
+      "askapunk"
+    ],
+    "date": "2026-12-05",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "WWDIS (ASK A PUNK)",
+    "rawVenue": "WWDIS (ASK A PUNK)",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Rebirth of Hardcore Pride",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/rebirth-of-hardcore-pride",
+    "poster": "https://chicago.askapunk.net/media/c9018602cfe6c65a8e5a6b76ddf99f3c.jpg",
+    "venueInfo": {
+      "name": "WWDIS (ASK A PUNK)",
+      "address": "WWDIS (ASK A PUNK)",
       "city": "Chicago",
       "url": "https://chicago.askapunk.net"
     }
