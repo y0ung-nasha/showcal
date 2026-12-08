@@ -32,38 +32,6 @@
     }
   },
   {
-    "id": "vs_181j7z8",
-    "source": "venue-site",
-    "sourceList": [
-      "venue-site"
-    ],
-    "date": "2026-10-17",
-    "time": "14:00",
-    "slot": "afternoon",
-    "venue": "Elastic Arts",
-    "rawVenue": null,
-    "hood": null,
-    "headliners": [
-      {
-        "name": "CodeMoves: Body-Space-Time [ Movement and Technology Workshop ] — Elastic Arts Foundation",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6acea519fd61f26702c26ffc/1791927773324/code+moves+individuals+copy.jpg?format=1500w",
-    "venueInfo": {
-      "name": "Elastic Arts",
-      "address": null,
-      "city": null,
-      "url": "https://elasticarts.org/events"
-    }
-  },
-  {
     "id": "vs_1nyoqq2",
     "source": "venue-site",
     "sourceList": [
@@ -1536,38 +1504,6 @@
     }
   },
   {
-    "id": "vs_w6zbw4",
-    "source": "venue-site",
-    "sourceList": [
-      "venue-site"
-    ],
-    "date": "2026-12-07",
-    "time": null,
-    "slot": null,
-    "venue": "Sleeping Village",
-    "rawVenue": "Sleeping Village",
-    "hood": "Avondale",
-    "headliners": [
-      {
-        "name": "Industry Night w/ Honky-Tonk Angels",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": "https://sleeping-village.com/wp-content/uploads/2026/11/imagsdfe-24.jpg",
-    "venueInfo": {
-      "name": "Sleeping Village",
-      "address": "3734 W Belmont Ave, ",
-      "city": null,
-      "url": "https://sleeping-village.com/"
-    }
-  },
-  {
     "id": "vs_1lfqdp3",
     "source": "venue-site",
     "sourceList": [
@@ -1629,38 +1565,6 @@
       "address": null,
       "city": null,
       "url": "https://andysjazzclub.com/music-calendar/"
-    }
-  },
-  {
-    "id": "vs_o2s6f2",
-    "source": "venue-site",
-    "sourceList": [
-      "venue-site"
-    ],
-    "date": "2026-12-07",
-    "time": "23:00",
-    "slot": "late",
-    "venue": "Cole's Bar",
-    "rawVenue": "Cole's Bar",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Numero Group",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": "21+",
-    "ticketUrl": "https://colesbarchicago.com/shows/emo-happy-hour-december-07-2026-796307",
-    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/796/307/compressed/cropped-event-image.jpg?1793650870",
-    "venueInfo": {
-      "name": "Cole's Bar",
-      "address": "2338 N Milwaukee Ave",
-      "city": "Chicago",
-      "url": "https://colesbarchicago.com"
     }
   },
   {
@@ -3396,6 +3300,38 @@
       "address": "2338 N Milwaukee Ave",
       "city": "Chicago",
       "url": "https://colesbarchicago.com"
+    }
+  },
+  {
+    "id": "vs_hhzre8",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2026-12-15",
+    "time": null,
+    "slot": null,
+    "venue": "Sleeping Village",
+    "rawVenue": "Sleeping Village",
+    "hood": "Avondale",
+    "headliners": [
+      {
+        "name": "VIDEOHEAD VIDEO: Scrooged + Vintage Christmas Specials",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": "https://sleeping-village.com/wp-content/uploads/2026/11/imagsdfe-32.jpg",
+    "venueInfo": {
+      "name": "Sleeping Village",
+      "address": "3734 W Belmont Ave, ",
+      "city": null,
+      "url": "https://sleeping-village.com/"
     }
   },
   {
@@ -6644,6 +6580,38 @@
     }
   },
   {
+    "id": "vs_1rybf6y",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-09",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Zack Fedor & The Long Goodbyes",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 8,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/zack-fedor-the-long-carols-pub-tickets/15080883",
+    "poster": "https://carolspub.com/media/artists/zack-fedor-5.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
     "id": "vs_19qbkhb",
     "source": "venue-site",
     "sourceList": [
@@ -7062,6 +7030,38 @@
     }
   },
   {
+    "id": "vs_1tumljh",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-21",
+    "time": "20:30",
+    "slot": "evening",
+    "venue": "Elastic Arts",
+    "rawVenue": null,
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Improvised Music Series: Matt Riggen Trio+, Fire and Flux (Plus One) — Elastic Arts Foundation",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6b186093cf106d03f187bc77/1796760814512/Screenshot+2026-12-08+at+2.12.51%E2%80%AFPM.png?format=1500w",
+    "venueInfo": {
+      "name": "Elastic Arts",
+      "address": null,
+      "city": null,
+      "url": "https://elasticarts.org/events"
+    }
+  },
+  {
     "id": "vs_d75yw",
     "source": "venue-site",
     "sourceList": [
@@ -7386,6 +7386,38 @@
     "age": null,
     "ticketUrl": "https://www.ticketweb.com/event/john-hollier-the-reverie-carols-pub-tickets/14418794",
     "poster": "https://carolspub.com/media/artists/john-hollier.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_bfke1t",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-11",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Cloē Hubbard",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 15,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/clo-hubbard-carols-pub-tickets/15086413",
+    "poster": "https://carolspub.com/media/artists/cloe-hubbard.jpg",
     "venueInfo": {
       "name": "Carol's Pub",
       "address": null,

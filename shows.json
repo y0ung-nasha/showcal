@@ -1,261 +1,5 @@
 [
   {
-    "id": "show_8b4xg7",
-    "date": "2026-12-07",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Heritage Holiday Jazz Orchestra 1st Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/heritage-holiday-jazz-orchestra-1st-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/10/Heritage-Holidays-Jazz-Orchestra.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_q48u77",
-    "date": "2026-12-07",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Heritage Holiday Jazz Orchestra 2nd Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/heritage-holiday-jazz-orchestra-2nd-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/10/Heritage-Holidays-Jazz-Orchestra.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_jrbkib",
-    "date": "2026-12-07",
-    "time": "23:00",
-    "slot": "late",
-    "venue": "Cole's Bar",
-    "venueId": "cole-s-bar",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Numero Group",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": "21+",
-    "ticketUrl": "https://colesbarchicago.com/shows/emo-happy-hour-december-07-2026-796307",
-    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/796/307/compressed/cropped-event-image.jpg?1793650870",
-    "venueInfo": {
-      "name": "Cole's Bar",
-      "address": "2338 N Milwaukee Ave",
-      "city": "Chicago",
-      "url": "https://colesbarchicago.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_r2bb6x",
-    "date": "2026-12-07",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Elastic Arts",
-    "venueId": "elastic-arts",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Pleiades Series: Kleijn / Jesalva, Aja Essex / Jacqui Lee — Elastic Arts Foundation",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6afe36f0cc2be74de4b75f56/1795123068038/Pleiades+Series+%2826%29+%281%29.png?format=1500w",
-    "venueInfo": {
-      "name": "Elastic Arts",
-      "address": null,
-      "city": null,
-      "url": "https://elasticarts.org/events"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1y9eg78",
-    "date": "2026-12-07",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Empty Bottle",
-    "venueId": "empty-bottle",
-    "hood": "Ukrainian Village",
-    "headliners": [
-      {
-        "name": "Empty Bottle Free Monday ft. Answering Machines",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://chicago.askapunk.net/event/empty-bottle-free-monday-ft-answering-machines",
-    "poster": "https://chicago.askapunk.net/media/2ed854dbf450e7fe0a9d62eb8759ff63.jpg",
-    "venueInfo": {
-      "name": "Empty Bottle",
-      "address": "1035 N Western Ave",
-      "city": "Chicago",
-      "url": "https://chicago.askapunk.net"
-    },
-    "sourceList": [
-      "askapunk"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1e1fzwa",
-    "date": "2026-12-07",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Jazz Showcase",
-    "venueId": "jazz-showcase",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Soul Message Trio",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://jazzshowcase.turntabletickets.com/shows/11457/?date=2026-12-07",
-    "poster": null,
-    "venueInfo": {
-      "name": "Jazz Showcase",
-      "address": null,
-      "city": "Chicago",
-      "url": "https://www.jazzshowcase.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_g0q2n1",
-    "date": "2026-12-07",
-    "time": "23:59",
-    "slot": "late",
-    "venue": "Rosa's Lounge",
-    "venueId": "rosa-s-lounge",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Sundays and Mondays - Open for Special Events Only",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.rosaslounge.com/shows/394206",
-    "poster": "https://files.seatengine.com/talent/headshots/photos/52636/full/data",
-    "venueInfo": {
-      "name": "Rosa's Lounge",
-      "address": "3420 W Armitage Ave.",
-      "city": "Chicago",
-      "url": "https://www.rosaslounge.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_umfll1",
-    "date": "2026-12-07",
-    "time": null,
-    "slot": null,
-    "venue": "Sleeping Village",
-    "venueId": "sleeping-village",
-    "hood": "Avondale",
-    "headliners": [
-      {
-        "name": "Industry Night w/ Honky-Tonk Angels",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": "https://sleeping-village.com/wp-content/uploads/2026/11/imagsdfe-24.jpg",
-    "venueInfo": {
-      "name": "Sleeping Village",
-      "address": "3734 W Belmont Ave, ",
-      "city": null,
-      "url": "https://sleeping-village.com/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
     "id": "show_1yrjsi4",
     "date": "2026-12-08",
     "time": null,
@@ -1458,16 +1202,16 @@
     "resolved": true
   },
   {
-    "id": "show_lkai8h",
+    "id": "show_1vwf3ci",
     "date": "2026-12-11",
-    "time": "21:00",
+    "time": "20:00",
     "slot": "evening",
     "venue": "Color Club",
     "venueId": "color-club",
     "hood": null,
     "headliners": [
       {
-        "name": "A Night of Holiday Jazz",
+        "name": "RIFF CITY at Color Club",
         "genre": "music",
         "role": "headliner"
       }
@@ -1891,7 +1635,7 @@
     ],
     "openers": [],
     "genres": [],
-    "price": 25,
+    "price": 30,
     "age": null,
     "ticketUrl": null,
     "poster": null,
@@ -1932,6 +1676,38 @@
       "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
       "city": null,
       "url": "https://thetonkchicago.com/upcoming-events/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_id838d",
+    "date": "2026-12-11",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Wild Hare",
+    "venueId": "wild-hare",
+    "hood": "West Loop",
+    "headliners": [
+      {
+        "name": "DJ rybread: girls just want to have fun fridays",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.wildharemusic.com/lineup/djrybread-december11",
+    "poster": "https://images.squarespace-cdn.com/content/v1/67b38130883eca386059c8f0/1796708158329-IOBIM67XDVWD40LN9A6O/136856.jpg",
+    "venueInfo": {
+      "name": "Wild Hare",
+      "address": "952 W Fulton St",
+      "city": "Chicago",
+      "url": "https://www.wildharemusic.com"
     },
     "sourceList": [
       "venue-site"
@@ -3854,6 +3630,38 @@
     "resolved": true
   },
   {
+    "id": "show_1qub0oo",
+    "date": "2026-12-15",
+    "time": null,
+    "slot": null,
+    "venue": "Sleeping Village",
+    "venueId": "sleeping-village",
+    "hood": "Avondale",
+    "headliners": [
+      {
+        "name": "VIDEOHEAD VIDEO: Scrooged + Vintage Christmas Specials",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": "https://sleeping-village.com/wp-content/uploads/2026/11/imagsdfe-32.jpg",
+    "venueInfo": {
+      "name": "Sleeping Village",
+      "address": "3734 W Belmont Ave, ",
+      "city": null,
+      "url": "https://sleeping-village.com/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_nc3ze0",
     "date": "2026-12-15",
     "time": "18:30",
@@ -5195,7 +5003,7 @@
   {
     "id": "show_1w18lor",
     "date": "2026-12-18",
-    "time": "19:30",
+    "time": "21:30",
     "slot": "evening",
     "venue": "Joe's on Weed",
     "venueId": "joe-s-on-weed",
@@ -7072,6 +6880,44 @@
     "resolved": true
   },
   {
+    "id": "show_k021mo",
+    "date": "2026-12-23",
+    "time": null,
+    "slot": null,
+    "venue": "Dorian's",
+    "venueId": "dorian-s",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Twas The Night Before Christ Eve",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [
+      {
+        "name": "Anna Agosta",
+        "genre": "music",
+        "role": "opener"
+      }
+    ],
+    "genres": [],
+    "price": 5,
+    "age": null,
+    "ticketUrl": "https://throughtherecordshop.com/events/anna-agosta/",
+    "poster": null,
+    "venueInfo": {
+      "name": "Dorian's",
+      "address": "1939 W North Ave.",
+      "city": "Chicago",
+      "url": "https://throughtherecordshop.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_x6j9x6",
     "date": "2026-12-23",
     "time": "20:00",
@@ -7615,6 +7461,38 @@
       "address": null,
       "city": null,
       "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1v1r57",
+    "date": "2026-12-26",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Dorian's",
+    "venueId": "dorian-s",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Kiéla Adira",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": "https://throughtherecordshop.com/events/kiela-adira/",
+    "poster": null,
+    "venueInfo": {
+      "name": "Dorian's",
+      "address": "1939 W North Ave.",
+      "city": "Chicago",
+      "url": "https://throughtherecordshop.com"
     },
     "sourceList": [
       "venue-site"
@@ -8572,6 +8450,44 @@
     "resolved": true
   },
   {
+    "id": "show_1g0svvv",
+    "date": "2026-12-29",
+    "time": "18:00",
+    "slot": "evening",
+    "venue": "Dorian's",
+    "venueId": "dorian-s",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Jazz Happy Hour",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [
+      {
+        "name": "Arman Sangalang Trio",
+        "genre": "music",
+        "role": "opener"
+      }
+    ],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://throughtherecordshop.com/events/jazz-happy-hour-w-arman-sangalang-trio-3/",
+    "poster": null,
+    "venueInfo": {
+      "name": "Dorian's",
+      "address": "1939 W North Ave.",
+      "city": "Chicago",
+      "url": "https://throughtherecordshop.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1arn3cz",
     "date": "2026-12-29",
     "time": "20:00",
@@ -8924,6 +8840,38 @@
     "resolved": true
   },
   {
+    "id": "show_7umeej",
+    "date": "2026-12-30",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Rosa's Lounge",
+    "venueId": "rosa-s-lounge",
+    "hood": "Logan Square",
+    "headliners": [
+      {
+        "name": "Sheryl Youngblood Band: The Warm-Up – A Pre-NYE Blues Bash",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.rosaslounge.com/shows/399092",
+    "poster": "https://files.seatengine.com/talent/headshots/photos/62378/full/data",
+    "venueInfo": {
+      "name": "Rosa's Lounge",
+      "address": "3420 W Armitage Ave.",
+      "city": "Chicago",
+      "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1xksssa",
     "date": "2026-12-30",
     "time": "18:30",
@@ -9176,38 +9124,6 @@
     },
     "sourceList": [
       "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1cpidn9",
-    "date": "2026-12-31",
-    "time": "21:00",
-    "slot": "evening",
-    "venue": "Chop Shop",
-    "venueId": "chop-shop",
-    "hood": "Wicker Park",
-    "headliners": [
-      {
-        "name": "Everywhere Between NYE",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 39.33,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Chop Shop",
-      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
     ],
     "resolved": true
   },
@@ -10265,6 +10181,38 @@
     "resolved": true
   },
   {
+    "id": "show_dxzjjr",
+    "date": "2027-01-03",
+    "time": "18:00",
+    "slot": "evening",
+    "venue": "Epiphany Center for the Arts",
+    "venueId": "epiphany-center-for-the-arts",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Outcast Jazz Band's Big Band Dance Party",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Epiphany Center for the Arts - Epiphany Hall",
+      "address": "201 South Ashland Avenue, Chicago, Illinois 60607, United States",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_kg8dyy",
     "date": "2027-01-03",
     "time": "16:00",
@@ -10354,6 +10302,38 @@
       "address": "1444 W Chicago Ave",
       "city": "Chicago",
       "url": "https://www.beautybarchicago.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_gy8woa",
+    "date": "2027-01-07",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Garcia's",
+    "venueId": "garcia-s",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Dub FX",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.ticketmaster.com/dub-fx-chicago-illinois-01-07-2027/event/04006585CB195042",
+    "poster": null,
+    "venueInfo": {
+      "name": "Garcia's",
+      "address": "1001 W Washington Blvd",
+      "city": "Chicago",
+      "url": "https://garciaschicago.live"
     },
     "sourceList": [
       "venue-site"
@@ -10570,6 +10550,38 @@
     "resolved": true
   },
   {
+    "id": "show_xegzm6",
+    "date": "2027-01-08",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Joe's on Weed",
+    "venueId": "joe-s-on-weed",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "RBD The Party",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 15,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/rbd-the-party-joes-on-weed-street-tickets/15093853?pl=joesbar",
+    "poster": "https://images.squarespace-cdn.com/content/v1/690405edd993541e9f21892f/1796745918873-VX3DWYR4454TVPYS5BDZ/RBD+Web+%281%29.png",
+    "venueInfo": {
+      "name": "Joe's on Weed",
+      "address": "940 W Weed St.",
+      "city": "Chicago",
+      "url": "https://www.joesbar.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_zthh1q",
     "date": "2027-01-08",
     "time": null,
@@ -10627,6 +10639,38 @@
       "address": "1444 W Chicago Ave",
       "city": "Chicago",
       "url": "https://www.beautybarchicago.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1x1xy9j",
+    "date": "2027-01-09",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Zack Fedor & The Long Goodbyes",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 8,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/zack-fedor-the-long-carols-pub-tickets/15080883",
+    "poster": "https://carolspub.com/media/artists/zack-fedor-5.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     },
     "sourceList": [
       "venue-site"
@@ -11333,6 +11377,38 @@
       "address": "2338 N Milwaukee Ave",
       "city": "Chicago",
       "url": "https://colesbarchicago.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_oel6hw",
+    "date": "2027-01-21",
+    "time": "20:30",
+    "slot": "evening",
+    "venue": "Elastic Arts",
+    "venueId": "elastic-arts",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Improvised Music Series: Matt Riggen Trio+, Fire and Flux (Plus One) — Elastic Arts Foundation",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6b186093cf106d03f187bc77/1796760814512/Screenshot+2026-12-08+at+2.12.51%E2%80%AFPM.png?format=1500w",
+    "venueInfo": {
+      "name": "Elastic Arts",
+      "address": null,
+      "city": null,
+      "url": "https://elasticarts.org/events"
     },
     "sourceList": [
       "venue-site"
@@ -12424,6 +12500,38 @@
       "address": "2105 S State St.",
       "city": "Chicago",
       "url": "https://www.reggieslive.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1shg65d",
+    "date": "2027-02-11",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Cloē Hubbard",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 15,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/clo-hubbard-carols-pub-tickets/15086413",
+    "poster": "https://carolspub.com/media/artists/cloe-hubbard.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     },
     "sourceList": [
       "venue-site"
@@ -13530,38 +13638,6 @@
     "resolved": true
   },
   {
-    "id": "show_c22yj4",
-    "date": "2027-03-18",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Garcia's",
-    "venueId": "garcia-s",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Randy Hansen",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.ticketmaster.com/randy-hansen-chicago-illinois-03-18-2027/event/040064DD08CF3CBB",
-    "poster": null,
-    "venueInfo": {
-      "name": "Garcia's",
-      "address": "1001 W Washington Blvd",
-      "city": "Chicago",
-      "url": "https://garciaschicago.live"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
     "id": "show_18kaq3j",
     "date": "2027-03-20",
     "time": "20:00",
@@ -13645,6 +13721,38 @@
     "price": null,
     "age": null,
     "ticketUrl": "https://www.ticketmaster.com/kendall-street-company-chicago-illinois-03-25-2027/event/04006577A1DA4533",
+    "poster": null,
+    "venueInfo": {
+      "name": "Garcia's",
+      "address": "1001 W Washington Blvd",
+      "city": "Chicago",
+      "url": "https://garciaschicago.live"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_zbyhei",
+    "date": "2027-03-28",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Garcia's",
+    "venueId": "garcia-s",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Nicole Atkins",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.ticketmaster.com/nicole-atkins-chicago-illinois-03-28-2027/event/040065878F1D2537",
     "poster": null,
     "venueInfo": {
       "name": "Garcia's",
