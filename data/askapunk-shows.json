@@ -1,85 +1,5 @@
 [
   {
-    "id": "aap_1ewt6vl",
-    "source": "askapunk",
-    "sourceList": [
-      "askapunk"
-    ],
-    "date": "2026-12-11",
-    "time": "18:30",
-    "slot": "evening",
-    "venue": "Lowdown",
-    "rawVenue": "Lowdown",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Riddle M",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [
-      {
-        "name": "Adelaide",
-        "genre": "music",
-        "role": "opener"
-      },
-      {
-        "name": "Polaroptics",
-        "genre": "music",
-        "role": "opener"
-      },
-      {
-        "name": "Goo Man",
-        "genre": "music",
-        "role": "opener"
-      }
-    ],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://chicago.askapunk.net/event/riddle-m-adelaide-polaroptics-goo-man",
-    "poster": "https://chicago.askapunk.net/media/54fecb7db317800e1cbb089e0441a532.jpg",
-    "venueInfo": {
-      "name": "Lowdown",
-      "address": "email lowdownchi.diy@gmail.com",
-      "city": "Chicago",
-      "url": "https://chicago.askapunk.net"
-    }
-  },
-  {
-    "id": "aap_ve8mup",
-    "source": "askapunk",
-    "sourceList": [
-      "askapunk"
-    ],
-    "date": "2026-12-11",
-    "time": "19:00",
-    "slot": "evening",
-    "venue": "Cobra Lounge",
-    "rawVenue": "Cobra Lounge",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Casa Cafe Fundraiser",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://chicago.askapunk.net/event/casa-cafe-fundraiser",
-    "poster": "https://chicago.askapunk.net/media/75cbdba0c226503a33ea671307e09a2f.jpg",
-    "venueInfo": {
-      "name": "Cobra Lounge",
-      "address": "235 N. Ashland Ave",
-      "city": "Chicago",
-      "url": "https://chicago.askapunk.net"
-    }
-  },
-  {
     "id": "aap_1fq80bp",
     "source": "askapunk",
     "sourceList": [
@@ -171,6 +91,54 @@
     "venueInfo": {
       "name": "Lowdown",
       "address": "email lowdownchi.diy@gmail.com",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    }
+  },
+  {
+    "id": "aap_vgekar",
+    "source": "askapunk",
+    "sourceList": [
+      "askapunk"
+    ],
+    "date": "2026-12-13",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "Logan Square",
+    "rawVenue": "Logan Square",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Racoon Junior",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [
+      {
+        "name": "Analog Kid",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "Trees Will Return",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "Butter Pie",
+        "genre": "music",
+        "role": "opener"
+      }
+    ],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/racoon-junior-analog-kid-trees-will-return-butter-pie",
+    "poster": "https://chicago.askapunk.net/media/ecff94cab1f003b01b2123dcad8cb44c.jpg",
+    "venueInfo": {
+      "name": "Logan Square",
+      "address": "follow @nitroglycerine.mp3",
       "city": "Chicago",
       "url": "https://chicago.askapunk.net"
     }
