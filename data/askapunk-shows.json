@@ -1,117 +1,5 @@
 [
   {
-    "id": "aap_19dg3r2",
-    "source": "askapunk",
-    "sourceList": [
-      "askapunk"
-    ],
-    "date": "2026-12-13",
-    "time": "18:30",
-    "slot": "evening",
-    "venue": "Lowdown",
-    "rawVenue": "Lowdown",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Survive the Night Benefit",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://chicago.askapunk.net/event/survive-the-night-benefit",
-    "poster": "https://chicago.askapunk.net/media/fa123f570b93f51bd68e9d22594ede1b.jpg",
-    "venueInfo": {
-      "name": "Lowdown",
-      "address": "email lowdownchi.diy@gmail.com",
-      "city": "Chicago",
-      "url": "https://chicago.askapunk.net"
-    }
-  },
-  {
-    "id": "aap_vgekar",
-    "source": "askapunk",
-    "sourceList": [
-      "askapunk"
-    ],
-    "date": "2026-12-13",
-    "time": "19:00",
-    "slot": "evening",
-    "venue": "Logan Square",
-    "rawVenue": "Logan Square",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Racoon Junior",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [
-      {
-        "name": "Analog Kid",
-        "genre": "music",
-        "role": "opener"
-      },
-      {
-        "name": "Trees Will Return",
-        "genre": "music",
-        "role": "opener"
-      },
-      {
-        "name": "Butter Pie",
-        "genre": "music",
-        "role": "opener"
-      }
-    ],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://chicago.askapunk.net/event/racoon-junior-analog-kid-trees-will-return-butter-pie",
-    "poster": "https://chicago.askapunk.net/media/ecff94cab1f003b01b2123dcad8cb44c.jpg",
-    "venueInfo": {
-      "name": "Logan Square",
-      "address": "follow @nitroglycerine.mp3",
-      "city": "Chicago",
-      "url": "https://chicago.askapunk.net"
-    }
-  },
-  {
-    "id": "aap_cxak3d",
-    "source": "askapunk",
-    "sourceList": [
-      "askapunk"
-    ],
-    "date": "2026-12-13",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Skylark",
-    "rawVenue": "Skylark",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Yummy Beverage Night #1",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://chicago.askapunk.net/event/yummy-beverage-night-1",
-    "poster": "https://chicago.askapunk.net/media/5cdc40c307a89a12aea59b54ac003ec1.jpg",
-    "venueInfo": {
-      "name": "Skylark",
-      "address": "2149 S Halsted St",
-      "city": "Chicago",
-      "url": "https://chicago.askapunk.net"
-    }
-  },
-  {
     "id": "aap_1u3qem3",
     "source": "askapunk",
     "sourceList": [
@@ -466,6 +354,49 @@
     "venueInfo": {
       "name": "Cobra Lounge",
       "address": "235 N. Ashland Ave",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    }
+  },
+  {
+    "id": "aap_g5x3va",
+    "source": "askapunk",
+    "sourceList": [
+      "askapunk"
+    ],
+    "date": "2027-01-02",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Burlington",
+    "rawVenue": "The Burlington",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Consensus Madness",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [
+      {
+        "name": "Feeder Rat",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "Jaff Graffner",
+        "genre": "music",
+        "role": "opener"
+      }
+    ],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/consensus-madness-feeder-rat-jaff-graffner",
+    "poster": "https://chicago.askapunk.net/media/a9161287745c68da41aeee3584dcd239.jpg",
+    "venueInfo": {
+      "name": "The Burlington",
+      "address": "3425 W. Fullerton Ave., Chicago, IL 60647",
       "city": "Chicago",
       "url": "https://chicago.askapunk.net"
     }

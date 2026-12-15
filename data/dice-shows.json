@@ -1,101 +1,5 @@
 [
   {
-    "id": "dc_jikxeo",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2026-12-13",
-    "time": "19:00",
-    "slot": "evening",
-    "venue": "Color Club",
-    "rawVenue": "Color Club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Malt Adult #35",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": "FREE",
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Color Club",
-      "address": "4146 North Elston Avenue, Chicago, Illinois 60618, United States",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
-    "id": "dc_1p3pxg1",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2026-12-13",
-    "time": "16:00",
-    "slot": "evening",
-    "venue": "Epiphany Center for the Arts - Epiphany Hall",
-    "rawVenue": "Epiphany Center for the Arts - Epiphany Hall ",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Wayang: Javanese Shadow Puppet Play and Music",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": "FREE",
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Epiphany Center for the Arts - Epiphany Hall",
-      "address": "201 South Ashland Avenue, Chicago, Illinois 60607, United States",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
-    "id": "dc_27m21e",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2026-12-14",
-    "time": "19:30",
-    "slot": "evening",
-    "venue": "Lemon",
-    "rawVenue": "Lemon",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "MIDNIGHT HIBISCUS",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 10,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Lemon",
-      "address": "1600 West Grand Avenue, Chicago, Illinois 60622, United States",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
     "id": "dc_qw9mp8",
     "source": "dice",
     "sourceList": [
@@ -160,33 +64,33 @@
     }
   },
   {
-    "id": "dc_s9njaf",
+    "id": "dc_15ew93b",
     "source": "dice",
     "sourceList": [
       "dice"
     ],
     "date": "2026-12-18",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Judson & Moore Distillery",
-    "rawVenue": "Judson & Moore Distillery",
+    "time": "22:00",
+    "slot": "late",
+    "venue": "Pitch & Pour",
+    "rawVenue": "Pitch & Pour",
     "hood": null,
     "headliners": [
       {
-        "name": "Big Sadie Country Christmas",
+        "name": "Love Jones R&B (Holiday Edition)",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": 25,
+    "price": null,
     "age": null,
     "ticketUrl": null,
     "poster": null,
     "venueInfo": {
-      "name": "Judson & Moore Distillery",
-      "address": "3057 North Rockwell Street, Chicago, Illinois 60618, United States",
+      "name": "Pitch & Pour",
+      "address": "1239 West Lake Street, Chicago, Illinois 60607, United States",
       "city": "Chicago",
       "url": null
     }
@@ -224,33 +128,33 @@
     }
   },
   {
-    "id": "dc_15ew93b",
+    "id": "dc_s9njaf",
     "source": "dice",
     "sourceList": [
       "dice"
     ],
     "date": "2026-12-18",
-    "time": "22:00",
-    "slot": "late",
-    "venue": "Pitch & Pour",
-    "rawVenue": "Pitch & Pour",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Judson & Moore Distillery",
+    "rawVenue": "Judson & Moore Distillery",
     "hood": null,
     "headliners": [
       {
-        "name": "Love Jones R&B (Holiday Edition)",
+        "name": "Big Sadie Country Christmas",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": null,
+    "price": 25,
     "age": null,
     "ticketUrl": null,
     "poster": null,
     "venueInfo": {
-      "name": "Pitch & Pour",
-      "address": "1239 West Lake Street, Chicago, Illinois 60607, United States",
+      "name": "Judson & Moore Distillery",
+      "address": "3057 North Rockwell Street, Chicago, Illinois 60618, United States",
       "city": "Chicago",
       "url": null
     }
@@ -288,33 +192,33 @@
     }
   },
   {
-    "id": "dc_1436faz",
+    "id": "dc_1dnt55f",
     "source": "dice",
     "sourceList": [
       "dice"
     ],
-    "date": "2026-12-19",
-    "time": "18:00",
+    "date": "2026-12-18",
+    "time": "20:00",
     "slot": "evening",
-    "venue": "Cobra Lounge",
-    "rawVenue": "Cobra Lounge",
+    "venue": "Color Club",
+    "rawVenue": "Color Club",
     "hood": null,
     "headliners": [
       {
-        "name": "Bugsy / Pictoria Vark / Almost There But Not Really / Mourning Star",
+        "name": "You Set Me Up!",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": 26,
+    "price": 20,
     "age": null,
     "ticketUrl": null,
     "poster": null,
     "venueInfo": {
-      "name": "Cobra Lounge",
-      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
+      "name": "Color Club",
+      "address": "4146 North Elston Avenue, Chicago, Illinois 60618, United States",
       "city": "Chicago",
       "url": null
     }
@@ -347,6 +251,38 @@
     "venueInfo": {
       "name": "Chop Shop",
       "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
+    "id": "dc_1436faz",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2026-12-19",
+    "time": "18:00",
+    "slot": "evening",
+    "venue": "Cobra Lounge",
+    "rawVenue": "Cobra Lounge",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Bugsy / Pictoria Vark / Almost There But Not Really / Mourning Star",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 26,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Cobra Lounge",
+      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
       "city": "Chicago",
       "url": null
     }
@@ -500,13 +436,45 @@
     ],
     "openers": [],
     "genres": [],
-    "price": 24.72,
+    "price": 30.13,
     "age": null,
     "ticketUrl": null,
     "poster": null,
     "venueInfo": {
       "name": "Epiphany Center for the Arts - Epiphany Hall",
       "address": "201 South Ashland Avenue, Chicago, Illinois 60607, United States",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
+    "id": "dc_vbepk8",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2026-12-31",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Chop Shop",
+    "rawVenue": "Chop Shop",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Everywhere Between NYE",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 52.44,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Chop Shop",
+      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
       "city": "Chicago",
       "url": null
     }
@@ -544,33 +512,33 @@
     }
   },
   {
-    "id": "dc_vbepk8",
+    "id": "dc_1j15hqi",
     "source": "dice",
     "sourceList": [
       "dice"
     ],
     "date": "2026-12-31",
-    "time": "21:00",
-    "slot": "evening",
-    "venue": "Chop Shop",
-    "rawVenue": "Chop Shop",
+    "time": "22:00",
+    "slot": "late",
+    "venue": "SPYBAR",
+    "rawVenue": "SPYBAR",
     "hood": null,
     "headliners": [
       {
-        "name": "Everywhere Between NYE",
+        "name": "New Years Eve 2027 ft. Bushbaby",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": 39.33,
+    "price": 60,
     "age": null,
     "ticketUrl": null,
     "poster": null,
     "venueInfo": {
-      "name": "Chop Shop",
-      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
+      "name": "SPYBAR",
+      "address": "646 N Franklin St, Chicago, IL 60654, USA",
       "city": "Chicago",
       "url": null
     }
@@ -635,38 +603,6 @@
     "venueInfo": {
       "name": "Sleeping Village",
       "address": "3734 W Belmont Ave, Chicago, IL 60618, USA",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
-    "id": "dc_1j15hqi",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2026-12-31",
-    "time": "22:00",
-    "slot": "late",
-    "venue": "SPYBAR",
-    "rawVenue": "SPYBAR",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "New Years Eve 2027 ft. Bushbaby",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 60,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "SPYBAR",
-      "address": "646 N Franklin St, Chicago, IL 60654, USA",
       "city": "Chicago",
       "url": null
     }
@@ -832,6 +768,38 @@
     }
   },
   {
+    "id": "dc_do7x4z",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2027-02-28",
+    "time": "18:00",
+    "slot": "evening",
+    "venue": "Cobra Lounge",
+    "rawVenue": "Cobra Lounge",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Siaynoq",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 22,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Cobra Lounge",
+      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
     "id": "dc_1lcpoqt",
     "source": "dice",
     "sourceList": [
@@ -928,34 +896,34 @@
     }
   },
   {
-    "id": "dc_dj23jl",
+    "id": "dc_3ygqr5",
     "source": "dice",
     "sourceList": [
       "dice"
     ],
     "date": "2027-03-19",
-    "time": "19:00",
-    "slot": "evening",
-    "venue": "115 Bourbon Street",
-    "rawVenue": "115 Bourbon Street",
+    "time": "22:00",
+    "slot": "late",
+    "venue": "SPYBAR",
+    "rawVenue": "SPYBAR",
     "hood": null,
     "headliners": [
       {
-        "name": "Party Pupils Presents: Yacht House @ 115 Bourbon Street",
+        "name": "Cam Stockman",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": null,
+    "price": 20,
     "age": null,
     "ticketUrl": null,
     "poster": null,
     "venueInfo": {
-      "name": "115 Bourbon Street",
-      "address": "3359 West 115th Street, Merrionette Park, Illinois 60803, United States",
-      "city": "Merrionette Park",
+      "name": "SPYBAR",
+      "address": "646 N Franklin St, Chicago, IL 60654, USA",
+      "city": "Chicago",
       "url": null
     }
   },
