@@ -2400,76 +2400,6 @@
     }
   },
   {
-    "id": "vs_1xyeebj",
-    "source": "venue-site",
-    "sourceList": [
-      "venue-site"
-    ],
-    "date": "2026-12-15",
-    "time": "03:00",
-    "slot": "late",
-    "venue": "Cole's Bar",
-    "rawVenue": "Cole's Bar",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Equip",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [
-      {
-        "name": "Mukqs",
-        "genre": "music",
-        "role": "opener"
-      }
-    ],
-    "genres": [],
-    "price": null,
-    "age": "21+",
-    "ticketUrl": "https://colesbarchicago.com/shows/video-game-night-with-djs-equip-mukqs-december-14-2026-817246",
-    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/817/246/compressed/VGNsquare1.jpg?1797012445",
-    "venueInfo": {
-      "name": "Cole's Bar",
-      "address": "2338 N Milwaukee Ave",
-      "city": "Chicago",
-      "url": "https://colesbarchicago.com"
-    }
-  },
-  {
-    "id": "vs_7oy663",
-    "source": "venue-site",
-    "sourceList": [
-      "venue-site"
-    ],
-    "date": "2026-12-15",
-    "time": "18:30",
-    "slot": "evening",
-    "venue": "Winter's Jazz Club",
-    "rawVenue": "Chicago",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Chris White Trio + 3-person Choir:  A Charlie Brown Christmas!",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.wintersjazzclub.com/events/chris-white-trio-3-person-choir-a-charlie-brown-christmas-17",
-    "poster": "https://static.wixstatic.com/media/8ffa2d_e2153385a6554474848cb9f69997e61f~mv2.jpg/v1/fill/w_3000,h_1865,al_c,q_90/8ffa2d_e2153385a6554474848cb9f69997e61f~mv2.jpg",
-    "venueInfo": {
-      "name": "Winter's Jazz Club",
-      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
-      "city": null,
-      "url": "https://www.wintersjazzclub.com/events/chris-white-trio-3-person-choir-a-charlie-brown-christmas-17"
-    }
-  },
-  {
     "id": "vs_15kf93u",
     "source": "venue-site",
     "sourceList": [
@@ -6471,6 +6401,70 @@
       "address": "2338 N Milwaukee Ave",
       "city": "Chicago",
       "url": "https://colesbarchicago.com"
+    }
+  },
+  {
+    "id": "vs_1pi3264",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-13",
+    "time": "18:30",
+    "slot": "evening",
+    "venue": "Winter's Jazz Club",
+    "rawVenue": "Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Andy Brown Trio - The Sound of Brazil: Bossa Nova & Samba by Jobim, João Gilberto & Luiz Bonfá",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.wintersjazzclub.com/events/andy-brown-trio-the-sound-of-brazil-bossa-nova-samba-by-jobim-joao-gilberto-luiz-bonfa-2",
+    "poster": "https://static.wixstatic.com/media/8ffa2d_dfd35b26c0fa46b784a517a575422aa1~mv2.jpg/v1/fill/w_3741,h_2474,al_c,q_90/8ffa2d_dfd35b26c0fa46b784a517a575422aa1~mv2.jpg",
+    "venueInfo": {
+      "name": "Winter's Jazz Club",
+      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
+      "city": null,
+      "url": "https://www.wintersjazzclub.com/events/andy-brown-trio-the-sound-of-brazil-bossa-nova-samba-by-jobim-joao-gilberto-luiz-bonfa-2"
+    }
+  },
+  {
+    "id": "vs_1qas3mz",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-14",
+    "time": "18:30",
+    "slot": "evening",
+    "venue": "Winter's Jazz Club",
+    "rawVenue": "Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Michael Lerich Quartet - Swingin’ the Great American Songbook",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.wintersjazzclub.com/events/michael-lerich-quartet-swingin-the-great-american-songbook-5",
+    "poster": "https://static.wixstatic.com/media/8ffa2d_17d0dadf86254c248cbe81f5fa25731a~mv2.jpg/v1/fill/w_5167,h_3438,al_c,q_90/8ffa2d_17d0dadf86254c248cbe81f5fa25731a~mv2.jpg",
+    "venueInfo": {
+      "name": "Winter's Jazz Club",
+      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
+      "city": null,
+      "url": "https://www.wintersjazzclub.com/events/michael-lerich-quartet-swingin-the-great-american-songbook-5"
     }
   },
   {

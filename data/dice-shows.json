@@ -128,38 +128,6 @@
     }
   },
   {
-    "id": "dc_s9njaf",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2026-12-18",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Judson & Moore Distillery",
-    "rawVenue": "Judson & Moore Distillery",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Big Sadie Country Christmas",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 25,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Judson & Moore Distillery",
-      "address": "3057 North Rockwell Street, Chicago, Illinois 60618, United States",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
     "id": "dc_x0qj6t",
     "source": "dice",
     "sourceList": [
@@ -187,6 +155,38 @@
     "venueInfo": {
       "name": "Sleeping Village",
       "address": "3734 W Belmont Ave, Chicago, IL 60618, USA",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
+    "id": "dc_s9njaf",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2026-12-18",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Judson & Moore Distillery",
+    "rawVenue": "Judson & Moore Distillery",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Big Sadie Country Christmas",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 27.06,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Judson & Moore Distillery",
+      "address": "3057 North Rockwell Street, Chicago, Illinois 60618, United States",
       "city": "Chicago",
       "url": null
     }
@@ -224,20 +224,52 @@
     }
   },
   {
-    "id": "dc_1af7udw",
+    "id": "dc_1jss572",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2026-12-18",
+    "time": "18:00",
+    "slot": "evening",
+    "venue": "Cobra Lounge",
+    "rawVenue": "Cobra Lounge",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Devon Kay  & The Solutions \"World's Greatest Album\" Release Show w/ Sorry Sweetheart / Tiny Stills / Summerbruise / Junebug",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 24,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Cobra Lounge",
+      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
+    "id": "dc_1ah9dku",
     "source": "dice",
     "sourceList": [
       "dice"
     ],
     "date": "2026-12-19",
-    "time": "21:30",
+    "time": "21:00",
     "slot": "evening",
     "venue": "Chop Shop",
     "rawVenue": "Chop Shop",
     "hood": null,
     "headliners": [
       {
-        "name": "VIPERACTIVE",
+        "name": "VIPERACTIVE + Sweet n Sour",
         "genre": "music",
         "role": "headliner"
       }
@@ -251,6 +283,38 @@
     "venueInfo": {
       "name": "Chop Shop",
       "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
+    "id": "dc_m65799",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2026-12-19",
+    "time": "22:00",
+    "slot": "late",
+    "venue": "Smoke & Mirrors",
+    "rawVenue": "Smoke & Mirrors",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "CLEOPARD2000 + 2HOT2PLAY",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 25,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Smoke & Mirrors",
+      "address": "2045 North Milwaukee Avenue, Chicago, Illinois 60647, United States",
       "city": "Chicago",
       "url": null
     }
@@ -288,7 +352,7 @@
     }
   },
   {
-    "id": "dc_m65799",
+    "id": "dc_1c9wofd",
     "source": "dice",
     "sourceList": [
       "dice"
@@ -296,25 +360,25 @@
     "date": "2026-12-19",
     "time": "22:00",
     "slot": "late",
-    "venue": "Smoke & Mirrors",
-    "rawVenue": "Smoke & Mirrors",
+    "venue": "SPYBAR",
+    "rawVenue": "SPYBAR",
     "hood": null,
     "headliners": [
       {
-        "name": "CLEOPARD2000 + 2HOT2PLAY",
+        "name": "George Smeddles",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": 25,
+    "price": 20,
     "age": null,
     "ticketUrl": null,
     "poster": null,
     "venueInfo": {
-      "name": "Smoke & Mirrors",
-      "address": "2045 North Milwaukee Avenue, Chicago, Illinois 60647, United States",
+      "name": "SPYBAR",
+      "address": "646 N Franklin St, Chicago, IL 60654, USA",
       "city": "Chicago",
       "url": null
     }
@@ -576,38 +640,6 @@
     }
   },
   {
-    "id": "dc_1bbp8ji",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2026-12-31",
-    "time": "22:00",
-    "slot": "late",
-    "venue": "Sleeping Village",
-    "rawVenue": "Sleeping Village",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "DOSS w/ CFCF, Prosperity Room",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 46.35,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Sleeping Village",
-      "address": "3734 W Belmont Ave, Chicago, IL 60618, USA",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
     "id": "dc_w3okl2",
     "source": "dice",
     "sourceList": [
@@ -635,6 +667,38 @@
     "venueInfo": {
       "name": "Epiphany Center for the Arts - Epiphany Hall",
       "address": "201 South Ashland Avenue, Chicago, Illinois 60607, United States",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
+    "id": "dc_1y30zam",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2027-01-28",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Color Club",
+    "rawVenue": "Color Club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "PRIMETIME LIVE",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 23.69,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Color Club",
+      "address": "4146 North Elston Avenue, Chicago, Illinois 60618, United States",
       "city": "Chicago",
       "url": null
     }
@@ -768,38 +832,6 @@
     }
   },
   {
-    "id": "dc_do7x4z",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2027-02-28",
-    "time": "18:00",
-    "slot": "evening",
-    "venue": "Cobra Lounge",
-    "rawVenue": "Cobra Lounge",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Siaynoq",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 22,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Cobra Lounge",
-      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
     "id": "dc_1lcpoqt",
     "source": "dice",
     "sourceList": [
@@ -864,66 +896,34 @@
     }
   },
   {
-    "id": "dc_1f9l6s4",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2027-03-16",
-    "time": "18:00",
-    "slot": "evening",
-    "venue": "Cobra Lounge",
-    "rawVenue": "Cobra Lounge",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "REV3RENT / Mauled / Destroy All! Humans / Displaced",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 30,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Cobra Lounge",
-      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
-    "id": "dc_3ygqr5",
+    "id": "dc_dj23jl",
     "source": "dice",
     "sourceList": [
       "dice"
     ],
     "date": "2027-03-19",
-    "time": "22:00",
-    "slot": "late",
-    "venue": "SPYBAR",
-    "rawVenue": "SPYBAR",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "115 Bourbon Street",
+    "rawVenue": "115 Bourbon Street",
     "hood": null,
     "headliners": [
       {
-        "name": "Cam Stockman",
+        "name": "Party Pupils Presents: Yacht House @ 115 Bourbon Street",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": 20,
+    "price": null,
     "age": null,
     "ticketUrl": null,
     "poster": null,
     "venueInfo": {
-      "name": "SPYBAR",
-      "address": "646 N Franklin St, Chicago, IL 60654, USA",
-      "city": "Chicago",
+      "name": "115 Bourbon Street",
+      "address": "3359 West 115th Street, Merrionette Park, Illinois 60803, United States",
+      "city": "Merrionette Park",
       "url": null
     }
   },

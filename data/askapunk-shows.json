@@ -161,6 +161,49 @@
     }
   },
   {
+    "id": "aap_19j8pdp",
+    "source": "askapunk",
+    "sourceList": [
+      "askapunk"
+    ],
+    "date": "2026-12-18",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Reed’s Local",
+    "rawVenue": "Reed’s Local",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "People In Trouble",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [
+      {
+        "name": "Consumer",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "Techlado",
+        "genre": "music",
+        "role": "opener"
+      }
+    ],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/people-in-trouble-consumer-techlado",
+    "poster": "https://chicago.askapunk.net/media/deaf715807be815d134862f47084a727.jpg",
+    "venueInfo": {
+      "name": "Reed’s Local",
+      "address": "3017 W Belmont, Chicago",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    }
+  },
+  {
     "id": "aap_zr97dc",
     "source": "askapunk",
     "sourceList": [
@@ -193,6 +236,59 @@
     }
   },
   {
+    "id": "aap_1szd6eh",
+    "source": "askapunk",
+    "sourceList": [
+      "askapunk"
+    ],
+    "date": "2026-12-19",
+    "time": "18:30",
+    "slot": "evening",
+    "venue": "Avondale Music Lounge",
+    "rawVenue": "Avondale Music Lounge",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Yabai",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [
+      {
+        "name": "Manoamano",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "Crashout",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "Practically Ill",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "Contra Mi",
+        "genre": "music",
+        "role": "opener"
+      }
+    ],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/yabai-manoamano-crashout-practically-ill-contra-mi",
+    "poster": "https://chicago.askapunk.net/media/0c0523c26464eb01fe2a433d625f50a7.jpg",
+    "venueInfo": {
+      "name": "Avondale Music Lounge",
+      "address": "3342 N Milwaukee Ave",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    }
+  },
+  {
     "id": "aap_16rlo55",
     "source": "askapunk",
     "sourceList": [
@@ -220,6 +316,38 @@
     "venueInfo": {
       "name": "Cafe Mustache",
       "address": "2313 N Milwaukee Ave",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    }
+  },
+  {
+    "id": "aap_x2tgs",
+    "source": "askapunk",
+    "sourceList": [
+      "askapunk"
+    ],
+    "date": "2026-12-27",
+    "time": "18:30",
+    "slot": "evening",
+    "venue": "Lowdown",
+    "rawVenue": "Lowdown",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Screamo Show @ Lowdown",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/screamo-show-lowdown",
+    "poster": "https://chicago.askapunk.net/media/973a57d15b79d6cfbda79d1912deb516.jpg",
+    "venueInfo": {
+      "name": "Lowdown",
+      "address": "email lowdownchi.diy@gmail.com",
       "city": "Chicago",
       "url": "https://chicago.askapunk.net"
     }
@@ -434,6 +562,54 @@
     }
   },
   {
+    "id": "aap_1iyyax4",
+    "source": "askapunk",
+    "sourceList": [
+      "askapunk"
+    ],
+    "date": "2027-01-08",
+    "time": "18:00",
+    "slot": "evening",
+    "venue": "The Alley Cat",
+    "rawVenue": "The Alley Cat",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Cable Knit",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [
+      {
+        "name": "A Doll For Abigail",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "Cinnamon Cigarettes",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "Amarillo by Morning",
+        "genre": "music",
+        "role": "opener"
+      }
+    ],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/cable-knit-a-doll-for-abigail-cinnamon-cigarettes-amarillo-by-morning",
+    "poster": "https://chicago.askapunk.net/media/bfea2ffc65ee1c2f5fa8dd48ff456f9e.jpg",
+    "venueInfo": {
+      "name": "The Alley Cat",
+      "address": "2013 W Division",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    }
+  },
+  {
     "id": "aap_1holbmz",
     "source": "askapunk",
     "sourceList": [
@@ -472,6 +648,38 @@
     "venueInfo": {
       "name": "Lincoln Hall",
       "address": "2424 N Lincoln Ave",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    }
+  },
+  {
+    "id": "aap_mna88n",
+    "source": "askapunk",
+    "sourceList": [
+      "askapunk"
+    ],
+    "date": "2027-01-13",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "Bric-A-Brac Records",
+    "rawVenue": "Bric-A-Brac Records",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Jane Wiedlin Memoir Q&A",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/jane-wiedlin-memoir-qanda",
+    "poster": "https://chicago.askapunk.net/media/e2f64c1376a11c325e8c03ddd3bb5c3e.jpg",
+    "venueInfo": {
+      "name": "Bric-A-Brac Records",
+      "address": "2845 N Milwaukee Ave, Chicago, IL 60618",
       "city": "Chicago",
       "url": "https://chicago.askapunk.net"
     }
