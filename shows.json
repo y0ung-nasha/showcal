@@ -1,389 +1,5 @@
 [
   {
-    "id": "show_hvmwme",
-    "date": "2026-12-16",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Charles Heath 1st Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/charles-heath-1st-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/01/Charles-Heath-2.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_zoqtde",
-    "date": "2026-12-16",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Charles Heath 2nd Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/charles-heath-2nd-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2022/01/Charles-Heath-2.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_3raqj8",
-    "date": "2026-12-16",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Gavin Eckler The Late Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 10,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/gavin-eckler-the-late-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2026/10/Gavin-Eckler.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_5a3yts",
-    "date": "2026-12-16",
-    "time": null,
-    "slot": null,
-    "venue": "Buddy Guy's Legends",
-    "venueId": "buddy-guy-s-legends",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "BROTHER JOHN – Host The Jam",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.etix.com/ticket/p/52272974/brother-john-host-the-jam-chicago-buddy-guys-legends?partner_id=100",
-    "poster": null,
-    "venueInfo": {
-      "name": "Buddy Guy's Legends",
-      "address": "700 S Wabash Ave",
-      "city": "Chicago",
-      "url": "https://buddyguy.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1uzpo8e",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Dorian's",
-    "venueId": "dorian-s",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "MYÍTA & Friends",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 5,
-    "age": null,
-    "ticketUrl": "https://throughtherecordshop.com/events/myita-2/",
-    "poster": null,
-    "venueInfo": {
-      "name": "Dorian's",
-      "address": "1939 W North Ave.",
-      "city": "Chicago",
-      "url": "https://throughtherecordshop.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1vyu4cs",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Elastic Arts",
-    "venueId": "elastic-arts",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Elastro: Snek Trio, In Masks — Elastic Arts Foundation",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6afcd53940d96a78acac5d64/1795110767068/024c1e5584b77551f36b8fe3d1004fd3+-+Janet+Leu.jpeg?format=1500w",
-    "venueInfo": {
-      "name": "Elastic Arts",
-      "address": null,
-      "city": null,
-      "url": "https://elasticarts.org/events"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1vy62yc",
-    "date": "2026-12-16",
-    "time": "18:30",
-    "slot": "evening",
-    "venue": "Epiphany Center for the Arts",
-    "venueId": "epiphany-center-for-the-arts",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Salsa on a School Night",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Epiphany Center for the Arts - Epiphany Hall",
-      "address": "201 South Ashland Avenue, Chicago, Illinois 60607, United States",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_kh0a3g",
-    "date": "2026-12-16",
-    "time": "18:30",
-    "slot": "evening",
-    "venue": "Garcia's",
-    "venueId": "garcia-s",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Preservation Hall Jazz Band Creole Xmas",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.ticketmaster.com/preservation-hall-jazz-band-creole-xmas-chicago-illinois-12-16-2026/event/040065417E2544B9",
-    "poster": null,
-    "venueInfo": {
-      "name": "Garcia's",
-      "address": "1001 W Washington Blvd",
-      "city": "Chicago",
-      "url": "https://garciaschicago.live"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_dzpat",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Jazz Showcase",
-    "venueId": "jazz-showcase",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Gabriel Wade Quintet",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://jazzshowcase.turntabletickets.com/shows/7017/?date=2026-12-16",
-    "poster": null,
-    "venueInfo": {
-      "name": "Jazz Showcase",
-      "address": null,
-      "city": "Chicago",
-      "url": "https://www.jazzshowcase.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_ghm35o",
-    "date": "2026-12-16",
-    "time": "20:30",
-    "slot": "evening",
-    "venue": "Rosa's Lounge",
-    "venueId": "rosa-s-lounge",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Giulio Brouzet – Chromatic Harmonica meets Chicago blues - Acoustic Series – 8:30 PM",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.rosaslounge.com/shows/394246",
-    "poster": "https://files.seatengine.com/talent/headshots/photos/84087/full/data",
-    "venueInfo": {
-      "name": "Rosa's Lounge",
-      "address": "3420 W Armitage Ave.",
-      "city": "Chicago",
-      "url": "https://www.rosaslounge.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1wvambb",
-    "date": "2026-12-16",
-    "time": "21:30",
-    "slot": "evening",
-    "venue": "Rosa's Lounge",
-    "venueId": "rosa-s-lounge",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Rosa's Blues Jam hosted by David Levit (of Million Dollar Blues Band)",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.rosaslounge.com/shows/394218",
-    "poster": "https://files.seatengine.com/talent/headshots/photos/62425/full/data",
-    "venueInfo": {
-      "name": "Rosa's Lounge",
-      "address": "3420 W Armitage Ave.",
-      "city": "Chicago",
-      "url": "https://www.rosaslounge.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1v8bpwu",
-    "date": "2026-12-16",
-    "time": "18:30",
-    "slot": "evening",
-    "venue": "Winter's Jazz Club",
-    "venueId": "winter-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Michael Lerich Quartet - Shuffle Blues (and More): By Way of Art Blakey, Sonny Rollins, and Thad Jones",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.wintersjazzclub.com/events/michael-lerich-quartet-shuffle-blues-and-more-by-way-of-art-blakey-sonny-rollins-and-thad-jones-2",
-    "poster": "https://static.wixstatic.com/media/8ffa2d_17d0dadf86254c248cbe81f5fa25731a~mv2.jpg/v1/fill/w_5167,h_3438,al_c,q_90/8ffa2d_17d0dadf86254c248cbe81f5fa25731a~mv2.jpg",
-    "venueInfo": {
-      "name": "Winter's Jazz Club",
-      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
-      "city": null,
-      "url": "https://www.wintersjazzclub.com/events/michael-lerich-quartet-shuffle-blues-and-more-by-way-of-art-blakey-sonny-rollins-and-thad-jones-2"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
     "id": "show_1m71h8i",
     "date": "2026-12-17",
     "time": null,
@@ -1211,6 +827,38 @@
     "resolved": true
   },
   {
+    "id": "show_1bhb6vh",
+    "date": "2026-12-18",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Epiphany Center for the Arts",
+    "venueId": "epiphany-center-for-the-arts",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Free Blues Friday featuring Fernando Jones & His Band w/ The KNOTT US Band",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Epiphany Center for the Arts - Epiphany Hall",
+      "address": "201 South Ashland Avenue, Chicago, Illinois 60607, United States",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1h74jnj",
     "date": "2026-12-18",
     "time": "19:00",
@@ -1230,6 +878,38 @@
     "price": null,
     "age": null,
     "ticketUrl": "https://www.ticketmaster.com/relix-presents-an-intimate-evening-with-chicago-illinois-12-18-2026/event/0400652A149BAE16",
+    "poster": null,
+    "venueInfo": {
+      "name": "Garcia's",
+      "address": "1001 W Washington Blvd",
+      "city": "Chicago",
+      "url": "https://garciaschicago.live"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_84x70z",
+    "date": "2026-12-18",
+    "time": null,
+    "slot": null,
+    "venue": "Garcia's",
+    "venueId": "garcia-s",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Relix Presents: An Intimate Evening with Moe. – 3-DAY GEN ADM PASS",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.ticketmaster.com/relix-presents-an-intimate-evening-with-chicago-illinois-12-18-2026/event/0400652EBA338EB0",
     "poster": null,
     "venueInfo": {
       "name": "Garcia's",
@@ -2269,7 +1949,7 @@
     ],
     "openers": [],
     "genres": [],
-    "price": 20,
+    "price": 25,
     "age": null,
     "ticketUrl": null,
     "poster": null,
@@ -2470,38 +2150,6 @@
       "address": null,
       "city": null,
       "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1q012th",
-    "date": "2026-12-20",
-    "time": null,
-    "slot": null,
-    "venue": "Beauty Bar",
-    "venueId": "beauty-bar",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "EMO VS POP PUNK NEVER A COVER + HAPPY HOUR 9-10 feat. $2 OLD STYLE",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": "21+",
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Beauty Bar",
-      "address": "1444 W Chicago Ave",
-      "city": "Chicago",
-      "url": "https://www.beautybarchicago.com"
     },
     "sourceList": [
       "venue-site"
@@ -4361,7 +4009,7 @@
     "price": null,
     "age": null,
     "ticketUrl": "https://thetonkchicago.com/artists/miles-minor/",
-    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-june/placeholder-image-32x32.svg",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-december/26-12-2026-4pm_Miles-Minor.webp",
     "venueInfo": {
       "name": "The Tonk",
       "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
@@ -7157,6 +6805,38 @@
     "resolved": true
   },
   {
+    "id": "show_m7eda9",
+    "date": "2027-01-02",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Khaos and Komedy",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/khaos-and-komedy/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2027-january/02-01-2027-8pm_Khaos-and-Komedy.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1k6ravg",
     "date": "2027-01-02",
     "time": "19:30",
@@ -7385,6 +7065,38 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_y30172",
+    "date": "2027-01-03",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Cellar Boys",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/chicago-cellar-boys/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-november/chicago-cellar-boys-updated-11-2025.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     },
     "sourceList": [
       "venue-site"
@@ -7673,6 +7385,38 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1h9p8at",
+    "date": "2027-01-07",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Rhythm of Life",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/rhythm-of-life/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2027-january/07-01-2027-8pm_Rhythm-of-Life.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     },
     "sourceList": [
       "venue-site"
@@ -8408,6 +8152,38 @@
     "resolved": true
   },
   {
+    "id": "show_q3s4ce",
+    "date": "2027-01-09",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "The Rented Mules",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/the-rented-mules/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2027-january/09-01-2027-8pm_The-Rented-Mules.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_6yoxfn",
     "date": "2027-01-09",
     "time": "19:30",
@@ -8572,6 +8348,38 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1xgrsbw",
+    "date": "2027-01-10",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Cellar Boys",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/chicago-cellar-boys/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-november/chicago-cellar-boys-updated-11-2025.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     },
     "sourceList": [
       "venue-site"
@@ -8953,6 +8761,38 @@
     "resolved": true
   },
   {
+    "id": "show_1em3e81",
+    "date": "2027-01-14",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "The Masters Collection with Tracy Baker",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/the-masters-collection-with-tracy-baker/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-april/04-2026-Tracy-Baker-Masters-Collection-Second-Thursday.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_n9b7lx",
     "date": "2027-01-14",
     "time": "18:30",
@@ -9138,6 +8978,38 @@
       "address": "226 W Ontario",
       "city": "Chicago",
       "url": "https://sound-bar.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_g4gdtc",
+    "date": "2027-01-15",
+    "time": "19:30",
+    "slot": "evening",
+    "venue": "Winter's Jazz Club",
+    "venueId": "winter-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Soul Jazz Collective with LaShera Ellis",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.wintersjazzclub.com/events/chicago-soul-jazz-collective-with-lashera-ellis-57",
+    "poster": "https://static.wixstatic.com/media/8ffa2d_00dd22e88cbf454989eba9bd2a0c4338~mv2.jpg/v1/fill/w_6000,h_4000,al_c,q_90/8ffa2d_00dd22e88cbf454989eba9bd2a0c4338~mv2.jpg",
+    "venueInfo": {
+      "name": "Winter's Jazz Club",
+      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
+      "city": null,
+      "url": "https://www.wintersjazzclub.com/events/chicago-soul-jazz-collective-with-lashera-ellis-57"
     },
     "sourceList": [
       "venue-site"
@@ -9348,6 +9220,38 @@
     "resolved": true
   },
   {
+    "id": "show_vyz3fj",
+    "date": "2027-01-16",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Troubadours Of Rhythm",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/troubadours-of-rhythm/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2027-january/16-01-2027-8pm_Troubadours-Of-Rhythm.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1sq8lvk",
     "date": "2027-01-17",
     "time": null,
@@ -9469,6 +9373,38 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_dsl0hf",
+    "date": "2027-01-17",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Cellar Boys",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/chicago-cellar-boys/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-november/chicago-cellar-boys-updated-11-2025.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     },
     "sourceList": [
       "venue-site"
@@ -9672,6 +9608,38 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_10je2c2",
+    "date": "2027-01-21",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Ian Valentin and Mimi Martinez",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/ian-valentin-and-mimi-martinez/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-april/04-2026-Juan-Gabriel.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     },
     "sourceList": [
       "venue-site"
@@ -10106,6 +10074,38 @@
     "resolved": true
   },
   {
+    "id": "show_dpqxjl",
+    "date": "2027-01-23",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Radium Swing Band",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/radium-swing-band/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2027-january/23-01-2027-8pm_Radium-Swing-Band.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1vqolzy",
     "date": "2027-01-24",
     "time": null,
@@ -10206,6 +10206,38 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1d6crm9",
+    "date": "2027-01-24",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Cellar Boys",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/chicago-cellar-boys/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-november/chicago-cellar-boys-updated-11-2025.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     },
     "sourceList": [
       "venue-site"
@@ -10430,6 +10462,38 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_wv94x1",
+    "date": "2027-01-28",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Joshua Robertson and The Saints",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/joshua-robertson-and-the-saints/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-april/04-2026-Joshua-Robertson-and-the-Saints-Fourth-Thursday.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     },
     "sourceList": [
       "venue-site"
@@ -10912,6 +10976,38 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_dj0grz",
+    "date": "2027-01-31",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "venueId": "the-tonk",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Cellar Boys",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/chicago-cellar-boys/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-november/chicago-cellar-boys-updated-11-2025.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     },
     "sourceList": [
       "venue-site"
@@ -11402,7 +11498,7 @@
     "genres": [],
     "price": null,
     "age": "17+",
-    "ticketUrl": null,
+    "ticketUrl": "https://www.ticketweb.com/event/5th-annual-flavio-day-flavio-reggies-rock-club-tickets/15121433",
     "poster": null,
     "venueInfo": {
       "name": "Reggies Rock Club",
@@ -12776,7 +12872,7 @@
     ],
     "openers": [],
     "genres": [],
-    "price": 24,
+    "price": 27.71,
     "age": null,
     "ticketUrl": null,
     "poster": null,

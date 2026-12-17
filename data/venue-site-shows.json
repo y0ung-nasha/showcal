@@ -2464,70 +2464,6 @@
     }
   },
   {
-    "id": "vs_4i0b4e",
-    "source": "venue-site",
-    "sourceList": [
-      "venue-site"
-    ],
-    "date": "2026-12-16",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Carol's Pub",
-    "rawVenue": null,
-    "hood": "Uptown",
-    "headliners": [
-      {
-        "name": "Whaddayaknow Trivia",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": "FREE",
-    "age": null,
-    "ticketUrl": "https://carolspub.com/music.html#trivia-event-12-16-26",
-    "poster": "https://carolspub.com/media/artists/trivia-event-12.jpg",
-    "venueInfo": {
-      "name": "Carol's Pub",
-      "address": null,
-      "city": null,
-      "url": "https://www.carolspub.com/music.html"
-    }
-  },
-  {
-    "id": "vs_lxpdmm",
-    "source": "venue-site",
-    "sourceList": [
-      "venue-site"
-    ],
-    "date": "2026-12-16",
-    "time": "18:30",
-    "slot": "evening",
-    "venue": "Winter's Jazz Club",
-    "rawVenue": "Chicago",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Michael Lerich Quartet - Shuffle Blues (and More): By Way of Art Blakey, Sonny Rollins, and Thad Jones",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.wintersjazzclub.com/events/michael-lerich-quartet-shuffle-blues-and-more-by-way-of-art-blakey-sonny-rollins-and-thad-jones-2",
-    "poster": "https://static.wixstatic.com/media/8ffa2d_17d0dadf86254c248cbe81f5fa25731a~mv2.jpg/v1/fill/w_5167,h_3438,al_c,q_90/8ffa2d_17d0dadf86254c248cbe81f5fa25731a~mv2.jpg",
-    "venueInfo": {
-      "name": "Winter's Jazz Club",
-      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
-      "city": null,
-      "url": "https://www.wintersjazzclub.com/events/michael-lerich-quartet-shuffle-blues-and-more-by-way-of-art-blakey-sonny-rollins-and-thad-jones-2"
-    }
-  },
-  {
     "id": "vs_fp8vjt",
     "source": "venue-site",
     "sourceList": [
@@ -2717,38 +2653,6 @@
       "address": null,
       "city": null,
       "url": "https://www.carolspub.com/music.html"
-    }
-  },
-  {
-    "id": "vs_1t6k9hm",
-    "source": "venue-site",
-    "sourceList": [
-      "venue-site"
-    ],
-    "date": "2026-12-17",
-    "time": "02:00",
-    "slot": "late",
-    "venue": "Cole's Bar",
-    "rawVenue": "Cole's Bar",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Comedy Open Mic",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": "21+",
-    "ticketUrl": "https://colesbarchicago.com/shows/comedy-open-mic-december-16-2026-717994",
-    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/717/994/compressed/IMG_9453_2.jpg?1781551197",
-    "venueInfo": {
-      "name": "Cole's Bar",
-      "address": "2338 N Milwaukee Ave",
-      "city": "Chicago",
-      "url": "https://colesbarchicago.com"
     }
   },
   {
@@ -4348,7 +4252,7 @@
     }
   },
   {
-    "id": "vs_1m2w0nw",
+    "id": "vs_qg5qyp",
     "source": "venue-site",
     "sourceList": [
       "venue-site"
@@ -4371,7 +4275,7 @@
     "price": null,
     "age": null,
     "ticketUrl": "https://thetonkchicago.com/artists/miles-minor/",
-    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-june/placeholder-image-32x32.svg",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-december/26-12-2026-4pm_Miles-Minor.webp",
     "venueInfo": {
       "name": "The Tonk",
       "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
@@ -5634,6 +5538,38 @@
     }
   },
   {
+    "id": "vs_k7j9dg",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-02",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "rawVenue": "The Tonk Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Khaos and Komedy",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/khaos-and-komedy/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2027-january/02-01-2027-8pm_Khaos-and-Komedy.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    }
+  },
+  {
     "id": "vs_8j3h6k",
     "source": "venue-site",
     "sourceList": [
@@ -5741,6 +5677,38 @@
     }
   },
   {
+    "id": "vs_13vl0xx",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-03",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "rawVenue": "The Tonk Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Cellar Boys",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/chicago-cellar-boys/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-november/chicago-cellar-boys-updated-11-2025.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    }
+  },
+  {
     "id": "vs_tcgjn0",
     "source": "venue-site",
     "sourceList": [
@@ -5834,6 +5802,38 @@
       "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
       "city": null,
       "url": "https://www.wintersjazzclub.com/events/joshua-achiron-quartet-sinatra-rarities-gems-from-the-vault-of-ol-blue-eyes"
+    }
+  },
+  {
+    "id": "vs_1f8ucc8",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-07",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "rawVenue": "The Tonk Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Rhythm of Life",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/rhythm-of-life/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2027-january/07-01-2027-8pm_Rhythm-of-Life.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     }
   },
   {
@@ -6083,6 +6083,38 @@
     }
   },
   {
+    "id": "vs_dwcjte",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-09",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "rawVenue": "The Tonk Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "The Rented Mules",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/the-rented-mules/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2027-january/09-01-2027-8pm_The-Rented-Mules.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    }
+  },
+  {
     "id": "vs_zgqsc4",
     "source": "venue-site",
     "sourceList": [
@@ -6155,6 +6187,38 @@
       "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
       "city": null,
       "url": "https://www.wintersjazzclub.com/events/clif-wallace-big-band"
+    }
+  },
+  {
+    "id": "vs_ctspcz",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-10",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "rawVenue": "The Tonk Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Cellar Boys",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/chicago-cellar-boys/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-november/chicago-cellar-boys-updated-11-2025.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     }
   },
   {
@@ -6404,6 +6468,38 @@
     }
   },
   {
+    "id": "vs_7vtngr",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-14",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "rawVenue": "The Tonk Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "The Masters Collection with Tracy Baker",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/the-masters-collection-with-tracy-baker/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-april/04-2026-Tracy-Baker-Masters-Collection-Second-Thursday.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    }
+  },
+  {
     "id": "vs_1rvsjqb",
     "source": "venue-site",
     "sourceList": [
@@ -6433,6 +6529,38 @@
       "address": null,
       "city": null,
       "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_foz38w",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-15",
+    "time": "19:30",
+    "slot": "evening",
+    "venue": "Winter's Jazz Club",
+    "rawVenue": "Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Soul Jazz Collective with LaShera Ellis",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.wintersjazzclub.com/events/chicago-soul-jazz-collective-with-lashera-ellis-57",
+    "poster": "https://static.wixstatic.com/media/8ffa2d_00dd22e88cbf454989eba9bd2a0c4338~mv2.jpg/v1/fill/w_6000,h_4000,al_c,q_90/8ffa2d_00dd22e88cbf454989eba9bd2a0c4338~mv2.jpg",
+    "venueInfo": {
+      "name": "Winter's Jazz Club",
+      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
+      "city": null,
+      "url": "https://www.wintersjazzclub.com/events/chicago-soul-jazz-collective-with-lashera-ellis-57"
     }
   },
   {
@@ -6511,6 +6639,38 @@
     }
   },
   {
+    "id": "vs_1v0gz0y",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-16",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "rawVenue": "The Tonk Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Troubadours Of Rhythm",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/troubadours-of-rhythm/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2027-january/16-01-2027-8pm_Troubadours-Of-Rhythm.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    }
+  },
+  {
     "id": "vs_v6j2mg",
     "source": "venue-site",
     "sourceList": [
@@ -6540,6 +6700,38 @@
       "address": "2338 N Milwaukee Ave",
       "city": "Chicago",
       "url": "https://colesbarchicago.com"
+    }
+  },
+  {
+    "id": "vs_n38n4a",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-17",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "rawVenue": "The Tonk Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Cellar Boys",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/chicago-cellar-boys/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-november/chicago-cellar-boys-updated-11-2025.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     }
   },
   {
@@ -6682,6 +6874,38 @@
     }
   },
   {
+    "id": "vs_111cn3s",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-21",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "rawVenue": "The Tonk Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Ian Valentin and Mimi Martinez",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/ian-valentin-and-mimi-martinez/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-april/04-2026-Juan-Gabriel.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    }
+  },
+  {
     "id": "vs_d75yw",
     "source": "venue-site",
     "sourceList": [
@@ -6789,6 +7013,38 @@
     }
   },
   {
+    "id": "vs_r5wr9g",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-23",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "rawVenue": "The Tonk Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Radium Swing Band",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/radium-swing-band/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2027-january/23-01-2027-8pm_Radium-Swing-Band.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
+    }
+  },
+  {
     "id": "vs_14u8wua",
     "source": "venue-site",
     "sourceList": [
@@ -6829,6 +7085,38 @@
       "address": "2338 N Milwaukee Ave",
       "city": "Chicago",
       "url": "https://colesbarchicago.com"
+    }
+  },
+  {
+    "id": "vs_1v2kdig",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-24",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "rawVenue": "The Tonk Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Cellar Boys",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/chicago-cellar-boys/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-november/chicago-cellar-boys-updated-11-2025.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     }
   },
   {
@@ -6893,6 +7181,38 @@
       "address": "2338 N Milwaukee Ave",
       "city": "Chicago",
       "url": "https://colesbarchicago.com"
+    }
+  },
+  {
+    "id": "vs_owduby",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-28",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "rawVenue": "The Tonk Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Joshua Robertson and The Saints",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/joshua-robertson-and-the-saints/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-april/04-2026-Joshua-Robertson-and-the-Saints-Fourth-Thursday.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     }
   },
   {
@@ -7011,6 +7331,38 @@
       "address": "2338 N Milwaukee Ave",
       "city": "Chicago",
       "url": "https://colesbarchicago.com"
+    }
+  },
+  {
+    "id": "vs_140s1xi",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-31",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "The Tonk",
+    "rawVenue": "The Tonk Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Chicago Cellar Boys",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://thetonkchicago.com/artists/chicago-cellar-boys/",
+    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-november/chicago-cellar-boys-updated-11-2025.webp",
+    "venueInfo": {
+      "name": "The Tonk",
+      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
+      "city": null,
+      "url": "https://thetonkchicago.com/upcoming-events/"
     }
   },
   {
