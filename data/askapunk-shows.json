@@ -1,80 +1,5 @@
 [
   {
-    "id": "aap_1u3qem3",
-    "source": "askapunk",
-    "sourceList": [
-      "askapunk"
-    ],
-    "date": "2026-12-17",
-    "time": "18:00",
-    "slot": "evening",
-    "venue": "Torn Light Records",
-    "rawVenue": "Torn Light Records",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "big pop show record release",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://chicago.askapunk.net/event/big-pop-show-record-release",
-    "poster": "https://chicago.askapunk.net/media/b5432bfff07794dcf5fbc8fefee0e0d7.jpg",
-    "venueInfo": {
-      "name": "Torn Light Records",
-      "address": "1855 N Milwaukee Ave",
-      "city": "Chicago",
-      "url": "https://chicago.askapunk.net"
-    }
-  },
-  {
-    "id": "aap_1xwhinc",
-    "source": "askapunk",
-    "sourceList": [
-      "askapunk"
-    ],
-    "date": "2026-12-17",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Coles Bar",
-    "rawVenue": "Coles Bar",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Downside Salesman",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [
-      {
-        "name": "Fjord Taurus",
-        "genre": "music",
-        "role": "opener"
-      },
-      {
-        "name": "Peter Hunt and the Great Outdoors",
-        "genre": "music",
-        "role": "opener"
-      }
-    ],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://chicago.askapunk.net/event/downside-salesman-fjord-taurus-peter-hunt-and-the-great-outdoors",
-    "poster": "https://chicago.askapunk.net/media/56e88212c0acda0df590ce6fc0b113ef.jpg",
-    "venueInfo": {
-      "name": "Coles Bar",
-      "address": "2338 N Milwaukee Ave",
-      "city": "Chicago",
-      "url": "https://chicago.askapunk.net"
-    }
-  },
-  {
     "id": "aap_qosy0o",
     "source": "askapunk",
     "sourceList": [
@@ -385,6 +310,49 @@
     }
   },
   {
+    "id": "aap_arzhid",
+    "source": "askapunk",
+    "sourceList": [
+      "askapunk"
+    ],
+    "date": "2026-12-30",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Not Not",
+    "rawVenue": "Not Not",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Dane G Arbus",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [
+      {
+        "name": "Move Move",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "Please Be An Angel",
+        "genre": "music",
+        "role": "opener"
+      }
+    ],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/dane-g-arbus-move-move-please-be-an-angel",
+    "poster": "https://chicago.askapunk.net/media/bc22e7590128e9555171100a0bb3e473.jpg",
+    "venueInfo": {
+      "name": "Not Not",
+      "address": "Email for more info",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    }
+  },
+  {
     "id": "aap_kgeaad",
     "source": "askapunk",
     "sourceList": [
@@ -680,6 +648,38 @@
     "venueInfo": {
       "name": "Bric-A-Brac Records",
       "address": "2845 N Milwaukee Ave, Chicago, IL 60618",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    }
+  },
+  {
+    "id": "aap_1gozyly",
+    "source": "askapunk",
+    "sourceList": [
+      "askapunk"
+    ],
+    "date": "2027-01-15",
+    "time": "18:00",
+    "slot": "evening",
+    "venue": "Lowdown",
+    "rawVenue": "Lowdown",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Riot & Mony's Bday show!",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/riot-and-monys-bday-show",
+    "poster": "https://chicago.askapunk.net/media/b1cbd630f10c68e6e69f8990940d9fd7.jpg",
+    "venueInfo": {
+      "name": "Lowdown",
+      "address": "email lowdownchi.diy@gmail.com",
       "city": "Chicago",
       "url": "https://chicago.askapunk.net"
     }
