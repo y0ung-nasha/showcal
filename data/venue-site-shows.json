@@ -2784,38 +2784,6 @@
     }
   },
   {
-    "id": "vs_8blaz4",
-    "source": "venue-site",
-    "sourceList": [
-      "venue-site"
-    ],
-    "date": "2026-12-19",
-    "time": "21:00",
-    "slot": "evening",
-    "venue": "Lee's Unleaded Blues",
-    "rawVenue": "Lee's Unleaded Blues",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "LIVE BLUES - TAZZ THE MUSICIAN & THE UNLEADED KINGS FEATURING LIL HARVEY & WEEKLY SPECIAL GUEST ",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": "https://static.wixstatic.com/media/17e034_b26aba21d82c4b7fb31eaeb1dbed54c1~mv2.png/v1/fill/w_1024,h_1535,al_c/17e034_b26aba21d82c4b7fb31eaeb1dbed54c1~mv2.png",
-    "venueInfo": {
-      "name": "Lee's Unleaded Blues",
-      "address": "7401 S South Chicago Ave, Chicago, IL 60619, USA",
-      "city": null,
-      "url": "https://www.leesunleadedblues.com/event-details/live-blues-tazz-the-musician-the-unleaded-kings-featuring-lil-harvey-weekly-special-guest-2026-12-19-21-00"
-    }
-  },
-  {
     "id": "vs_gujj61",
     "source": "venue-site",
     "sourceList": [
@@ -2912,20 +2880,20 @@
     }
   },
   {
-    "id": "vs_1luruc7",
+    "id": "vs_1vfxbof",
     "source": "venue-site",
     "sourceList": [
       "venue-site"
     ],
-    "date": "2026-12-20",
-    "time": "15:30",
-    "slot": "afternoon",
-    "venue": "Winter's Jazz Club",
-    "rawVenue": "Chicago",
-    "hood": null,
+    "date": "2026-12-21",
+    "time": null,
+    "slot": null,
+    "venue": "Sleeping Village",
+    "rawVenue": "Sleeping Village",
+    "hood": "Avondale",
     "headliners": [
       {
-        "name": "Chris White Trio + 3-person Choir:  A Charlie Brown Christmas!",
+        "name": "Industry Night w/ DJ ROACH",
         "genre": "music",
         "role": "headliner"
       }
@@ -2934,77 +2902,13 @@
     "genres": [],
     "price": null,
     "age": null,
-    "ticketUrl": "https://www.wintersjazzclub.com/events/chris-white-trio-3-person-choir-a-charlie-brown-christmas-18",
-    "poster": "https://static.wixstatic.com/media/8ffa2d_e2153385a6554474848cb9f69997e61f~mv2.jpg/v1/fill/w_3000,h_1865,al_c,q_90/8ffa2d_e2153385a6554474848cb9f69997e61f~mv2.jpg",
+    "ticketUrl": null,
+    "poster": "https://sleeping-village.com/wp-content/uploads/2026/12/imagsdfe-22.jpg",
     "venueInfo": {
-      "name": "Winter's Jazz Club",
-      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
+      "name": "Sleeping Village",
+      "address": "3734 W Belmont Ave, ",
       "city": null,
-      "url": "https://www.wintersjazzclub.com/events/chris-white-trio-3-person-choir-a-charlie-brown-christmas-18"
-    }
-  },
-  {
-    "id": "vs_11xyzqc",
-    "source": "venue-site",
-    "sourceList": [
-      "venue-site"
-    ],
-    "date": "2026-12-20",
-    "time": "15:00",
-    "slot": "afternoon",
-    "venue": "The Tonk",
-    "rawVenue": "The Tonk Chicago",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Sing with a Disney Princess",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://thetonkchicago.com/artists/sing-with-a-disney-princess/",
-    "poster": "https://thetonkchicago.com/assets/images/artist-images/2026-december/20-12-2026-3pm_Sing-with-a-Disney-Princess.webp",
-    "venueInfo": {
-      "name": "The Tonk",
-      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
-      "city": null,
-      "url": "https://thetonkchicago.com/upcoming-events/"
-    }
-  },
-  {
-    "id": "vs_63nfp",
-    "source": "venue-site",
-    "sourceList": [
-      "venue-site"
-    ],
-    "date": "2026-12-20",
-    "time": "19:00",
-    "slot": "evening",
-    "venue": "The Tonk",
-    "rawVenue": "The Tonk Chicago",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Chicago Cellar Boys",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://thetonkchicago.com/artists/chicago-cellar-boys/",
-    "poster": "https://thetonkchicago.com/assets/images/artist-images/2025-november/chicago-cellar-boys-updated-11-2025.webp",
-    "venueInfo": {
-      "name": "The Tonk",
-      "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
-      "city": null,
-      "url": "https://thetonkchicago.com/upcoming-events/"
+      "url": "https://sleeping-village.com/"
     }
   },
   {
@@ -3069,38 +2973,6 @@
       "address": null,
       "city": null,
       "url": "https://andysjazzclub.com/music-calendar/"
-    }
-  },
-  {
-    "id": "vs_1b8wp4a",
-    "source": "venue-site",
-    "sourceList": [
-      "venue-site"
-    ],
-    "date": "2026-12-21",
-    "time": "00:30",
-    "slot": "late",
-    "venue": "Cole's Bar",
-    "rawVenue": "Cole's Bar",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Kill Santa: A Christmas Variety Show",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": "21+",
-    "ticketUrl": "https://colesbarchicago.com/shows/kill-santa-december-20-2026-812156",
-    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/812/156/compressed/KILL_SANTA_1080x1080.jpg?1796503239",
-    "venueInfo": {
-      "name": "Cole's Bar",
-      "address": "2338 N Milwaukee Ave",
-      "city": "Chicago",
-      "url": "https://colesbarchicago.com"
     }
   },
   {
@@ -3392,6 +3264,38 @@
     }
   },
   {
+    "id": "vs_3qt3q1",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2026-12-26",
+    "time": null,
+    "slot": null,
+    "venue": "Sleeping Village",
+    "rawVenue": "Sleeping Village",
+    "hood": "Avondale",
+    "headliners": [
+      {
+        "name": "PRINCEMAS 10th Anniversary!",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": "https://sleeping-village.com/wp-content/uploads/2026/11/imagsdfe-3.jpg",
+    "venueInfo": {
+      "name": "Sleeping Village",
+      "address": "3734 W Belmont Ave, ",
+      "city": null,
+      "url": "https://sleeping-village.com/"
+    }
+  },
+  {
     "id": "vs_d7lnj8",
     "source": "venue-site",
     "sourceList": [
@@ -3488,6 +3392,38 @@
     }
   },
   {
+    "id": "vs_1j28ceg",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2026-12-26",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "The Matt Martin Duo",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 8,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/the-matt-martin-duo-carols-pub-tickets/15049673",
+    "poster": "https://carolspub.com/media/artists/the-matt-martin-duo.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
     "id": "vs_16fsm8z",
     "source": "venue-site",
     "sourceList": [
@@ -3549,6 +3485,38 @@
       "address": null,
       "city": null,
       "url": "https://elasticarts.org/events"
+    }
+  },
+  {
+    "id": "vs_19t9da",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2026-12-26",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Lee's Unleaded Blues",
+    "rawVenue": "Lee's Unleaded Blues",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "LIVE BLUES - TAZZ THE MUSICIAN & THE UNLEADED KINGS FEATURING LIL HARVEY & WEEKLY SPECIAL GUEST ",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": "https://static.wixstatic.com/media/17e034_a0eca70a55164c5b96a93efc7a471453~mv2.png/v1/fill/w_1024,h_1536,al_c/17e034_a0eca70a55164c5b96a93efc7a471453~mv2.png",
+    "venueInfo": {
+      "name": "Lee's Unleaded Blues",
+      "address": "7401 S South Chicago Ave, Chicago, IL 60619, USA",
+      "city": null,
+      "url": "https://www.leesunleadedblues.com/event-details/live-blues-tazz-the-musician-the-unleaded-kings-featuring-lil-harvey-weekly-special-guest-2026-12-26-21-00"
     }
   },
   {
@@ -4144,6 +4112,70 @@
     }
   },
   {
+    "id": "vs_1q87wr7",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2026-12-31",
+    "time": null,
+    "slot": null,
+    "venue": "Sleeping Village",
+    "rawVenue": "Sleeping Village",
+    "hood": "Avondale",
+    "headliners": [
+      {
+        "name": "CLUB S**T – NYE @ The Whistler",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": "https://sleeping-village.com/wp-content/uploads/2026/11/imagsdfe-40.jpg",
+    "venueInfo": {
+      "name": "Sleeping Village",
+      "address": "3734 W Belmont Ave, ",
+      "city": null,
+      "url": "https://sleeping-village.com/"
+    }
+  },
+  {
+    "id": "vs_1bbp8ji",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2026-12-31",
+    "time": "10:00",
+    "slot": "afternoon",
+    "venue": "Sleeping Village",
+    "rawVenue": "Sleeping Village",
+    "hood": "Avondale",
+    "headliners": [
+      {
+        "name": "DOSS w/ CFCF, Prosperity Room",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": "https://sleeping-village.com/wp-content/uploads/2026/11/imagsdfe-36.jpg",
+    "venueInfo": {
+      "name": "Sleeping Village",
+      "address": "3734 W Belmont Ave, ",
+      "city": null,
+      "url": "https://sleeping-village.com/"
+    }
+  },
+  {
     "id": "vs_91y83o",
     "source": "venue-site",
     "sourceList": [
@@ -4237,6 +4269,38 @@
       "address": null,
       "city": null,
       "url": "https://andysjazzclub.com/music-calendar/"
+    }
+  },
+  {
+    "id": "vs_1h0pgsm",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2026-12-31",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Knockaround The Clock",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/new-years-eve-party-with-carols-pub-tickets/14380234",
+    "poster": "https://carolspub.com/media/artists/knockaround-the-clock.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     }
   },
   {
@@ -4464,6 +4528,38 @@
     }
   },
   {
+    "id": "vs_1ojj715",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-01",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Connor O'Shea & Company",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 8,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/connor-oshea-company-presents-carols-pub-tickets/15064393",
+    "poster": "https://carolspub.com/media/artists/connor-oshea-and-company.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
     "id": "vs_va9zuj",
     "source": "venue-site",
     "sourceList": [
@@ -4536,6 +4632,38 @@
       "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
       "city": null,
       "url": "https://www.wintersjazzclub.com/events/abigail-riccards-quartet-chicago-legends-saluting-the-music-of-sam-cooke-chaka-khan-donny-hathaway-and-more"
+    }
+  },
+  {
+    "id": "vs_nzjpke",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-02",
+    "time": null,
+    "slot": null,
+    "venue": "Sleeping Village",
+    "rawVenue": "Sleeping Village",
+    "hood": "Avondale",
+    "headliners": [
+      {
+        "name": "Abstract Science + Satellite Era Present: Telephase",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": "https://sleeping-village.com/wp-content/uploads/2026/12/imagsdfe-18.jpg",
+    "venueInfo": {
+      "name": "Sleeping Village",
+      "address": "3734 W Belmont Ave, ",
+      "city": null,
+      "url": "https://sleeping-village.com/"
     }
   },
   {
@@ -4774,6 +4902,38 @@
     }
   },
   {
+    "id": "vs_8j3h6k",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-03",
+    "time": "15:25",
+    "slot": "afternoon",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Chicago Bears vs Detroit Lions",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#sports-event-01-03-27",
+    "poster": "https://carolspub.com/media/artists/bears-01-03-27.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
     "id": "vs_1izt8mp",
     "source": "venue-site",
     "sourceList": [
@@ -4913,6 +5073,38 @@
     }
   },
   {
+    "id": "vs_tcgjn0",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-05",
+    "time": "19:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Pop Up Karaoke",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#karaoke-event-01-05-27",
+    "poster": "https://carolspub.com/media/artists/karaoke-event-1.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
     "id": "vs_1goh70x",
     "source": "venue-site",
     "sourceList": [
@@ -5041,6 +5233,38 @@
     }
   },
   {
+    "id": "vs_16yi3fu",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-08",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Brandon Good",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/brandon-good-carols-pub-tickets/14443974",
+    "poster": "https://carolspub.com/media/artists/brandon-good.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
     "id": "vs_1rv0f1c",
     "source": "venue-site",
     "sourceList": [
@@ -5113,6 +5337,70 @@
       "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
       "city": null,
       "url": "https://www.wintersjazzclub.com/events/better-together-music-to-move-your-soul-24"
+    }
+  },
+  {
+    "id": "vs_bnxq0h",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-09",
+    "time": null,
+    "slot": null,
+    "venue": "Sleeping Village",
+    "rawVenue": "Sleeping Village",
+    "hood": "Avondale",
+    "headliners": [
+      {
+        "name": "CLOWN CULT CHICAGO: WACKADEMIA",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": "https://sleeping-village.com/wp-content/uploads/2026/11/imagsdfe-9.jpg",
+    "venueInfo": {
+      "name": "Sleeping Village",
+      "address": "3734 W Belmont Ave, ",
+      "city": null,
+      "url": "https://sleeping-village.com/"
+    }
+  },
+  {
+    "id": "vs_1rybf6y",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-09",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Zack Fedor & The Long Goodbyes",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 8,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/zack-fedor-the-long-carols-pub-tickets/15080883",
+    "poster": "https://carolspub.com/media/artists/zack-fedor-5.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     }
   },
   {
@@ -5437,6 +5725,70 @@
     }
   },
   {
+    "id": "vs_1h3yc3h",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-12",
+    "time": "19:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Happy New Year Bingo with Aunt Nance",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#happy-new-year-bingo-with-aunt-nance-event-01-12-27",
+    "poster": "https://carolspub.com/media/artists/bingo-6.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_1eda78q",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-13",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Whaddayaknow Trivia",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#whaddayaknow-trivia-event-01-13-27",
+    "poster": "https://carolspub.com/media/artists/trivia-event-2.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
     "id": "vs_vdaga8",
     "source": "venue-site",
     "sourceList": [
@@ -5576,6 +5928,38 @@
     }
   },
   {
+    "id": "vs_1rvsjqb",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-15",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "SunFallen",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 7,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/sunfallen-carols-pub-tickets/15084193",
+    "poster": "https://carolspub.com/media/artists/sun-fallen.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
     "id": "vs_foz38w",
     "source": "venue-site",
     "sourceList": [
@@ -5605,6 +5989,38 @@
       "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
       "city": null,
       "url": "https://www.wintersjazzclub.com/events/chicago-soul-jazz-collective-with-lashera-ellis-57"
+    }
+  },
+  {
+    "id": "vs_153fzn1",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-16",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "The Simple Remedy",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/the-simple-remedy-carols-pub-tickets/14450704",
+    "poster": "https://carolspub.com/media/artists/the-simple-remedy-3.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     }
   },
   {
@@ -5817,6 +6233,70 @@
     }
   },
   {
+    "id": "vs_clye41",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-19",
+    "time": "19:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Pop Up Karaoke",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#karaoke-event-01-19-27",
+    "poster": "https://carolspub.com/media/artists/karaoke-event-2.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_epxweg",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-20",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Whaddayaknow Trivia",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#whaddayaknow-trivia-event-01-20-27",
+    "poster": "https://carolspub.com/media/artists/trivia-event-3.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
     "id": "vs_51q3by",
     "source": "venue-site",
     "sourceList": [
@@ -5915,7 +6395,7 @@
     "price": null,
     "age": null,
     "ticketUrl": null,
-    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6b186093cf106d03f187bc77/1797022989089/Screenshot+2026-12-08+at+2.12.51%E2%80%AFPM.png?format=1500w",
+    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6b186093cf106d03f187bc77/1797874067057/Screenshot+2026-12-08+at+2.12.51%E2%80%AFPM.png?format=1500w",
     "venueInfo": {
       "name": "Elastic Arts",
       "address": null,
@@ -5953,6 +6433,70 @@
       "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
       "city": null,
       "url": "https://thetonkchicago.com/upcoming-events/"
+    }
+  },
+  {
+    "id": "vs_d75yw",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-22",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Amy Kelly and the Beaver Moon Band",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 7,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/amy-kelly-the-beaver-carols-pub-tickets/14450934",
+    "poster": "https://carolspub.com/media/artists/amy-kelly.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_n5ruui",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-23",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Patrick Bale & The Pale Ales",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 7,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/patrick-bale-the-pale-carols-pub-tickets/14450964",
+    "poster": "https://carolspub.com/media/artists/patrick-bale.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     }
   },
   {
@@ -6106,6 +6650,38 @@
     }
   },
   {
+    "id": "vs_18ny2me",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-26",
+    "time": "19:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Cougar Bingo with Aunt Nance",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#cougar-bingo-with-aunt-nance-event-01-26-27",
+    "poster": "https://carolspub.com/media/artists/bingo-7.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
     "id": "vs_1ypxu89",
     "source": "venue-site",
     "sourceList": [
@@ -6138,6 +6714,38 @@
     }
   },
   {
+    "id": "vs_u2v6j3",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-27",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Whaddayaknow Trivia",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#whaddayaknow-trivia-event-01-27-27",
+    "poster": "https://carolspub.com/media/artists/trivia-event-4.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
     "id": "vs_owduby",
     "source": "venue-site",
     "sourceList": [
@@ -6167,6 +6775,70 @@
       "address": "The Tonk Chicago, 1800 S Racine Ave, Chicago, IL 60608",
       "city": null,
       "url": "https://thetonkchicago.com/upcoming-events/"
+    }
+  },
+  {
+    "id": "vs_7sdzva",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-29",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Sparkle Carcass and Rachel Swain",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/sparkle-carcass-rachel-swain-carols-pub-tickets/15112413",
+    "poster": "https://carolspub.com/media/artists/sparkle-carcass-rachel-swain.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_a8jnh9",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-30",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "South City Revival",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/south-city-revival-carols-pub-tickets/15090603",
+    "poster": "https://carolspub.com/media/artists/south-city-revival.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     }
   },
   {
@@ -6288,6 +6960,294 @@
     }
   },
   {
+    "id": "vs_1w96ih6",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-02",
+    "time": "19:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Pop Up Karaoke",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#karaoke-event-02-02-27",
+    "poster": "https://carolspub.com/media/artists/karaoke-event-3.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_4xipuy",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-03",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Whaddayaknow Trivia",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#whaddayaknow-trivia-event-02-03-27",
+    "poster": "https://carolspub.com/media/artists/trivia-event-5.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_1k4k97t",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-05",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "John Hollier & the Rêverie: Somewhere Down the Road Tour",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/john-hollier-the-reverie-carols-pub-tickets/14418794",
+    "poster": "https://carolspub.com/media/artists/john-hollier.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_14bagzs",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-10",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Whaddayaknow Trivia",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#whaddayaknow-trivia-event-02-10-27",
+    "poster": "https://carolspub.com/media/artists/trivia-event-6.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_bfke1t",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-11",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Cloē Hubbard",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 15,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/clo-hubbard-carols-pub-tickets/15086413",
+    "poster": "https://carolspub.com/media/artists/cloe-hubbard.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_1nojaps",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-12",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Matt Schuster",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/matt-schuster-acoustic-carols-pub-tickets/14361304",
+    "poster": "https://carolspub.com/media/artists/matt-schuster.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_2yw5hz",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-13",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Bootleggers",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 8,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/bootleggers-carols-pub-tickets/15090623",
+    "poster": "https://carolspub.com/media/artists/boot-leggers-2.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_1fiocy7",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-16",
+    "time": "19:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Pop Up Karaoke",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#karaoke-event-02-16-27",
+    "poster": "https://carolspub.com/media/artists/karaoke-event-4.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_1jo7r4f",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-17",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Whaddayaknow Trivia",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#whaddayaknow-trivia-event-02-17-27",
+    "poster": "https://carolspub.com/media/artists/trivia-event-7.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
     "id": "vs_1xd1po0",
     "source": "venue-site",
     "sourceList": [
@@ -6320,6 +7280,102 @@
     }
   },
   {
+    "id": "vs_158spvr",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-18",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Cole Phillips",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 15,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/cole-phillips-the-carols-pub-tickets/15079823?pl=carolspub&REFID=carolswbst",
+    "poster": "https://carolspub.com/media/artists/cole-phillips.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_u7o6e5",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-19",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Cloverdale Records Tour",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 15,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/cloverdale-records-tour-carols-pub-tickets/14422204",
+    "poster": "https://carolspub.com/media/artists/cloverdale-records-tour.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_1rndqec",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-23",
+    "time": "19:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Cougar Bingo with Aunt Nance",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": "FREE",
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#cougar-bingo-with-aunt-nance-event-02-23-27",
+    "poster": "https://carolspub.com/media/artists/bingo-9.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
     "id": "vs_48wv6v",
     "source": "venue-site",
     "sourceList": [
@@ -6349,6 +7405,166 @@
       "address": "2338 N Milwaukee Ave",
       "city": "Chicago",
       "url": "https://colesbarchicago.com"
+    }
+  },
+  {
+    "id": "vs_548262",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-25",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "McCoy Moore",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 15,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/mccoy-moore-tyin-carols-pub-tickets/14395884",
+    "poster": "https://carolspub.com/media/artists/mccoy-moore.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_n00wcp",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-26",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Corduroy Cadets",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 15,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/corduroy-cadets-live-carols-pub-tickets/14422184",
+    "poster": "https://carolspub.com/media/artists/corduroy-cadets.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_hp0z25",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-27",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Kaitlin Butts",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 25,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/kaitlin-butts-the-carols-pub-tickets/14443794",
+    "poster": "https://carolspub.com/media/artists/kaitlin-butts.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_1qzz4fy",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-02-28",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Kaitlin Butts",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 25,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/kaitlin-butts-the-carols-pub-tickets/15060283?pl=carolspub&REFID=carolswbst",
+    "poster": "https://carolspub.com/media/artists/kaitlin-butts.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_g8lfxg",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-03-05",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Tristan Trincado (Early Show)",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/tristan-trincado-carols-pub-tickets/15124583",
+    "poster": "https://carolspub.com/media/artists/tristan-trincado.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     }
   },
   {
@@ -6427,6 +7643,38 @@
     }
   },
   {
+    "id": "vs_1x5ab6j",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-03-18",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Mitchell Ferguson",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://carolspub.com/music.html#mitchell-ferguson-event-03-18-27",
+    "poster": "https://carolspub.com/media/artists/mitchell-ferguson-2.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
     "id": "vs_1djv0ko",
     "source": "venue-site",
     "sourceList": [
@@ -6456,6 +7704,38 @@
       "address": "2338 N Milwaukee Ave",
       "city": "Chicago",
       "url": "https://colesbarchicago.com"
+    }
+  },
+  {
+    "id": "vs_jibv1s",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-04-01",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Trenton Fletcher",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 10,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/trenton-fletcher-carols-pub-tickets/15086123",
+    "poster": "https://carolspub.com/media/artists/trenton-fletcher-2027-04-01.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     }
   },
   {
@@ -6502,6 +7782,70 @@
     }
   },
   {
+    "id": "vs_levppm",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-04-08",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Tyler Dial",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 17.5,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/tyler-dial-carols-pub-tickets/15116363",
+    "poster": "https://carolspub.com/media/artists/tyler-dial-2027-04-08.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_150fkmr",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-04-16",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Kaylee Rose",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 12.5,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/kaylee-rose-carols-pub-tickets/14385014",
+    "poster": "https://carolspub.com/media/artists/kaylee-rose-2.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
     "id": "vs_74eh9p",
     "source": "venue-site",
     "sourceList": [
@@ -6531,6 +7875,38 @@
       "address": "2338 N Milwaukee Ave",
       "city": "Chicago",
       "url": "https://colesbarchicago.com"
+    }
+  },
+  {
+    "id": "vs_1ovotst",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-05-01",
+    "time": "21:30",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "rawVenue": null,
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Dalton & The Sheriffs",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 20,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/dalton-the-sheriffs-carols-pub-tickets/14412564",
+    "poster": "https://carolspub.com/media/artists/dalton-solo.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
     }
   },
   {
