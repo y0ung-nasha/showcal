@@ -1,165 +1,5 @@
 [
   {
-    "id": "show_1we1e2c",
-    "date": "2026-12-21",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Tom Garling Jazz Orchestra 1st Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/tom-garling-jazz-orchestra-1st-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/11/Tom-Garling-Jazz-Orchestra.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_f618u8",
-    "date": "2026-12-21",
-    "time": null,
-    "slot": null,
-    "venue": "Andy's Jazz Club",
-    "venueId": "andy-s-jazz-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Tom Garling Jazz Orchestra 2nd Set",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 20,
-    "age": null,
-    "ticketUrl": "https://andysjazzclub.com/events/tom-garling-jazz-orchestra-2nd-set/",
-    "poster": "https://andysjazzclub.com/wp-content/uploads/2024/11/Tom-Garling-Jazz-Orchestra.jpg",
-    "venueInfo": {
-      "name": "Andy's Jazz Club",
-      "address": null,
-      "city": null,
-      "url": "https://andysjazzclub.com/music-calendar/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1iy5to4",
-    "date": "2026-12-21",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Jazz Showcase",
-    "venueId": "jazz-showcase",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Christian Dillingham Quartet",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://jazzshowcase.turntabletickets.com/shows/7102/?date=2026-12-21",
-    "poster": null,
-    "venueInfo": {
-      "name": "Jazz Showcase",
-      "address": null,
-      "city": "Chicago",
-      "url": "https://www.jazzshowcase.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_egj9nd",
-    "date": "2026-12-21",
-    "time": "23:59",
-    "slot": "late",
-    "venue": "Rosa's Lounge",
-    "venueId": "rosa-s-lounge",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Sundays and Mondays - Open for Special Events Only",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.rosaslounge.com/shows/394208",
-    "poster": "https://files.seatengine.com/talent/headshots/photos/52636/full/data",
-    "venueInfo": {
-      "name": "Rosa's Lounge",
-      "address": "3420 W Armitage Ave.",
-      "city": "Chicago",
-      "url": "https://www.rosaslounge.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_83io4d",
-    "date": "2026-12-21",
-    "time": null,
-    "slot": null,
-    "venue": "Sleeping Village",
-    "venueId": "sleeping-village",
-    "hood": "Avondale",
-    "headliners": [
-      {
-        "name": "Industry Night w/ DJ ROACH",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": "https://sleeping-village.com/wp-content/uploads/2026/12/imagsdfe-22.jpg",
-    "venueInfo": {
-      "name": "Sleeping Village",
-      "address": "3734 W Belmont Ave, ",
-      "city": null,
-      "url": "https://sleeping-village.com/"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
     "id": "show_esxxv2",
     "date": "2026-12-22",
     "time": null,
@@ -224,6 +64,38 @@
     "resolved": true
   },
   {
+    "id": "show_bh4tsp",
+    "date": "2026-12-22",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Burlington Bar",
+    "venueId": "burlington-bar",
+    "hood": "Logan Square",
+    "headliners": [
+      {
+        "name": "Los Galácticos // Giovany Revelle // Rockwell Candy // Blue Note Experience",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 13.6,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "The Burlington",
+      "address": "3425 West Fullerton Avenue, Chicago, Illinois 60647, United States",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_ei21ye",
     "date": "2026-12-22",
     "time": "19:00",
@@ -252,38 +124,6 @@
     },
     "sourceList": [
       "askapunk"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1q0yok",
-    "date": "2026-12-22",
-    "time": "02:00",
-    "slot": "late",
-    "venue": "Cole's Bar",
-    "venueId": "cole-s-bar",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Cole's Bar Jam Session",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": "21+",
-    "ticketUrl": "https://colesbarchicago.com/shows/cole-s-bar-jam-session-december-21-2026-817208",
-    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/817/208/compressed/ColesJam081924_RMP-155_websize.jpg?1797012048",
-    "venueInfo": {
-      "name": "Cole's Bar",
-      "address": "2338 N Milwaukee Ave",
-      "city": "Chicago",
-      "url": "https://colesbarchicago.com"
-    },
-    "sourceList": [
-      "venue-site"
     ],
     "resolved": true
   },
@@ -2053,6 +1893,54 @@
     },
     "sourceList": [
       "dice"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_19311kt",
+    "date": "2026-12-27",
+    "time": "18:30",
+    "slot": "evening",
+    "venue": "Subterranean",
+    "venueId": "subterranean",
+    "hood": "Wicker Park",
+    "headliners": [
+      {
+        "name": "Chronic",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [
+      {
+        "name": "Jock",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "Constant Pain",
+        "genre": "music",
+        "role": "opener"
+      },
+      {
+        "name": "Carrion Feeder at SubT Downstairs",
+        "genre": "music",
+        "role": "opener"
+      }
+    ],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://chicago.askapunk.net/event/chronic-jock-constant-pain-carrion-feeder-at-subt-downstairs",
+    "poster": "https://chicago.askapunk.net/media/87b1e4ffc47a2219b04cb0e85a474181.jpg",
+    "venueInfo": {
+      "name": "Subterranean",
+      "address": "2011 W North Ave, Chicago, IL 60647",
+      "city": "Chicago",
+      "url": "https://chicago.askapunk.net"
+    },
+    "sourceList": [
+      "askapunk"
     ],
     "resolved": true
   },
@@ -4290,6 +4178,38 @@
     "resolved": true
   },
   {
+    "id": "show_r6n7k8",
+    "date": "2027-01-02",
+    "time": "17:00",
+    "slot": "evening",
+    "venue": "Cobra Lounge",
+    "venueId": "cobra-lounge",
+    "hood": "West Town",
+    "headliners": [
+      {
+        "name": "Demonstration of Power / Ethic / Scrapin By / Cyclops / Absent Soul / Disparage / Soaked In Torment",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 26,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Cobra Lounge",
+      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_pfcihv",
     "date": "2027-01-02",
     "time": "03:00",
@@ -5422,6 +5342,38 @@
     "resolved": true
   },
   {
+    "id": "show_1iadxzz",
+    "date": "2027-01-08",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Elastic Arts",
+    "venueId": "elastic-arts",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "CLEAT Series: Zeynep Özcan + TBA — Elastic Arts Foundation",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6b297ca8ea956d28cfedeebf/1797881199500/ZeynepOzcan_2+-+Zeynep+O%CC%88zcan.png?format=1500w",
+    "venueInfo": {
+      "name": "Elastic Arts",
+      "address": null,
+      "city": null,
+      "url": "https://elasticarts.org/events"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_4nv6e9",
     "date": "2027-01-08",
     "time": "20:00",
@@ -6475,6 +6427,38 @@
       "address": "3420 W Armitage Ave.",
       "city": "Chicago",
       "url": "https://www.rosaslounge.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_19dpk4j",
+    "date": "2027-01-12",
+    "time": null,
+    "slot": null,
+    "venue": "Sleeping Village",
+    "venueId": "sleeping-village",
+    "hood": "Avondale",
+    "headliners": [
+      {
+        "name": "FREE TUESDAY: Leo + Mush [presented by Still Austin Whiskey Co.]",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": "https://sleeping-village.com/wp-content/uploads/2026/12/imagsdfe-16.jpg",
+    "venueInfo": {
+      "name": "Sleeping Village",
+      "address": "3734 W Belmont Ave, ",
+      "city": null,
+      "url": "https://sleeping-village.com/"
     },
     "sourceList": [
       "venue-site"
@@ -8463,38 +8447,6 @@
     "resolved": true
   },
   {
-    "id": "show_1qff0pn",
-    "date": "2027-01-28",
-    "time": "21:00",
-    "slot": "evening",
-    "venue": "Color Club",
-    "venueId": "color-club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "PRIMETIME LIVE",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 23.69,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Color Club",
-      "address": "4146 North Elston Avenue, Chicago, Illinois 60618, United States",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
-    ],
-    "resolved": true
-  },
-  {
     "id": "show_1bha3ad",
     "date": "2027-01-28",
     "time": "20:00",
@@ -9169,6 +9121,38 @@
     "resolved": true
   },
   {
+    "id": "show_zf1e27",
+    "date": "2027-02-04",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Carol's Pub",
+    "venueId": "carol-s-pub",
+    "hood": "Uptown",
+    "headliners": [
+      {
+        "name": "Channing Wilson",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 17.5,
+    "age": null,
+    "ticketUrl": "https://www.ticketweb.com/event/channing-wilson-carols-pub-tickets/15126473",
+    "poster": "https://carolspub.com/media/artists/channing-wilson.jpg",
+    "venueInfo": {
+      "name": "Carol's Pub",
+      "address": null,
+      "city": null,
+      "url": "https://www.carolspub.com/music.html"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_1yf6cq1",
     "date": "2027-02-04",
     "time": "20:00",
@@ -9662,38 +9646,6 @@
     },
     "sourceList": [
       "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1v817w2",
-    "date": "2027-02-12",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Chop Shop",
-    "venueId": "chop-shop",
-    "hood": "Wicker Park",
-    "headliners": [
-      {
-        "name": "Dahi presents Black Boy: Alternative tour",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 37.2,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Chop Shop",
-      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
     ],
     "resolved": true
   },
@@ -10203,6 +10155,38 @@
       "address": "940 W Weed St.",
       "city": "Chicago",
       "url": "https://www.joesbar.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_eo1jqf",
+    "date": "2027-02-19",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Reggies Rock Club",
+    "venueId": "reggies-rock-club",
+    "hood": "South Loop",
+    "headliners": [
+      {
+        "name": "ANIME NIGHT@",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "18+",
+    "ticketUrl": "https://www.ticketweb.com/event/anime-night-feat-shadow-realm-reggies-rock-club-tickets/15128683",
+    "poster": null,
+    "venueInfo": {
+      "name": "Reggies Rock Club",
+      "address": "2105 S State St.",
+      "city": "Chicago",
+      "url": "https://www.reggieslive.com"
     },
     "sourceList": [
       "venue-site"
