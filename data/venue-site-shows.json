@@ -3104,70 +3104,6 @@
     }
   },
   {
-    "id": "vs_gnfman",
-    "source": "venue-site",
-    "sourceList": [
-      "venue-site"
-    ],
-    "date": "2026-12-23",
-    "time": "18:30",
-    "slot": "evening",
-    "venue": "Winter's Jazz Club",
-    "rawVenue": "Chicago",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Abigail Riccards Quartet - Motown Gems: The Music of Stevie Wonder, Smokey Robinson, and Aretha Franklin",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.wintersjazzclub.com/events/abigail-riccards-quartet-motown-gems-the-music-of-stevie-wonder-smokey-robinson-and-aretha-franklin-4",
-    "poster": "https://static.wixstatic.com/media/8ffa2d_73f1d8578f724e0b91d9219e31eeeb1e~mv2.jpg/v1/fill/w_2125,h_1983,al_c,q_90/8ffa2d_73f1d8578f724e0b91d9219e31eeeb1e~mv2.jpg",
-    "venueInfo": {
-      "name": "Winter's Jazz Club",
-      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
-      "city": null,
-      "url": "https://www.wintersjazzclub.com/events/abigail-riccards-quartet-motown-gems-the-music-of-stevie-wonder-smokey-robinson-and-aretha-franklin-4"
-    }
-  },
-  {
-    "id": "vs_906ejs",
-    "source": "venue-site",
-    "sourceList": [
-      "venue-site"
-    ],
-    "date": "2026-12-24",
-    "time": "02:00",
-    "slot": "late",
-    "venue": "Cole's Bar",
-    "rawVenue": "Cole's Bar",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Comedy Open Mic",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": "21+",
-    "ticketUrl": "https://colesbarchicago.com/shows/comedy-open-mic-december-23-2026-717980",
-    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/717/980/compressed/IMG_9453_2.jpg?1781551178",
-    "venueInfo": {
-      "name": "Cole's Bar",
-      "address": "2338 N Milwaukee Ave",
-      "city": "Chicago",
-      "url": "https://colesbarchicago.com"
-    }
-  },
-  {
     "id": "vs_3qt3q1",
     "source": "venue-site",
     "sourceList": [
@@ -4968,7 +4904,7 @@
     "price": null,
     "age": null,
     "ticketUrl": null,
-    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6b2447eed4bc1a6ca08f2296/1797539986086/flow+into+the+new+year.png?format=1500w",
+    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6b2447eed4bc1a6ca08f2296/1798058840095/flow+into+the+new+year.png?format=1500w",
     "venueInfo": {
       "name": "Elastic Arts",
       "address": null,
@@ -6369,6 +6305,38 @@
       "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
       "city": null,
       "url": "https://www.wintersjazzclub.com/events/abigail-riccards-friends-a-night-of-soul-jazz-blues-favorites-22"
+    }
+  },
+  {
+    "id": "vs_1r3oulb",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-21",
+    "time": "18:30",
+    "slot": "evening",
+    "venue": "Winter's Jazz Club",
+    "rawVenue": "Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Jeremy Kahn Trio with special guest Petra Van Nuis - One Hundred Years From Today: Great Songs from 1927",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.wintersjazzclub.com/events/jeremy-kahn-trio-with-special-guest-petra-van-nuis-one-hundred-years-from-today-great-songs-from-1927",
+    "poster": "https://static.wixstatic.com/media/8ffa2d_e44c064b8caa45abb24af5f612f32349~mv2.jpg/v1/fill/w_960,h_640,al_c,q_85/8ffa2d_e44c064b8caa45abb24af5f612f32349~mv2.jpg",
+    "venueInfo": {
+      "name": "Winter's Jazz Club",
+      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
+      "city": null,
+      "url": "https://www.wintersjazzclub.com/events/jeremy-kahn-trio-with-special-guest-petra-van-nuis-one-hundred-years-from-today-great-songs-from-1927"
     }
   },
   {
