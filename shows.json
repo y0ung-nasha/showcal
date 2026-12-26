@@ -1,139 +1,5 @@
 [
   {
-    "id": "show_1nsm79n",
-    "date": "2026-12-25",
-    "time": null,
-    "slot": null,
-    "venue": "Buddy Guy's Legends",
-    "venueId": "buddy-guy-s-legends",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "CLOSED  MERRY CHRISTMAS",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.etix.com/ticket/p/30476508/closed-merry-christmas-chicago-buddy-guys-legends?partner_id=100",
-    "poster": null,
-    "venueInfo": {
-      "name": "Buddy Guy's Legends",
-      "address": "700 S Wabash Ave",
-      "city": "Chicago",
-      "url": "https://buddyguy.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_1s7ka95",
-    "date": "2026-12-25",
-    "time": "23:59",
-    "slot": "late",
-    "venue": "Rosa's Lounge",
-    "venueId": "rosa-s-lounge",
-    "hood": "Logan Square",
-    "headliners": [
-      {
-        "name": "Seasons Greetings! We are closed!",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": "https://www.rosaslounge.com/shows/394204",
-    "poster": "https://s3.amazonaws.com/seat-engine-files-production/talent/headshots/photos/35862/full/data?1634105299",
-    "venueInfo": {
-      "name": "Rosa's Lounge",
-      "address": "3420 W Armitage Ave.",
-      "city": "Chicago",
-      "url": "https://www.rosaslounge.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_oahtgi",
-    "date": "2026-12-25",
-    "time": null,
-    "slot": null,
-    "venue": "Sound-Bar",
-    "venueId": "sound-bar",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "CHRISTMAS DAY",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [
-      {
-        "name": "CLOSED FOR THE HOLIDAY! JOIN US TOMORROW!",
-        "genre": "music",
-        "role": "opener"
-      }
-    ],
-    "genres": [],
-    "price": null,
-    "age": "21+",
-    "ticketUrl": "https://sound-bar.com/events/christmas-day-closed-for-the-holiday-join-us-tomorrow/",
-    "poster": null,
-    "venueInfo": {
-      "name": "Sound-Bar",
-      "address": "226 W Ontario",
-      "city": "Chicago",
-      "url": "https://sound-bar.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
-    "id": "show_za7pxz",
-    "date": "2026-12-25",
-    "time": "11:00",
-    "slot": "afternoon",
-    "venue": "The Atlantic",
-    "venueId": "the-atlantic",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Christmas",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "The Atlantic",
-      "address": "5062 N Lincoln Ave",
-      "city": "Chicago",
-      "url": "https://theatlanticbarandgrill.com"
-    },
-    "sourceList": [
-      "venue-site"
-    ],
-    "resolved": true
-  },
-  {
     "id": "show_uzc52c",
     "date": "2026-12-26",
     "time": null,
@@ -2768,7 +2634,7 @@
     ],
     "openers": [],
     "genres": [],
-    "price": 33.99,
+    "price": 45.32,
     "age": null,
     "ticketUrl": null,
     "poster": null,
@@ -3995,6 +3861,38 @@
     "age": "21+",
     "ticketUrl": "https://colesbarchicago.com/shows/mortlach-great-northern-diver-alkalith-january-02-2027-801526",
     "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/801/526/compressed/Jan_2_GND_show_Cole's_SQUARE.jpg?1797097808",
+    "venueInfo": {
+      "name": "Cole's Bar",
+      "address": "2338 N Milwaukee Ave",
+      "city": "Chicago",
+      "url": "https://colesbarchicago.com"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_ybkex3",
+    "date": "2027-01-03",
+    "time": "05:00",
+    "slot": "afternoon",
+    "venue": "Cole's Bar",
+    "venueId": "cole-s-bar",
+    "hood": "Logan Square",
+    "headliners": [
+      {
+        "name": "DJ Wet Bread",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
+    "ticketUrl": "https://colesbarchicago.com/shows/dj-wet-bread-january-02-2027-822765",
+    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/822/765/compressed/IMG_9375.jpg?1798216829",
     "venueInfo": {
       "name": "Cole's Bar",
       "address": "2338 N Milwaukee Ave",
@@ -7427,6 +7325,38 @@
     "resolved": true
   },
   {
+    "id": "show_1b1l9qt",
+    "date": "2027-01-22",
+    "time": "19:30",
+    "slot": "evening",
+    "venue": "Winter's Jazz Club",
+    "venueId": "winter-s-jazz-club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Derrick Gardner & The Jazz Prophets - Pays Tribute to Art Blakey & The Jazz Messengers",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.wintersjazzclub.com/events/derrick-gardner-the-jazz-prophets-pays-tribute-to-art-blakey-the-jazz-messengers",
+    "poster": "https://static.wixstatic.com/media/8ffa2d_9f6ab0f9286c4d5a93c8482dd3fb70af~mv2.png/v1/fill/w_1200,h_802,al_c/8ffa2d_9f6ab0f9286c4d5a93c8482dd3fb70af~mv2.png",
+    "venueInfo": {
+      "name": "Winter's Jazz Club",
+      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
+      "city": null,
+      "url": "https://www.wintersjazzclub.com/events/derrick-gardner-the-jazz-prophets-pays-tribute-to-art-blakey-the-jazz-messengers"
+    },
+    "sourceList": [
+      "venue-site"
+    ],
+    "resolved": true
+  },
+  {
     "id": "show_x2248n",
     "date": "2027-01-23",
     "time": "21:30",
@@ -8368,6 +8298,38 @@
     },
     "sourceList": [
       "venue-site"
+    ],
+    "resolved": true
+  },
+  {
+    "id": "show_1uq1hl2",
+    "date": "2027-01-29",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Sleeping Village",
+    "venueId": "sleeping-village",
+    "hood": "Avondale",
+    "headliners": [
+      {
+        "name": "Wes Parker w/ Samuel Aaron (Tomorrow Never Knows Fest)",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 24.72,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Sleeping Village",
+      "address": "3734 W Belmont Ave, Chicago, IL 60618, USA",
+      "city": "Chicago",
+      "url": null
+    },
+    "sourceList": [
+      "dice"
     ],
     "resolved": true
   },
@@ -10433,38 +10395,6 @@
     "resolved": true
   },
   {
-    "id": "show_s9epnd",
-    "date": "2027-02-27",
-    "time": "21:00",
-    "slot": "evening",
-    "venue": "Sleeping Village",
-    "venueId": "sleeping-village",
-    "hood": "Avondale",
-    "headliners": [
-      {
-        "name": "quickly, quickly",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 24.72,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Sleeping Village",
-      "address": "3734 W Belmont Ave, Chicago, IL 60618, USA",
-      "city": "Chicago",
-      "url": null
-    },
-    "sourceList": [
-      "dice"
-    ],
-    "resolved": true
-  },
-  {
     "id": "show_faqirs",
     "date": "2027-02-27",
     "time": "13:30",
@@ -11404,29 +11334,29 @@
     "resolved": true
   },
   {
-    "id": "show_ivxuvn",
+    "id": "show_6h6tvq",
     "date": "2027-04-03",
-    "time": "21:00",
+    "time": "19:00",
     "slot": "evening",
-    "venue": "Chop Shop",
-    "venueId": "chop-shop",
-    "hood": "Wicker Park",
+    "venue": "Cobra Lounge",
+    "venueId": "cobra-lounge",
+    "hood": "West Town",
     "headliners": [
       {
-        "name": "Paco Versailles - The Azúcar Tour",
+        "name": "Nico Play",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": 39.33,
+    "price": 26,
     "age": null,
     "ticketUrl": null,
     "poster": null,
     "venueInfo": {
-      "name": "Chop Shop",
-      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
+      "name": "Cobra Lounge",
+      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
       "city": "Chicago",
       "url": null
     },

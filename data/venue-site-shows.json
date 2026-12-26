@@ -4817,6 +4817,38 @@
     }
   },
   {
+    "id": "vs_uul72s",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-03",
+    "time": "05:00",
+    "slot": "afternoon",
+    "venue": "Cole's Bar",
+    "rawVenue": "Cole's Bar",
+    "hood": "Logan Square",
+    "headliners": [
+      {
+        "name": "DJ Wet Bread",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
+    "ticketUrl": "https://colesbarchicago.com/shows/dj-wet-bread-january-02-2027-822765",
+    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/822/765/compressed/IMG_9375.jpg?1798216829",
+    "venueInfo": {
+      "name": "Cole's Bar",
+      "address": "2338 N Milwaukee Ave",
+      "city": "Chicago",
+      "url": "https://colesbarchicago.com"
+    }
+  },
+  {
     "id": "vs_ememjp",
     "source": "venue-site",
     "sourceList": [
@@ -6401,6 +6433,38 @@
       "address": null,
       "city": null,
       "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_ee3kdq",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-01-22",
+    "time": "19:30",
+    "slot": "evening",
+    "venue": "Winter's Jazz Club",
+    "rawVenue": "Chicago",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Derrick Gardner & The Jazz Prophets - Pays Tribute to Art Blakey & The Jazz Messengers",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": "https://www.wintersjazzclub.com/events/derrick-gardner-the-jazz-prophets-pays-tribute-to-art-blakey-the-jazz-messengers",
+    "poster": "https://static.wixstatic.com/media/8ffa2d_9f6ab0f9286c4d5a93c8482dd3fb70af~mv2.png/v1/fill/w_1200,h_802,al_c/8ffa2d_9f6ab0f9286c4d5a93c8482dd3fb70af~mv2.png",
+    "venueInfo": {
+      "name": "Winter's Jazz Club",
+      "address": "465 N McClurg Ct, Chicago, IL 60611, USA",
+      "city": null,
+      "url": "https://www.wintersjazzclub.com/events/derrick-gardner-the-jazz-prophets-pays-tribute-to-art-blakey-the-jazz-messengers"
     }
   },
   {
