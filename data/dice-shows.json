@@ -1,133 +1,5 @@
 [
   {
-    "id": "dc_1w52r9n",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2026-12-26",
-    "time": "22:00",
-    "slot": "late",
-    "venue": "Smoke & Mirrors",
-    "rawVenue": "Smoke & Mirrors",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "ZORZA [TRANSITIONS]",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 25,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Smoke & Mirrors",
-      "address": "2045 North Milwaukee Avenue, Chicago, Illinois 60647, United States",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
-    "id": "dc_cxrkyi",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2026-12-26",
-    "time": "19:00",
-    "slot": "evening",
-    "venue": "Epiphany Center for the Arts - Epiphany Hall",
-    "rawVenue": "Epiphany Center for the Arts - Epiphany Hall ",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "CUMBIA CATEDRAL: HOLIDAY EDITION  ",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Epiphany Center for the Arts - Epiphany Hall",
-      "address": "201 South Ashland Avenue, Chicago, Illinois 60607, United States",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
-    "id": "dc_1gjkcwp",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2026-12-26",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Sleeping Village",
-    "rawVenue": "Sleeping Village",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "PRINCEMAS 10th Anniversary! ",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": "FREE",
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Sleeping Village",
-      "address": "3734 W Belmont Ave, Chicago, IL 60618, USA",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
-    "id": "dc_ioppcd",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2026-12-26",
-    "time": "22:00",
-    "slot": "late",
-    "venue": "SPYBAR",
-    "rawVenue": "SPYBAR",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Basik, Sir Trevor James, Xzen + Haute Soup",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 10,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "SPYBAR",
-      "address": "646 N Franklin St, Chicago, IL 60654, USA",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
     "id": "dc_1nqwpmv",
     "source": "dice",
     "sourceList": [
@@ -352,6 +224,38 @@
     }
   },
   {
+    "id": "dc_ul435l",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2026-12-31",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Subterranean",
+    "rawVenue": "Subterranean",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Daft Disko: NEW YEARS EVE [Chicago]",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 33.99,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Subterranean",
+      "address": "2011 W North Ave, Chicago, IL 60647, USA",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
     "id": "dc_2cemz",
     "source": "dice",
     "sourceList": [
@@ -379,38 +283,6 @@
     "venueInfo": {
       "name": "Color Club",
       "address": "4146 North Elston Avenue, Chicago, Illinois 60618, United States",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
-    "id": "dc_ul435l",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2026-12-31",
-    "time": "21:00",
-    "slot": "evening",
-    "venue": "Subterranean",
-    "rawVenue": "Subterranean",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Daft Disko: NEW YEARS EVE [Chicago]",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 45.32,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Subterranean",
-      "address": "2011 W North Ave, Chicago, IL 60647, USA",
       "city": "Chicago",
       "url": null
     }
@@ -576,6 +448,38 @@
     }
   },
   {
+    "id": "dc_60n6b6",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2027-01-08",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Cobra Lounge",
+    "rawVenue": "Cobra Lounge",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "House of Heavy",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Cobra Lounge",
+      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
     "id": "dc_bnxq0h",
     "source": "dice",
     "sourceList": [
@@ -672,33 +576,65 @@
     }
   },
   {
-    "id": "dc_1vosadt",
+    "id": "dc_sxgnaq",
     "source": "dice",
     "sourceList": [
       "dice"
     ],
-    "date": "2027-01-29",
-    "time": "21:00",
+    "date": "2027-01-17",
+    "time": "20:00",
     "slot": "evening",
-    "venue": "Chop Shop",
-    "rawVenue": "Chop Shop",
+    "venue": "Color Club",
+    "rawVenue": "Color Club",
     "hood": null,
     "headliners": [
       {
-        "name": "Discoluminati Presents: Future Funk vs. Disco House",
+        "name": "Comic Relief",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": 33.04,
+    "price": 18.03,
     "age": null,
     "ticketUrl": null,
     "poster": null,
     "venueInfo": {
-      "name": "Chop Shop",
-      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
+      "name": "Color Club",
+      "address": "4146 North Elston Avenue, Chicago, Illinois 60618, United States",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
+    "id": "dc_1pzuni8",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2027-01-23",
+    "time": "18:00",
+    "slot": "evening",
+    "venue": "Cobra Lounge",
+    "rawVenue": "Cobra Lounge",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Vs Self / Stella",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 29,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Cobra Lounge",
+      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
       "city": "Chicago",
       "url": null
     }
@@ -736,33 +672,33 @@
     }
   },
   {
-    "id": "dc_1r5wsme",
+    "id": "dc_1vosadt",
     "source": "dice",
     "sourceList": [
       "dice"
     ],
-    "date": "2027-02-05",
-    "time": "22:00",
-    "slot": "late",
-    "venue": "SPYBAR",
-    "rawVenue": "SPYBAR",
+    "date": "2027-01-29",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Chop Shop",
+    "rawVenue": "Chop Shop",
     "hood": null,
     "headliners": [
       {
-        "name": "TeeDee",
+        "name": "Discoluminati Presents: Future Funk vs. Disco House",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": 30,
+    "price": 33.04,
     "age": null,
     "ticketUrl": null,
     "poster": null,
     "venueInfo": {
-      "name": "SPYBAR",
-      "address": "646 N Franklin St, Chicago, IL 60654, USA",
+      "name": "Chop Shop",
+      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
       "city": "Chicago",
       "url": null
     }
@@ -864,6 +800,38 @@
     }
   },
   {
+    "id": "dc_1f9l6s4",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2027-03-16",
+    "time": "18:00",
+    "slot": "evening",
+    "venue": "Cobra Lounge",
+    "rawVenue": "Cobra Lounge",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "REV3RENT / Mauled / Destroy All! Humans / Displaced",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 30,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Cobra Lounge",
+      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
     "id": "dc_dj23jl",
     "source": "dice",
     "sourceList": [
@@ -892,6 +860,38 @@
       "name": "115 Bourbon Street",
       "address": "3359 West 115th Street, Merrionette Park, Illinois 60803, United States",
       "city": "Merrionette Park",
+      "url": null
+    }
+  },
+  {
+    "id": "dc_1xuidwu",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2027-03-19",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Chop Shop",
+    "rawVenue": "Chop Shop",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Sunsquabi",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 35.02,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Chop Shop",
+      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
+      "city": "Chicago",
       "url": null
     }
   },
