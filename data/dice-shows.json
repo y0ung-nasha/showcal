@@ -1,37 +1,5 @@
 [
   {
-    "id": "dc_1e88i06",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2026-12-29",
-    "time": "19:00",
-    "slot": "evening",
-    "venue": "Lemon",
-    "rawVenue": "Lemon",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "OPEN DECKS",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": "FREE",
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Lemon",
-      "address": "1600 West Grand Avenue, Chicago, Illinois 60622, United States",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
     "id": "dc_7rlta8",
     "source": "dice",
     "sourceList": [
@@ -52,7 +20,7 @@
     ],
     "openers": [],
     "genres": [],
-    "price": 35,
+    "price": 40,
     "age": null,
     "ticketUrl": null,
     "poster": null,
@@ -70,7 +38,7 @@
       "dice"
     ],
     "date": "2026-12-30",
-    "time": "19:00",
+    "time": "18:00",
     "slot": "evening",
     "venue": "Cobra Lounge",
     "rawVenue": "Cobra Lounge",
@@ -84,13 +52,45 @@
     ],
     "openers": [],
     "genres": [],
-    "price": 15,
+    "price": 17,
     "age": null,
     "ticketUrl": null,
     "poster": null,
     "venueInfo": {
       "name": "Cobra Lounge",
       "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
+    "id": "dc_hqy0qh",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2026-12-30",
+    "time": "20:00",
+    "slot": "evening",
+    "venue": "Color Club",
+    "rawVenue": "Color Club",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Not Lenny, Casey Foubert, Em Beckert",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 18.03,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Color Club",
+      "address": "4146 North Elston Avenue, Chicago, Illinois 60618, United States",
       "city": "Chicago",
       "url": null
     }
@@ -128,38 +128,6 @@
     }
   },
   {
-    "id": "dc_vbepk8",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2026-12-31",
-    "time": "21:00",
-    "slot": "evening",
-    "venue": "Chop Shop",
-    "rawVenue": "Chop Shop",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Everywhere Between NYE",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 52.44,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Chop Shop",
-      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
     "id": "dc_1bbp8ji",
     "source": "dice",
     "sourceList": [
@@ -192,6 +160,38 @@
     }
   },
   {
+    "id": "dc_vbepk8",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2026-12-31",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Chop Shop",
+    "rawVenue": "Chop Shop",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Everywhere Between NYE",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 52.44,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Chop Shop",
+      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
     "id": "dc_1j15hqi",
     "source": "dice",
     "sourceList": [
@@ -219,38 +219,6 @@
     "venueInfo": {
       "name": "SPYBAR",
       "address": "646 N Franklin St, Chicago, IL 60654, USA",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
-    "id": "dc_n1ww91",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2026-12-31",
-    "time": "21:00",
-    "slot": "evening",
-    "venue": "Smoke & Mirrors",
-    "rawVenue": "Smoke & Mirrors",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "MUTUAL RYTM NYE :: SHDW + ANNĒ + SERA J [TRANSITIONS]",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 87.06,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Smoke & Mirrors",
-      "address": "2045 North Milwaukee Avenue, Chicago, Illinois 60647, United States",
       "city": "Chicago",
       "url": null
     }
@@ -308,13 +276,45 @@
     ],
     "openers": [],
     "genres": [],
-    "price": 18.13,
+    "price": 19.95,
     "age": null,
     "ticketUrl": null,
     "poster": null,
     "venueInfo": {
       "name": "The Burlington",
       "address": "3425 West Fullerton Avenue, Chicago, Illinois 60647, United States",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
+    "id": "dc_n1ww91",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2026-12-31",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Smoke & Mirrors",
+    "rawVenue": "Smoke & Mirrors",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "MUTUAL RYTM NYE :: SHDW + ANNĒ + SERA J [TRANSITIONS]",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 87.06,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Smoke & Mirrors",
+      "address": "2045 North Milwaukee Avenue, Chicago, Illinois 60647, United States",
       "city": "Chicago",
       "url": null
     }
@@ -340,7 +340,7 @@
     ],
     "openers": [],
     "genres": [],
-    "price": 45.32,
+    "price": 56.65,
     "age": null,
     "ticketUrl": null,
     "poster": null,
@@ -352,7 +352,7 @@
     }
   },
   {
-    "id": "dc_1h9vmtk",
+    "id": "dc_dno8mm",
     "source": "dice",
     "sourceList": [
       "dice"
@@ -360,25 +360,121 @@
     "date": "2026-12-31",
     "time": "21:00",
     "slot": "evening",
-    "venue": "The Whistler",
-    "rawVenue": "The Whistler",
+    "venue": "Beat Kitchen",
+    "rawVenue": "Beat Kitchen",
     "hood": null,
     "headliners": [
       {
-        "name": "CLUB S**T - NYE @ The Whistler",
+        "name": "Music for the Masses: Dark 80's New Wave NEW YEARS EVE [Chicago]",
         "genre": "music",
         "role": "headliner"
       }
     ],
     "openers": [],
     "genres": [],
-    "price": 85,
+    "price": 45.32,
     "age": null,
     "ticketUrl": null,
     "poster": null,
     "venueInfo": {
-      "name": "The Whistler",
-      "address": "2421 North Milwaukee Avenue, Chicago, Illinois 60647, United States",
+      "name": "Beat Kitchen",
+      "address": "2100 W Belmont Ave, Chicago, IL 60618, USA",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
+    "id": "dc_wpr6mp",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2026-12-31",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "Lemon",
+    "rawVenue": "Lemon",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "NEW YEARS EVE",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 50,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Lemon",
+      "address": "1600 West Grand Avenue, Chicago, Illinois 60622, United States",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
+    "id": "dc_z446sb",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2027-01-01",
+    "time": "22:00",
+    "slot": "late",
+    "venue": "Smoke & Mirrors",
+    "rawVenue": "Smoke & Mirrors",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "NENE H [TRANSITIONS]",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 15,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Smoke & Mirrors",
+      "address": "2045 North Milwaukee Avenue, Chicago, Illinois 60647, United States",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
+    "id": "dc_1cjy71z",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2027-01-02",
+    "time": "21:00",
+    "slot": "evening",
+    "venue": "Epiphany Center for the Arts - Epiphany Hall",
+    "rawVenue": "Epiphany Center for the Arts - Epiphany Hall ",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "REDLINE ZERO: CATHEDRAL",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 24.72,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Epiphany Center for the Arts - Epiphany Hall",
+      "address": "201 South Ashland Avenue, Chicago, Illinois 60607, United States",
       "city": "Chicago",
       "url": null
     }
@@ -405,6 +501,38 @@
     "openers": [],
     "genres": [],
     "price": 26,
+    "age": null,
+    "ticketUrl": null,
+    "poster": null,
+    "venueInfo": {
+      "name": "Cobra Lounge",
+      "address": "235 N Ashland Ave, Chicago, IL 60607, USA",
+      "city": "Chicago",
+      "url": null
+    }
+  },
+  {
+    "id": "dc_1c8o9r4",
+    "source": "dice",
+    "sourceList": [
+      "dice"
+    ],
+    "date": "2027-01-02",
+    "time": "19:00",
+    "slot": "evening",
+    "venue": "Cobra Lounge",
+    "rawVenue": "Cobra Lounge",
+    "hood": null,
+    "headliners": [
+      {
+        "name": "Dia Jane / Same Old Story / One Armed Boxer / Goldwaite",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": 15,
     "age": null,
     "ticketUrl": null,
     "poster": null,
@@ -576,38 +704,6 @@
     }
   },
   {
-    "id": "dc_sxgnaq",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2027-01-17",
-    "time": "20:00",
-    "slot": "evening",
-    "venue": "Color Club",
-    "rawVenue": "Color Club",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Comic Relief",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 18.03,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Color Club",
-      "address": "4146 North Elston Avenue, Chicago, Illinois 60618, United States",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
     "id": "dc_1xsojl2",
     "source": "dice",
     "sourceList": [
@@ -736,38 +832,6 @@
     }
   },
   {
-    "id": "dc_1vosadt",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2027-01-29",
-    "time": "21:00",
-    "slot": "evening",
-    "venue": "Chop Shop",
-    "rawVenue": "Chop Shop",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Discoluminati Presents: Future Funk vs. Disco House",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 33.04,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Chop Shop",
-      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
     "id": "dc_1xfp70",
     "source": "dice",
     "sourceList": [
@@ -859,70 +923,6 @@
     "venueInfo": {
       "name": "Epiphany Center for the Arts - Epiphany Hall",
       "address": "201 South Ashland Avenue, Chicago, Illinois 60607, United States",
-      "city": "Chicago",
-      "url": null
-    }
-  },
-  {
-    "id": "dc_dj23jl",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2027-03-19",
-    "time": "19:00",
-    "slot": "evening",
-    "venue": "115 Bourbon Street",
-    "rawVenue": "115 Bourbon Street",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Party Pupils Presents: Yacht House @ 115 Bourbon Street",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": null,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "115 Bourbon Street",
-      "address": "3359 West 115th Street, Merrionette Park, Illinois 60803, United States",
-      "city": "Merrionette Park",
-      "url": null
-    }
-  },
-  {
-    "id": "dc_1xuidwu",
-    "source": "dice",
-    "sourceList": [
-      "dice"
-    ],
-    "date": "2027-03-19",
-    "time": "21:00",
-    "slot": "evening",
-    "venue": "Chop Shop",
-    "rawVenue": "Chop Shop",
-    "hood": null,
-    "headliners": [
-      {
-        "name": "Sunsquabi",
-        "genre": "music",
-        "role": "headliner"
-      }
-    ],
-    "openers": [],
-    "genres": [],
-    "price": 35.02,
-    "age": null,
-    "ticketUrl": null,
-    "poster": null,
-    "venueInfo": {
-      "name": "Chop Shop",
-      "address": "2033 West North Avenue, Chicago, Illinois 60647, United States",
       "city": "Chicago",
       "url": null
     }

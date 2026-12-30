@@ -4333,7 +4333,7 @@
     "price": null,
     "age": null,
     "ticketUrl": null,
-    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6b20366f1c7908341c31a8c4/1797276076245/Screenshot+2026-12-14+at+12.36.15%E2%80%AFPM.png?format=1500w",
+    "poster": "http://static1.squarespace.com/static/6000c5f2251b727ae1f8e1ab/6000dc7de574914a6124aa22/6b20366f1c7908341c31a8c4/1798654597899/Screenshot+2026-12-14+at+12.36.15%E2%80%AFPM.png?format=1500w",
     "venueInfo": {
       "name": "Elastic Arts",
       "address": null,
@@ -7400,6 +7400,38 @@
       "address": null,
       "city": null,
       "url": "https://www.carolspub.com/music.html"
+    }
+  },
+  {
+    "id": "vs_mrlxyo",
+    "source": "venue-site",
+    "sourceList": [
+      "venue-site"
+    ],
+    "date": "2027-03-20",
+    "time": "01:00",
+    "slot": "late",
+    "venue": "Cole's Bar",
+    "rawVenue": "Cole's Bar",
+    "hood": "Logan Square",
+    "headliners": [
+      {
+        "name": "Epiphany Magazine Celebration + Reading",
+        "genre": "music",
+        "role": "headliner"
+      }
+    ],
+    "openers": [],
+    "genres": [],
+    "price": null,
+    "age": "21+",
+    "ticketUrl": "https://colesbarchicago.com/shows/epiphany-magazine-celebration-reading-march-19-2027-819546",
+    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/819/546/compressed/Screenshot_2026-06-07_at_3.14.23%E2%80%AFPM.jpg?1798578788",
+    "venueInfo": {
+      "name": "Cole's Bar",
+      "address": "2338 N Milwaukee Ave",
+      "city": "Chicago",
+      "url": "https://colesbarchicago.com"
     }
   },
   {
